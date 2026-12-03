@@ -16,6 +16,7 @@ Update the biography, paper list, links and language strings in `index.html`. St
 ## Sources
 
 - Profile avatar provided by Yijing Guo.
+- The PVGT thumbnail shows Figure 1 from the [PVGT paper](https://arxiv.org/abs/2612.03790).
 - The PanoVGGT, StateWeaver, and Causal Spatiotemporal State Evolution thumbnails show the complete Figure 1 from the [PanoVGGT](https://arxiv.org/abs/2603.17571), [StateWeaver](https://arxiv.org/abs/2611.34290), and [Causal Spatiotemporal State Evolution](https://arxiv.org/abs/2610.27594) papers.
 - The HiQGS thumbnail shows Figure 1, the pipeline diagram from the HiQGS manuscript.
 - The AerialGo thumbnail uses the original teaser from the [AerialGo project page](https://zhaofuq.github.io/AerialGo/).
