@@ -1,0 +1,48 @@
+{
+  "id": "theater-01",
+  "title": "Theater 01",
+  "category": "Theatre",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Oliksiy Yakovlyev",
+    "url": "https://polyhaven.com/a/theater_01",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "theater_01"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 322838,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        0.01638407675074604,
+        -0.23875825169515597,
+        -0.38067663036515886
+      ],
+      "forward": [
+        -3.109892876551612e-08,
+        -2.2904459262562682e-07,
+        -1.0000000005373466
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

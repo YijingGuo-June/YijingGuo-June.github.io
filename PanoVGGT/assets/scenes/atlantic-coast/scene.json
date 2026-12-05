@@ -1,0 +1,133 @@
+{
+  "id": "atlantic-coast",
+  "title": "Atlantic Coast",
+  "category": "Coastline",
+  "source": {
+    "name": "OmniPhotos",
+    "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+    "url": "https://doi.org/10.15125/BATH-00948",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "video",
+    "archiveScene": "Coast"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panoramic-0244.png",
+      "skyFraction": 0.4692
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "panoramic-0256.png",
+      "skyFraction": 0.469429
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "panoramic-0270.png",
+      "skyFraction": 0.468342
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "panoramic-0283.png",
+      "skyFraction": 0.470912
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "panoramic-0295.png",
+      "skyFraction": 0.471182
+    },
+    {
+      "key": "view-06",
+      "sourceFrame": "panoramic-0308.png",
+      "skyFraction": 0.470847
+    }
+  ],
+  "points": 313309,
+  "skyPoints": 87000,
+  "cameras": [
+    {
+      "center": [
+        -0.16474969454606872,
+        -0.0689340499508977,
+        0.12376458473499832
+      ],
+      "forward": [
+        -2.729527697198364e-07,
+        1.6393887580790079e-07,
+        -0.9999993616478848
+      ]
+    },
+    {
+      "center": [
+        -0.1702291624520728,
+        -0.06880653303789215,
+        0.13183662294478227
+      ],
+      "forward": [
+        -0.004300053313401442,
+        0.027655573935337685,
+        -0.9996082564745272
+      ]
+    },
+    {
+      "center": [
+        -0.1666784129668297,
+        -0.06929993460346505,
+        0.14155183421694117
+      ],
+      "forward": [
+        -0.008609788227806447,
+        0.0698026762505739,
+        -0.9975239422361168
+      ]
+    },
+    {
+      "center": [
+        -0.15912946654386242,
+        -0.0693005587458826,
+        0.14458170636925174
+      ],
+      "forward": [
+        -0.012859098198428676,
+        0.08082218111747341,
+        -0.9966449878547374
+      ]
+    },
+    {
+      "center": [
+        -0.15199826080244216,
+        -0.06950651933893222,
+        0.14142771030755547
+      ],
+      "forward": [
+        -0.01924148105245216,
+        0.048433228688632646,
+        -0.9986406198940392
+      ]
+    },
+    {
+      "center": [
+        -0.14878437927399876,
+        -0.06957366123327564,
+        0.13190223371464152
+      ],
+      "forward": [
+        -0.030814260412978633,
+        0.006812305699998689,
+        -0.9995024285950116
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:58:05+08:00"
+}

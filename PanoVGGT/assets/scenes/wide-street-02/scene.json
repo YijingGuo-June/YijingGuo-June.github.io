@@ -1,0 +1,48 @@
+{
+  "id": "wide-street-02",
+  "title": "Wide Street 02",
+  "category": "City street",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Sergej Majboroda",
+    "url": "https://polyhaven.com/a/wide_street_02",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "wide_street_02"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.431381
+    }
+  ],
+  "points": 89004,
+  "skyPoints": 45587,
+  "cameras": [
+    {
+      "center": [
+        0.004311682040100589,
+        -0.05302081912126914,
+        -0.19149562296875966
+      ],
+      "forward": [
+        8.79835404532514e-09,
+        6.240160770332182e-07,
+        -0.9999981301377032
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:58:05+08:00"
+}

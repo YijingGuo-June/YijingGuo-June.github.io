@@ -1,0 +1,48 @@
+{
+  "id": "hall-of-mammals",
+  "title": "Hall of Mammals",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Oliksiy Yakovlyev",
+    "url": "https://polyhaven.com/a/hall_of_mammals",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "hall_of_mammals"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 285650,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        -0.06453610166673798,
+        -0.02130423127087732,
+        0.028192174311110714
+      ],
+      "forward": [
+        -1.8398659751284185e-07,
+        1.0719839338424464e-07,
+        -1.0000005914125054
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "category": "Natural history museum",
+  "addedAt": "2026-12-03T22:55:26+08:00"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "teutonic-castle-moat",
+  "title": "Teutonic Castle Moat",
+  "category": "Fortifications",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Grzegorz Wronkowski",
+    "url": "https://polyhaven.com/a/teutonic_castle_moat",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "teutonic_castle_moat"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.397581
+    }
+  ],
+  "points": 122994,
+  "skyPoints": 33823,
+  "cameras": [
+    {
+      "center": [
+        -0.0434021505965805,
+        -0.09622918210962085,
+        0.0034784728122722298
+      ],
+      "forward": [
+        1.5465131353309403e-07,
+        2.7989609563405793e-07,
+        -1.000000436205217
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "nunobiki",
+  "title": "Nunobiki",
+  "category": "Woodland",
+  "source": {
+    "name": "OmniPhotos",
+    "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+    "url": "https://doi.org/10.15125/BATH-00948",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "video",
+    "archiveScene": "Nunobiki2"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panoramic-0443.png",
+      "skyFraction": 0.339722
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "panoramic-0516.png",
+      "skyFraction": 0.346165
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "panoramic-0609.png",
+      "skyFraction": 0.347023
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "panoramic-0673.png",
+      "skyFraction": 0.346367
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "panoramic-0748.png",
+      "skyFraction": 0.337448
+    },
+    {
+      "key": "view-06",
+      "sourceFrame": "panoramic-0815.png",
+      "skyFraction": 0.333282
+    }
+  ],
+  "points": 320125,
+  "skyPoints": 53048,
+  "cameras": [
+    {
+      "center": [
+        -0.15714535648971878,
+        -0.015723009417864336,
+        -0.0030341516096177514
+      ],
+      "forward": [
+        5.8832285709797816e-08,
+        3.9095360770957654e-07,
+        -0.999999431567183
+      ]
+    },
+    {
+      "center": [
+        -0.13741249163390673,
+        -0.014716999909799947,
+        0.02409714593530973
+      ],
+      "forward": [
+        -0.009345574628971676,
+        -0.007105285880423029,
+        -0.9999306473031715
+      ]
+    },
+    {
+      "center": [
+        -0.10299313349807994,
+        -0.014686157019708603,
+        0.028575883931496134
+      ],
+      "forward": [
+        -0.03057293660043925,
+        -0.021618931396186536,
+        -0.9992983867321663
+      ]
+    },
+    {
+      "center": [
+        -0.07924166120314335,
+        -0.014833785712957718,
+        0.0026742602240824934
+      ],
+      "forward": [
+        -0.03685232167345287,
+        -0.03071440839353068,
+        -0.998848611233089
+      ]
+    },
+    {
+      "center": [
+        -0.08936952879828071,
+        -0.014594785778995693,
+        -0.0320807558096265
+      ],
+      "forward": [
+        -0.049273579156210445,
+        -0.02677931315134563,
+        -0.9984261920362498
+      ]
+    },
+    {
+      "center": [
+        -0.12180696791715022,
+        -0.015167036931773745,
+        -0.04655706837927788
+      ],
+      "forward": [
+        -0.06449492611453778,
+        -0.01009154149752467,
+        -0.9978666942148906
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:58:05+08:00"
+}

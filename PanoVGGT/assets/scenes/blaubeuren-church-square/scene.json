@@ -1,0 +1,48 @@
+{
+  "id": "blaubeuren-church-square",
+  "title": "Blaubeuren Church Square",
+  "category": "Historic square",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Andreas Mischok",
+    "url": "https://polyhaven.com/a/blaubeuren_church_square",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "blaubeuren_church_square"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.282222
+    }
+  ],
+  "points": 193282,
+  "skyPoints": 30732,
+  "cameras": [
+    {
+      "center": [
+        -0.017294105024757284,
+        -0.18034066574454458,
+        -0.03365283892396955
+      ],
+      "forward": [
+        -1.0942512318479203e-07,
+        -2.9993991113030916e-07,
+        -1.000000018581023
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:58:05+08:00"
+}

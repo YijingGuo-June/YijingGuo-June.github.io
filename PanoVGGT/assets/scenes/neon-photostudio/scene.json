@@ -1,0 +1,65 @@
+{
+  "id": "neon-photostudio",
+  "title": "Neon Photostudio",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Sergej Majboroda",
+    "url": "https://polyhaven.com/a/neon_photostudio",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "neon_photostudio"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 288867,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        0.033544319244616996,
+        -0.10475896921474892,
+        -0.04603445620858364
+      ],
+      "forward": [
+        -7.15999380673793e-07,
+        -3.7701328059469574e-07,
+        -1.000001717584241
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "category": "Interior",
+  "addedAt": "2026-12-03T22:55:26+08:00",
+  "room": {
+    "seconds": 12,
+    "fov": 58,
+    "yaw": 0.0,
+    "pitch": 0.065
+  },
+  "denseCloud": {
+    "cloudFile": "cloud-dense.ply",
+    "points": 530916,
+    "room": {
+      "seconds": 12,
+      "fov": 58,
+      "yaw": 0.0,
+      "pitch": 0.065,
+      "samplesPerTurn": 1036
+    }
+  }
+}

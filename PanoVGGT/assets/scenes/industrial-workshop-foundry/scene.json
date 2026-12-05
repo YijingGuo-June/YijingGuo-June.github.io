@@ -1,0 +1,48 @@
+{
+  "id": "industrial-workshop-foundry",
+  "title": "Industrial Workshop Foundry",
+  "category": "Industrial interior",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Dimitrios Savva, Jarod Guest",
+    "url": "https://polyhaven.com/a/industrial_workshop_foundry",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "industrial_workshop_foundry"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 298893,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        0.04750890236113323,
+        -0.1931148912300458,
+        -0.09443084285923456
+      ],
+      "forward": [
+        8.970170695121737e-08,
+        1.8397320289409436e-07,
+        -0.999999782950554
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

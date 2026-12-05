@@ -1,0 +1,150 @@
+{
+  "id": "wulongting-pavilions",
+  "title": "Wulongting Pavilions",
+  "source": {
+    "name": "OmniPhotos",
+    "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+    "url": "https://doi.org/10.15125/BATH-00948",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "video",
+    "archiveScene": "Wulongting"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panoramic-0616.png",
+      "skyFraction": 0.371396
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "panoramic-0629.png",
+      "skyFraction": 0.373239
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "panoramic-0641.png",
+      "skyFraction": 0.372818
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "panoramic-0654.png",
+      "skyFraction": 0.372974
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "panoramic-0667.png",
+      "skyFraction": 0.373599
+    },
+    {
+      "key": "view-06",
+      "sourceFrame": "panoramic-0679.png",
+      "skyFraction": 0.376293
+    },
+    {
+      "key": "view-07",
+      "sourceFrame": "panoramic-0691.png",
+      "skyFraction": 0.372794
+    }
+  ],
+  "points": 354600,
+  "skyPoints": 87000,
+  "cameras": [
+    {
+      "center": [
+        0.05061267058348727,
+        -0.07931121301839095,
+        -0.06619965857190085
+      ],
+      "forward": [
+        -1.0600232691615474e-08,
+        -5.4040605323990576e-08,
+        -0.999999438128965
+      ]
+    },
+    {
+      "center": [
+        0.06342539875772966,
+        -0.07811682461749865,
+        -0.03992845147785878
+      ],
+      "forward": [
+        -0.002783856955072217,
+        0.010847029428934007,
+        -0.9999366654381197
+      ]
+    },
+    {
+      "center": [
+        0.08890750968924194,
+        -0.07839689953683271,
+        -0.031127761115458046
+      ],
+      "forward": [
+        -0.011191323413989096,
+        -0.0008772321968915087,
+        -0.9999374880170402
+      ]
+    },
+    {
+      "center": [
+        0.11286819950893365,
+        -0.07894320086753517,
+        -0.04306343751974446
+      ],
+      "forward": [
+        -0.019551929515852606,
+        -0.03586564472337228,
+        -0.9991650250057429
+      ]
+    },
+    {
+      "center": [
+        0.11946642654312757,
+        -0.08008964961120221,
+        -0.06854796489856427
+      ],
+      "forward": [
+        -0.028010070535974485,
+        -0.06534934928055414,
+        -0.997468365946097
+      ]
+    },
+    {
+      "center": [
+        0.10754744172018435,
+        -0.08096813095844813,
+        -0.09047558614585917
+      ],
+      "forward": [
+        -0.03621539109255867,
+        -0.07074268709171738,
+        -0.9968368162735999
+      ]
+    },
+    {
+      "center": [
+        0.08212437655504036,
+        -0.08133004492980274,
+        -0.09982696329837955
+      ],
+      "forward": [
+        -0.043561414436690704,
+        -0.049064422760717985,
+        -0.997845542858304
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "category": "Lakeside architecture",
+  "addedAt": "2026-12-03T22:55:27+08:00"
+}

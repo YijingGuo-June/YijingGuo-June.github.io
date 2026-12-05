@@ -1,0 +1,116 @@
+{
+  "id": "stone-shrines",
+  "title": "Woodland Shrines",
+  "category": "Woodland architecture",
+  "source": {
+    "name": "OmniPhotos",
+    "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+    "url": "https://doi.org/10.15125/BATH-00948",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "video",
+    "archiveScene": "Shrines1"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panoramic-0735.png",
+      "skyFraction": 0.02914
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "panoramic-0832.png",
+      "skyFraction": 0.06243
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "panoramic-0894.png",
+      "skyFraction": 0.061597
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "panoramic-0996.png",
+      "skyFraction": 0.062667
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "panoramic-1071.png",
+      "skyFraction": 0.066559
+    }
+  ],
+  "points": 320125,
+  "skyPoints": 65275,
+  "cameras": [
+    {
+      "center": [
+        -0.07617347048283558,
+        -0.2740514838690728,
+        0.19583907411213441
+      ],
+      "forward": [
+        1.8539965296326955e-07,
+        -5.872700992171076e-08,
+        -0.9999998720489103
+      ]
+    },
+    {
+      "center": [
+        -0.05621558417525481,
+        -0.27392337077831397,
+        0.15231266450971473
+      ],
+      "forward": [
+        -0.009799478602104728,
+        -0.008367876787053419,
+        -0.9999173832647195
+      ]
+    },
+    {
+      "center": [
+        -0.07734184326556345,
+        -0.2740048631359835,
+        0.11965996316497303
+      ],
+      "forward": [
+        -0.005899436026489013,
+        -0.006660615892047694,
+        -0.9999604834085183
+      ]
+    },
+    {
+      "center": [
+        -0.12730664443604847,
+        -0.27459700134601633,
+        0.10823086062674382
+      ],
+      "forward": [
+        -0.0051489301492111395,
+        0.01864746883783308,
+        -0.9998130805729204
+      ]
+    },
+    {
+      "center": [
+        -0.16241896683444915,
+        -0.2741324344642344,
+        0.1418834176302128
+      ],
+      "forward": [
+        0.00012241586826000628,
+        0.038731416668573715,
+        -0.9992493370161064
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:58:05+08:00"
+}

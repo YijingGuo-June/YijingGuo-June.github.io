@@ -1,0 +1,48 @@
+{
+  "id": "colorful-studio",
+  "title": "Colorful Studio",
+  "category": "Interior",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Sergej Majboroda",
+    "url": "https://polyhaven.com/a/colorful_studio",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "colorful_studio"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 324181,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        0.058358522538375535,
+        -0.04663058113009053,
+        0.01928494046250695
+      ],
+      "forward": [
+        3.663478151949562e-07,
+        -2.5007833759360665e-07,
+        -1.0000003855146002
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

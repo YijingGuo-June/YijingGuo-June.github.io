@@ -1,0 +1,48 @@
+{
+  "id": "sepulchral-chapel-rotunda",
+  "title": "Sepulchral Chapel Rotunda",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Andreas Mischok",
+    "url": "https://polyhaven.com/a/sepulchral_chapel_rotunda",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "sepulchral_chapel_rotunda"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 288171,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        0.013641934504383101,
+        -0.2294797754782324,
+        0.022142040568578422
+      ],
+      "forward": [
+        4.2927548626892076e-07,
+        -9.323207006417533e-08,
+        -0.9999997894378234
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "category": "Rotunda",
+  "addedAt": "2026-12-03T22:55:26+08:00"
+}

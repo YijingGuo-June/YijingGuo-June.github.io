@@ -1,0 +1,48 @@
+{
+  "id": "hangar-interior",
+  "title": "Hangar Interior",
+  "category": "Aircraft hangar",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Dimitrios Savva, Jarod Guest",
+    "url": "https://polyhaven.com/a/hangar_interior",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "hangar_interior"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 310084,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        0.06992433183037772,
+        -0.12055424829466208,
+        -0.04522786237540925
+      ],
+      "forward": [
+        -4.389757766176672e-07,
+        3.042902472216724e-07,
+        -1.0000001612774199
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

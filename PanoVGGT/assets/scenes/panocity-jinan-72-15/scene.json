@@ -1,0 +1,115 @@
+{
+  "id": "panocity-jinan-72-15",
+  "title": "PanoCity · Jinan 72",
+  "category": "Synthetic urban sequence · test split",
+  "source": {
+    "name": "PanoCity",
+    "authors": "Yijing Guo et al.",
+    "url": "https://huggingface.co/datasets/YijingGuo/PanoCity/tree/4aab42c4b5b4b525e8548c8b89af6422580c662b/jinan/jinan_block72",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "dataset"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "pano_0000365.png",
+      "skyFraction": 0.439595
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "pano_0000368.png",
+      "skyFraction": 0.435751
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "pano_0000371.png",
+      "skyFraction": 0.433208
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "pano_0000374.png",
+      "skyFraction": 0.430629
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "pano_0000377.png",
+      "skyFraction": 0.429928
+    }
+  ],
+  "points": 320371,
+  "skyPoints": 87000,
+  "cameras": [
+    {
+      "center": [
+        -0.023923377754404427,
+        -0.1464186312140614,
+        0.240479486848533
+      ],
+      "forward": [
+        -2.681950097560559e-07,
+        3.3262646681464503e-07,
+        -0.9999986891385455
+      ]
+    },
+    {
+      "center": [
+        -0.02373313333286784,
+        -0.14647964586457943,
+        0.16220448386883632
+      ],
+      "forward": [
+        0.0014352084694619904,
+        0.0002459695532635031,
+        -0.9999987785171705
+      ]
+    },
+    {
+      "center": [
+        -0.02350761525244837,
+        -0.14642238010584083,
+        0.08880032242634764
+      ],
+      "forward": [
+        0.0026199324374678312,
+        -0.00016255300677414652,
+        -0.9999958960532176
+      ]
+    },
+    {
+      "center": [
+        -0.023221719180673766,
+        -0.14651762765246978,
+        0.011449348244868702
+      ],
+      "forward": [
+        0.004206615287507542,
+        -0.00035647232173685595,
+        -0.999991087433727
+      ]
+    },
+    {
+      "center": [
+        -0.022890706773489727,
+        -0.1464743301116458,
+        -0.06640780178307742
+      ],
+      "forward": [
+        0.005573677908958352,
+        -0.00021406438869764344,
+        -0.9999839424707386
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T23:01:01+08:00"
+}

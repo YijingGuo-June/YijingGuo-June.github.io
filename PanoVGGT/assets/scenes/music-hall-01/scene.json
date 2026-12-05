@@ -1,0 +1,48 @@
+{
+  "id": "music-hall-01",
+  "title": "Music Hall 01",
+  "category": "Music hall",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Sergej Majboroda",
+    "url": "https://polyhaven.com/a/music_hall_01",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "music_hall_01"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 323896,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        -0.006507462596827124,
+        -0.19528859400191945,
+        0.09561376109750445
+      ],
+      "forward": [
+        3.6844700801452746e-07,
+        6.317625977914076e-08,
+        -0.9999989410933843
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

@@ -1,0 +1,16 @@
+YUTO MMS – York University campus drive
+Copyright © 2024 AUSM Lab.
+Yujia Zhang, SeyedMostafa Ahmadi, Jungwon Kang, Zahra Arjmandi, and Gunho Sohn.
+
+Panoramic source: YUTO MMS Sequence B, Panoramic images Part 1
+https://zenodo.org/records/10576909
+Dataset and license: https://ausmlab.github.io/yutomms/download.html
+Paper: https://doi.org/10.1177/02783649241261079
+
+The data shown here were sampled, resized, run through PanoVGGT, masked with SAM 3.1,
+registered across windows, and rendered as a point cloud and a route playback.
+The YUTO MMS frames, point-cloud visualization, and playback video in this directory
+are shared under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The dataset maintainers state these terms on the project download page.

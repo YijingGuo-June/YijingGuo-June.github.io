@@ -1,0 +1,115 @@
+{
+  "id": "panocity-ningbo-19-16",
+  "title": "PanoCity · Ningbo 19",
+  "category": "Synthetic urban sequence · test split",
+  "source": {
+    "name": "PanoCity",
+    "authors": "Yijing Guo et al.",
+    "url": "https://huggingface.co/datasets/YijingGuo/PanoCity/tree/4aab42c4b5b4b525e8548c8b89af6422580c662b/ningbo/ningbo_block19",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "dataset"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "pano_0000389.png",
+      "skyFraction": 0.307673
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "pano_0000392.png",
+      "skyFraction": 0.29
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "pano_0000395.png",
+      "skyFraction": 0.302545
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "pano_0000398.png",
+      "skyFraction": 0.32515
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "pano_0000401.png",
+      "skyFraction": 0.331113
+    }
+  ],
+  "points": 320125,
+  "skyPoints": 87000,
+  "cameras": [
+    {
+      "center": [
+        0.10083326316300345,
+        -0.28747000489924596,
+        0.4763680807876257
+      ],
+      "forward": [
+        -1.2152564154988e-07,
+        -5.08091148709866e-07,
+        -1.000002034570538
+      ]
+    },
+    {
+      "center": [
+        0.0998359407814099,
+        -0.287361392327234,
+        0.2820688004535069
+      ],
+      "forward": [
+        -0.011501372676648192,
+        0.0004378991881557326,
+        -0.999934478175357
+      ]
+    },
+    {
+      "center": [
+        0.09648779058999511,
+        -0.287068886738609,
+        0.08609350537429042
+      ],
+      "forward": [
+        -0.016054360095183462,
+        0.0001165129687077382,
+        -0.9998719578483377
+      ]
+    },
+    {
+      "center": [
+        0.09338116947344967,
+        -0.286879420964775,
+        -0.10865961091144367
+      ],
+      "forward": [
+        -0.014688940150969554,
+        0.0001763099840461635,
+        -0.9998934099120331
+      ]
+    },
+    {
+      "center": [
+        0.09071526007518478,
+        -0.2865693524613797,
+        -0.3063166770530881
+      ],
+      "forward": [
+        -0.010431167893405924,
+        0.00040239701402899897,
+        -0.9999474179974335
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T23:01:01+08:00"
+}

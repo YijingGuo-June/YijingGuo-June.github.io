@@ -1,0 +1,48 @@
+{
+  "id": "bamboo-tunnel",
+  "title": "Bamboo Tunnel",
+  "category": "Nature",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Dimitrios Savva, Jarod Guest",
+    "url": "https://polyhaven.com/a/bamboo_tunnel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "bamboo_tunnel"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 321260,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        0.15638098693279803,
+        0.04264076878280115,
+        0.021075350460961362
+      ],
+      "forward": [
+        -2.810357688787235e-07,
+        -9.412578849676834e-08,
+        -0.9999991948909959
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mosaic-tunnel",
+  "title": "Mosaic Tunnel",
+  "category": "Mosaic passage",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Greg Zaal, Rico Cilliers",
+    "url": "https://polyhaven.com/a/mosaic_tunnel",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "mosaic_tunnel"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 320125,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        -0.044618507448306415,
+        0.008365485530611306,
+        -0.06643463210417773
+      ],
+      "forward": [
+        -1.7033993682247228e-07,
+        -4.367625283663301e-08,
+        -0.9999998096525289
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

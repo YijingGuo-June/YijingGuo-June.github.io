@@ -1,0 +1,48 @@
+{
+  "id": "evening-museum-courtyard",
+  "title": "Evening Museum Courtyard",
+  "category": "Modern architecture",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Grzegorz Wronkowski",
+    "url": "https://polyhaven.com/a/evening_museum_courtyard",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "evening_museum_courtyard"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.248614
+    }
+  ],
+  "points": 203189,
+  "skyPoints": 31739,
+  "cameras": [
+    {
+      "center": [
+        0.014928959597562122,
+        -0.26602313402740513,
+        0.10681739897642004
+      ],
+      "forward": [
+        2.6283876231048e-07,
+        -1.2960676620821232e-07,
+        -1.0000007164780165
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

@@ -1,0 +1,2843 @@
+{
+  "featured": "cathedral",
+  "scenes": [
+    {
+      "id": "cathedral",
+      "title": "Cathedral square",
+      "category": "Historic architecture",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "Cathedral"
+      },
+      "view": {
+        "yaw": 1.63,
+        "pitch": 0.47,
+        "distance": 2.7,
+        "target": [
+          0,
+          0.025,
+          0
+        ]
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0262.png",
+          "skyFraction": 0.129754
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0306.png",
+          "skyFraction": 0.121655
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0338.png",
+          "skyFraction": 0.113357
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0384.png",
+          "skyFraction": 0.124775
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0458.png",
+          "skyFraction": 0.141471
+        }
+      ],
+      "points": 285650,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            -0.07386331095907861,
+            -0.36564439815247063,
+            0.4588461254112692
+          ],
+          "forward": [
+            -2.521632094243387e-07,
+            1.4632491129873415e-07,
+            -1.0000004512608136
+          ]
+        },
+        {
+          "center": [
+            -0.08094956463811658,
+            -0.3647352532410198,
+            0.4823034656776258
+          ],
+          "forward": [
+            -0.011470831779339719,
+            -0.0003495950438239248,
+            -0.9999350793094379
+          ]
+        },
+        {
+          "center": [
+            -0.06867427833718698,
+            -0.36389663400792416,
+            0.5053900857350387
+          ],
+          "forward": [
+            -0.022341252975432546,
+            -0.01383774314180286,
+            -0.9996551887761616
+          ]
+        },
+        {
+          "center": [
+            -0.04055618909414173,
+            -0.36418366577078765,
+            0.5020536184852027
+          ],
+          "forward": [
+            -0.04007039086039654,
+            -0.030219955369020113,
+            -0.9987399165569784
+          ]
+        },
+        {
+          "center": [
+            -0.036054674268719375,
+            -0.366338167616331,
+            0.4590230271862537
+          ],
+          "forward": [
+            -0.058924157313226644,
+            -0.025131185998166217,
+            -0.9979462599193418
+          ]
+        }
+      ]
+    },
+    {
+      "id": "secret-garden",
+      "title": "Secret garden",
+      "category": "Historic garden",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "SecretGarden1"
+      },
+      "view": {
+        "yaw": 1.5,
+        "pitch": 0.5,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0510.png",
+          "skyFraction": 0.256643
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0533.png",
+          "skyFraction": 0.267641
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0545.png",
+          "skyFraction": 0.271677
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0556.png",
+          "skyFraction": 0.274398
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0568.png",
+          "skyFraction": 0.273788
+        }
+      ],
+      "points": 285650,
+      "skyPoints": 56963,
+      "cameras": [
+        {
+          "center": [
+            -0.01209443118399412,
+            -0.17921874458830742,
+            0.1375010455333494
+          ],
+          "forward": [
+            3.5797587827346433e-07,
+            2.490576118674426e-07,
+            -0.9999997981675293
+          ]
+        },
+        {
+          "center": [
+            -0.0014114873000955477,
+            -0.18402553039873312,
+            0.07396598714633486
+          ],
+          "forward": [
+            -0.008001303517094271,
+            -0.02475589029157854,
+            -0.9996617696073695
+          ]
+        },
+        {
+          "center": [
+            -0.037063536552111746,
+            -0.1817387524236133,
+            0.06564404306708345
+          ],
+          "forward": [
+            -0.021414271689149444,
+            -0.030651416282444277,
+            -0.9993003884213145
+          ]
+        },
+        {
+          "center": [
+            -0.05894722910528669,
+            -0.17735137290750208,
+            0.08721640603402998
+          ],
+          "forward": [
+            -0.030636609698447614,
+            -0.024662635631697682,
+            -0.9992265270902791
+          ]
+        },
+        {
+          "center": [
+            -0.05701787811888433,
+            -0.17577337894440104,
+            0.11912180995276678
+          ],
+          "forward": [
+            -0.039529024896701515,
+            -0.004606691411591868,
+            -0.9992077919585736
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beihai",
+      "title": "Beihai Park",
+      "category": "Lakeside architecture",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "BeihaiPark"
+      },
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0487.png",
+          "skyFraction": 0.194157
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0499.png",
+          "skyFraction": 0.209981
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0511.png",
+          "skyFraction": 0.217936
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0524.png",
+          "skyFraction": 0.219738
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0536.png",
+          "skyFraction": 0.220217
+        },
+        {
+          "key": "view-06",
+          "sourceFrame": "panoramic-0548.png",
+          "skyFraction": 0.212993
+        }
+      ],
+      "points": 285650,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            -0.07878319342079161,
+            -0.30254041656093217,
+            0.03194987793163003
+          ],
+          "forward": [
+            5.039549320073888e-07,
+            5.379164798036129e-07,
+            -0.9999986078489025
+          ]
+        },
+        {
+          "center": [
+            -0.06723197357379852,
+            -0.3013361171501319,
+            0.0657457915069424
+          ],
+          "forward": [
+            -0.0011176168931292807,
+            0.012473634614642126,
+            -0.9999206075458797
+          ]
+        },
+        {
+          "center": [
+            -0.035413062198731034,
+            -0.30158697439236565,
+            0.07940129573564059
+          ],
+          "forward": [
+            -0.005082477116025608,
+            0.006174255337597412,
+            -0.9999671762287639
+          ]
+        },
+        {
+          "center": [
+            0.00020787694436081008,
+            -0.30321518420387517,
+            0.06282107500290168
+          ],
+          "forward": [
+            -0.014101250104317842,
+            -0.01908676517583796,
+            -0.9997172932153688
+          ]
+        },
+        {
+          "center": [
+            0.0077334441239122215,
+            -0.3049207911361222,
+            0.024248916465460048
+          ],
+          "forward": [
+            -0.024630681164604873,
+            -0.035428851820099805,
+            -0.9990682451508048
+          ]
+        },
+        {
+          "center": [
+            -0.025531722615591106,
+            -0.3060473887708616,
+            -0.007159282173156673
+          ],
+          "forward": [
+            -0.029817646910192508,
+            -0.03072619114773323,
+            -0.9990822901748455
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leadenhall-market",
+      "title": "Leadenhall Market",
+      "category": "Covered market",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Andreas Mischok",
+        "url": "https://polyhaven.com/a/leadenhall_market",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "leadenhall_market"
+      },
+      "view": {
+        "yaw": -0.7,
+        "pitch": 0.57,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 285650,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.11180407329748114,
+            -0.23424795657048345,
+            -0.11395317266087227
+          ],
+          "forward": [
+            -1.685886452662544e-08,
+            9.282830504275807e-08,
+            -1.0000001785572445
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venice-sunset",
+      "title": "Venice Sunset",
+      "category": "Waterfront",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Greg Zaal",
+        "url": "https://polyhaven.com/a/venice_sunset",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "venice_sunset"
+      },
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.447275
+        }
+      ],
+      "points": 96309,
+      "skyPoints": 31132,
+      "cameras": [
+        {
+          "center": [
+            0.008812538014324226,
+            -0.053061996532718016,
+            0.07331124566224252
+          ],
+          "forward": [
+            1.4745679388639132e-07,
+            -5.42846692042076e-08,
+            -1.0000004379495175
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mossy-forest",
+      "title": "Mossy Forest",
+      "category": "Forest",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Greg Zaal",
+        "url": "https://polyhaven.com/a/mossy_forest",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "mossy_forest"
+      },
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 288620,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.03718430703674246,
+            -0.11848498794338433,
+            0.05812041543205138
+          ],
+          "forward": [
+            1.6781722145253752e-07,
+            -3.113424922318586e-07,
+            -0.9999999865196667
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aviation-museum",
+      "title": "Aviation Museum",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Sergej Majboroda",
+        "url": "https://polyhaven.com/a/aviation_museum",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "aviation_museum"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.430932
+        }
+      ],
+      "points": 100698,
+      "skyPoints": 30162,
+      "cameras": [
+        {
+          "center": [
+            0.12367824468093624,
+            -0.10108043051703204,
+            -0.040320318659063006
+          ],
+          "forward": [
+            -2.557349354503913e-07,
+            -8.245055416189473e-08,
+            -0.9999990463770898
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "category": "Aviation museum",
+      "addedAt": "2026-12-03T22:55:26+08:00"
+    },
+    {
+      "id": "bellapais-abbey-cloister",
+      "title": "Bellapais Abbey Cloister",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Jarod Guest, Dimitrios Savva",
+        "url": "https://polyhaven.com/a/bellapais_abbey_cloister",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "bellapais_abbey_cloister"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 285650,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            -0.3849440685658357,
+            -0.18553990385056504,
+            0.30039881995384415
+          ],
+          "forward": [
+            -3.5433947864760285e-07,
+            2.1844823905325939e-07,
+            -0.9999999379012525
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "category": "Historic architecture",
+      "addedAt": "2026-12-03T22:55:26+08:00"
+    },
+    {
+      "id": "hall-of-mammals",
+      "title": "Hall of Mammals",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Oliksiy Yakovlyev",
+        "url": "https://polyhaven.com/a/hall_of_mammals",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "hall_of_mammals"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 285650,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            -0.06453610166673798,
+            -0.02130423127087732,
+            0.028192174311110714
+          ],
+          "forward": [
+            -1.8398659751284185e-07,
+            1.0719839338424464e-07,
+            -1.0000005914125054
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "category": "Natural history museum",
+      "addedAt": "2026-12-03T22:55:26+08:00"
+    },
+    {
+      "id": "neon-photostudio",
+      "title": "Neon Photostudio",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Sergej Majboroda",
+        "url": "https://polyhaven.com/a/neon_photostudio",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "neon_photostudio"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 288867,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.033544319244616996,
+            -0.10475896921474892,
+            -0.04603445620858364
+          ],
+          "forward": [
+            -7.15999380673793e-07,
+            -3.7701328059469574e-07,
+            -1.000001717584241
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "category": "Interior",
+      "addedAt": "2026-12-03T22:55:26+08:00",
+      "room": {
+        "seconds": 12,
+        "fov": 58,
+        "yaw": 0.0,
+        "pitch": 0.065
+      },
+      "denseCloud": {
+        "cloudFile": "cloud-dense.ply",
+        "points": 530916,
+        "room": {
+          "seconds": 12,
+          "fov": 58,
+          "yaw": 0.0,
+          "pitch": 0.065,
+          "samplesPerTurn": 1036
+        }
+      }
+    },
+    {
+      "id": "sepulchral-chapel-rotunda",
+      "title": "Sepulchral Chapel Rotunda",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Andreas Mischok",
+        "url": "https://polyhaven.com/a/sepulchral_chapel_rotunda",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "sepulchral_chapel_rotunda"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 288171,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.013641934504383101,
+            -0.2294797754782324,
+            0.022142040568578422
+          ],
+          "forward": [
+            4.2927548626892076e-07,
+            -9.323207006417533e-08,
+            -0.9999997894378234
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "category": "Rotunda",
+      "addedAt": "2026-12-03T22:55:26+08:00"
+    },
+    {
+      "id": "ballintoy-harbour",
+      "title": "Ballintoy Harbour",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "Ballintoy"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0241.png",
+          "skyFraction": 0.443494
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0254.png",
+          "skyFraction": 0.443469
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0266.png",
+          "skyFraction": 0.444966
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0278.png",
+          "skyFraction": 0.445393
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0292.png",
+          "skyFraction": 0.446852
+        },
+        {
+          "key": "view-06",
+          "sourceFrame": "panoramic-0304.png",
+          "skyFraction": 0.446857
+        },
+        {
+          "key": "view-07",
+          "sourceFrame": "panoramic-0315.png",
+          "skyFraction": 0.445676
+        }
+      ],
+      "points": 357251,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            -0.07419432445065911,
+            -0.12197694953381331,
+            0.1362977732175765
+          ],
+          "forward": [
+            -1.122648853879582e-07,
+            -1.2833652363042347e-07,
+            -0.9999994794730185
+          ]
+        },
+        {
+          "center": [
+            -0.08956632817281836,
+            -0.12305636476464038,
+            0.12513537402864564
+          ],
+          "forward": [
+            -0.010526980925025242,
+            -0.010332798866563131,
+            -0.9998909357617514
+          ]
+        },
+        {
+          "center": [
+            -0.10429747069945694,
+            -0.1225331376082734,
+            0.13335282004326965
+          ],
+          "forward": [
+            -0.01962694369029805,
+            -0.005451472822279868,
+            -0.9997928682132766
+          ]
+        },
+        {
+          "center": [
+            -0.1064359201533319,
+            -0.1221947434742859,
+            0.14516742645172936
+          ],
+          "forward": [
+            -0.024550432045344905,
+            0.0004350508913510964,
+            -0.999699238049125
+          ]
+        },
+        {
+          "center": [
+            -0.10002748225217739,
+            -0.12212880900329445,
+            0.15403394608141466
+          ],
+          "forward": [
+            -0.029828954186410073,
+            0.004516538384666369,
+            -0.9995441912526246
+          ]
+        },
+        {
+          "center": [
+            -0.09173325525598187,
+            -0.12188560061309983,
+            0.15706639422239838
+          ],
+          "forward": [
+            -0.03401844886777994,
+            0.0059397965985370504,
+            -0.9994033148393058
+          ]
+        },
+        {
+          "center": [
+            -0.08258253090658066,
+            -0.12165777359560853,
+            0.15534907806854628
+          ],
+          "forward": [
+            -0.03593841091105432,
+            0.005135531536723192,
+            -0.9993404799013845
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "category": "Coastline",
+      "addedAt": "2026-12-03T22:55:27+08:00"
+    },
+    {
+      "id": "temple-courtyard",
+      "title": "Temple Courtyard",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "Temple3"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0357.png",
+          "skyFraction": 0.0
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0367.png",
+          "skyFraction": 0.0
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0377.png",
+          "skyFraction": 0.0
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0387.png",
+          "skyFraction": 0.0
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0396.png",
+          "skyFraction": 0.0
+        },
+        {
+          "key": "view-06",
+          "sourceFrame": "panoramic-0406.png",
+          "skyFraction": 0.0
+        },
+        {
+          "key": "view-07",
+          "sourceFrame": "panoramic-0414.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 354601,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.16139949978686535,
+            -0.013166491457654559,
+            0.1301311455421726
+          ],
+          "forward": [
+            -3.68299982511644e-07,
+            -1.7099776083995266e-07,
+            -1.0000008178954864
+          ]
+        },
+        {
+          "center": [
+            0.13846980955288277,
+            -0.011114972406531828,
+            0.15608686924078324
+          ],
+          "forward": [
+            -0.004129394060023994,
+            0.01874305659296205,
+            -0.9998163051763527
+          ]
+        },
+        {
+          "center": [
+            0.14614383276142714,
+            -0.0074114210195277315,
+            0.18530436325024946
+          ],
+          "forward": [
+            0.0006917697310080406,
+            0.0265728473433251,
+            -0.9996472228448106
+          ]
+        },
+        {
+          "center": [
+            0.1675036620850735,
+            -0.005832239206366641,
+            0.19647467110119782
+          ],
+          "forward": [
+            -0.00087396949680274,
+            0.024371528028042988,
+            -0.9997029313350083
+          ]
+        },
+        {
+          "center": [
+            0.1866629468709269,
+            -0.005689703697480722,
+            0.19458702199944963
+          ],
+          "forward": [
+            -0.007477110624098504,
+            0.01295496246090444,
+            -0.9998884354943627
+          ]
+        },
+        {
+          "center": [
+            0.20429211542532097,
+            -0.006267487745280771,
+            0.18002939993156017
+          ],
+          "forward": [
+            -0.01513079865021405,
+            -0.004234662307647241,
+            -0.9998768005778373
+          ]
+        },
+        {
+          "center": [
+            0.20852054831320224,
+            -0.008046138616545963,
+            0.1586582248700685
+          ],
+          "forward": [
+            -0.02449940845562315,
+            -0.011158346893734183,
+            -0.9996382850031402
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "category": "Temple courtyard",
+      "addedAt": "2026-12-03T22:55:27+08:00"
+    },
+    {
+      "id": "wulongting-pavilions",
+      "title": "Wulongting Pavilions",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "Wulongting"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0616.png",
+          "skyFraction": 0.371396
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0629.png",
+          "skyFraction": 0.373239
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0641.png",
+          "skyFraction": 0.372818
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0654.png",
+          "skyFraction": 0.372974
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0667.png",
+          "skyFraction": 0.373599
+        },
+        {
+          "key": "view-06",
+          "sourceFrame": "panoramic-0679.png",
+          "skyFraction": 0.376293
+        },
+        {
+          "key": "view-07",
+          "sourceFrame": "panoramic-0691.png",
+          "skyFraction": 0.372794
+        }
+      ],
+      "points": 354600,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            0.05061267058348727,
+            -0.07931121301839095,
+            -0.06619965857190085
+          ],
+          "forward": [
+            -1.0600232691615474e-08,
+            -5.4040605323990576e-08,
+            -0.999999438128965
+          ]
+        },
+        {
+          "center": [
+            0.06342539875772966,
+            -0.07811682461749865,
+            -0.03992845147785878
+          ],
+          "forward": [
+            -0.002783856955072217,
+            0.010847029428934007,
+            -0.9999366654381197
+          ]
+        },
+        {
+          "center": [
+            0.08890750968924194,
+            -0.07839689953683271,
+            -0.031127761115458046
+          ],
+          "forward": [
+            -0.011191323413989096,
+            -0.0008772321968915087,
+            -0.9999374880170402
+          ]
+        },
+        {
+          "center": [
+            0.11286819950893365,
+            -0.07894320086753517,
+            -0.04306343751974446
+          ],
+          "forward": [
+            -0.019551929515852606,
+            -0.03586564472337228,
+            -0.9991650250057429
+          ]
+        },
+        {
+          "center": [
+            0.11946642654312757,
+            -0.08008964961120221,
+            -0.06854796489856427
+          ],
+          "forward": [
+            -0.028010070535974485,
+            -0.06534934928055414,
+            -0.997468365946097
+          ]
+        },
+        {
+          "center": [
+            0.10754744172018435,
+            -0.08096813095844813,
+            -0.09047558614585917
+          ],
+          "forward": [
+            -0.03621539109255867,
+            -0.07074268709171738,
+            -0.9968368162735999
+          ]
+        },
+        {
+          "center": [
+            0.08212437655504036,
+            -0.08133004492980274,
+            -0.09982696329837955
+          ],
+          "forward": [
+            -0.043561414436690704,
+            -0.049064422760717985,
+            -0.997845542858304
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "category": "Lakeside architecture",
+      "addedAt": "2026-12-03T22:55:27+08:00"
+    },
+    {
+      "id": "bamboo-tunnel",
+      "title": "Bamboo Tunnel",
+      "category": "Nature",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Dimitrios Savva, Jarod Guest",
+        "url": "https://polyhaven.com/a/bamboo_tunnel",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "bamboo_tunnel"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 321260,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.15638098693279803,
+            0.04264076878280115,
+            0.021075350460961362
+          ],
+          "forward": [
+            -2.810357688787235e-07,
+            -9.412578849676834e-08,
+            -0.9999991948909959
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "colorful-studio",
+      "title": "Colorful Studio",
+      "category": "Interior",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Sergej Majboroda",
+        "url": "https://polyhaven.com/a/colorful_studio",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "colorful_studio"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 324181,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.058358522538375535,
+            -0.04663058113009053,
+            0.01928494046250695
+          ],
+          "forward": [
+            3.663478151949562e-07,
+            -2.5007833759360665e-07,
+            -1.0000003855146002
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "evening-museum-courtyard",
+      "title": "Evening Museum Courtyard",
+      "category": "Modern architecture",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Grzegorz Wronkowski",
+        "url": "https://polyhaven.com/a/evening_museum_courtyard",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "evening_museum_courtyard"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.248614
+        }
+      ],
+      "points": 203189,
+      "skyPoints": 31739,
+      "cameras": [
+        {
+          "center": [
+            0.014928959597562122,
+            -0.26602313402740513,
+            0.10681739897642004
+          ],
+          "forward": [
+            2.6283876231048e-07,
+            -1.2960676620821232e-07,
+            -1.0000007164780165
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "hangar-interior",
+      "title": "Hangar Interior",
+      "category": "Aircraft hangar",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Dimitrios Savva, Jarod Guest",
+        "url": "https://polyhaven.com/a/hangar_interior",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "hangar_interior"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 310084,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.06992433183037772,
+            -0.12055424829466208,
+            -0.04522786237540925
+          ],
+          "forward": [
+            -4.389757766176672e-07,
+            3.042902472216724e-07,
+            -1.0000001612774199
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "industrial-workshop-foundry",
+      "title": "Industrial Workshop Foundry",
+      "category": "Industrial interior",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Dimitrios Savva, Jarod Guest",
+        "url": "https://polyhaven.com/a/industrial_workshop_foundry",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "industrial_workshop_foundry"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 298893,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.04750890236113323,
+            -0.1931148912300458,
+            -0.09443084285923456
+          ],
+          "forward": [
+            8.970170695121737e-08,
+            1.8397320289409436e-07,
+            -0.999999782950554
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "metro-vijzelgracht",
+      "title": "Metro: Vijzelgracht",
+      "category": "Metro station",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Greg Zaal",
+        "url": "https://polyhaven.com/a/metro_vijzelgracht",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "metro_vijzelgracht"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 320126,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.0060004585707052836,
+            -0.101118186551383,
+            -0.0038109777278437116
+          ],
+          "forward": [
+            -2.639697052053691e-07,
+            -3.1825319890543824e-07,
+            -1.0000011409763003
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "mosaic-tunnel",
+      "title": "Mosaic Tunnel",
+      "category": "Mosaic passage",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Greg Zaal, Rico Cilliers",
+        "url": "https://polyhaven.com/a/mosaic_tunnel",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "mosaic_tunnel"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 320125,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            -0.044618507448306415,
+            0.008365485530611306,
+            -0.06643463210417773
+          ],
+          "forward": [
+            -1.7033993682247228e-07,
+            -4.367625283663301e-08,
+            -0.9999998096525289
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "museum-of-ethnography",
+      "title": "Museum of Ethnography",
+      "category": "Museum",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Oliksiy Yakovlyev",
+        "url": "https://polyhaven.com/a/museum_of_ethnography",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "museum_of_ethnography"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 322374,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            -0.29404367221847644,
+            -0.023311415637791967,
+            0.1009613397476023
+          ],
+          "forward": [
+            4.5714519281148114e-08,
+            -1.8862077544312683e-07,
+            -1.0000004850571402
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "music-hall-01",
+      "title": "Music Hall 01",
+      "category": "Music hall",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Sergej Majboroda",
+        "url": "https://polyhaven.com/a/music_hall_01",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "music_hall_01"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 323896,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            -0.006507462596827124,
+            -0.19528859400191945,
+            0.09561376109750445
+          ],
+          "forward": [
+            3.6844700801452746e-07,
+            6.317625977914076e-08,
+            -0.9999989410933843
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "palermo-square",
+      "title": "Palermo Square",
+      "category": "City square",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Andreas Mischok",
+        "url": "https://polyhaven.com/a/palermo_square",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "palermo_square"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.348288
+        }
+      ],
+      "points": 123349,
+      "skyPoints": 36112,
+      "cameras": [
+        {
+          "center": [
+            0.1395148347554696,
+            -0.14836478650898366,
+            -0.2647421121505426
+          ],
+          "forward": [
+            3.121029559238764e-07,
+            1.1411416283024778e-06,
+            -0.9999988012887737
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "teutonic-castle-moat",
+      "title": "Teutonic Castle Moat",
+      "category": "Fortifications",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Grzegorz Wronkowski",
+        "url": "https://polyhaven.com/a/teutonic_castle_moat",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "teutonic_castle_moat"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.397581
+        }
+      ],
+      "points": 122994,
+      "skyPoints": 33823,
+      "cameras": [
+        {
+          "center": [
+            -0.0434021505965805,
+            -0.09622918210962085,
+            0.0034784728122722298
+          ],
+          "forward": [
+            1.5465131353309403e-07,
+            2.7989609563405793e-07,
+            -1.000000436205217
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "theater-01",
+      "title": "Theater 01",
+      "category": "Theatre",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Oliksiy Yakovlyev",
+        "url": "https://polyhaven.com/a/theater_01",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "theater_01"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.0
+        }
+      ],
+      "points": 322838,
+      "skyPoints": 0,
+      "cameras": [
+        {
+          "center": [
+            0.01638407675074604,
+            -0.23875825169515597,
+            -0.38067663036515886
+          ],
+          "forward": [
+            -3.109892876551612e-08,
+            -2.2904459262562682e-07,
+            -1.0000000005373466
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:56:21+08:00"
+    },
+    {
+      "id": "adams-place-bridge",
+      "title": "Adams Place Bridge",
+      "category": "Pedestrian bridge",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Andreas Mischok",
+        "url": "https://polyhaven.com/a/adams_place_bridge",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "adams_place_bridge"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.040183
+        }
+      ],
+      "points": 298962,
+      "skyPoints": 907,
+      "cameras": [
+        {
+          "center": [
+            0.030412527336013566,
+            -0.005821198344762199,
+            -0.017868666019866458
+          ],
+          "forward": [
+            1.6003597053115826e-07,
+            -5.738480085559772e-08,
+            -0.9999997257712563
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:58:05+08:00"
+    },
+    {
+      "id": "atlantic-coast",
+      "title": "Atlantic Coast",
+      "category": "Coastline",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "Coast"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0244.png",
+          "skyFraction": 0.4692
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0256.png",
+          "skyFraction": 0.469429
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0270.png",
+          "skyFraction": 0.468342
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0283.png",
+          "skyFraction": 0.470912
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0295.png",
+          "skyFraction": 0.471182
+        },
+        {
+          "key": "view-06",
+          "sourceFrame": "panoramic-0308.png",
+          "skyFraction": 0.470847
+        }
+      ],
+      "points": 313309,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            -0.16474969454606872,
+            -0.0689340499508977,
+            0.12376458473499832
+          ],
+          "forward": [
+            -2.729527697198364e-07,
+            1.6393887580790079e-07,
+            -0.9999993616478848
+          ]
+        },
+        {
+          "center": [
+            -0.1702291624520728,
+            -0.06880653303789215,
+            0.13183662294478227
+          ],
+          "forward": [
+            -0.004300053313401442,
+            0.027655573935337685,
+            -0.9996082564745272
+          ]
+        },
+        {
+          "center": [
+            -0.1666784129668297,
+            -0.06929993460346505,
+            0.14155183421694117
+          ],
+          "forward": [
+            -0.008609788227806447,
+            0.0698026762505739,
+            -0.9975239422361168
+          ]
+        },
+        {
+          "center": [
+            -0.15912946654386242,
+            -0.0693005587458826,
+            0.14458170636925174
+          ],
+          "forward": [
+            -0.012859098198428676,
+            0.08082218111747341,
+            -0.9966449878547374
+          ]
+        },
+        {
+          "center": [
+            -0.15199826080244216,
+            -0.06950651933893222,
+            0.14142771030755547
+          ],
+          "forward": [
+            -0.01924148105245216,
+            0.048433228688632646,
+            -0.9986406198940392
+          ]
+        },
+        {
+          "center": [
+            -0.14878437927399876,
+            -0.06957366123327564,
+            0.13190223371464152
+          ],
+          "forward": [
+            -0.030814260412978633,
+            0.006812305699998689,
+            -0.9995024285950116
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:58:05+08:00"
+    },
+    {
+      "id": "blaubeuren-church-square",
+      "title": "Blaubeuren Church Square",
+      "category": "Historic square",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Andreas Mischok",
+        "url": "https://polyhaven.com/a/blaubeuren_church_square",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "blaubeuren_church_square"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.282222
+        }
+      ],
+      "points": 193282,
+      "skyPoints": 30732,
+      "cameras": [
+        {
+          "center": [
+            -0.017294105024757284,
+            -0.18034066574454458,
+            -0.03365283892396955
+          ],
+          "forward": [
+            -1.0942512318479203e-07,
+            -2.9993991113030916e-07,
+            -1.000000018581023
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:58:05+08:00"
+    },
+    {
+      "id": "nunobiki",
+      "title": "Nunobiki",
+      "category": "Woodland",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "Nunobiki2"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0443.png",
+          "skyFraction": 0.339722
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0516.png",
+          "skyFraction": 0.346165
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0609.png",
+          "skyFraction": 0.347023
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0673.png",
+          "skyFraction": 0.346367
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0748.png",
+          "skyFraction": 0.337448
+        },
+        {
+          "key": "view-06",
+          "sourceFrame": "panoramic-0815.png",
+          "skyFraction": 0.333282
+        }
+      ],
+      "points": 320125,
+      "skyPoints": 53048,
+      "cameras": [
+        {
+          "center": [
+            -0.15714535648971878,
+            -0.015723009417864336,
+            -0.0030341516096177514
+          ],
+          "forward": [
+            5.8832285709797816e-08,
+            3.9095360770957654e-07,
+            -0.999999431567183
+          ]
+        },
+        {
+          "center": [
+            -0.13741249163390673,
+            -0.014716999909799947,
+            0.02409714593530973
+          ],
+          "forward": [
+            -0.009345574628971676,
+            -0.007105285880423029,
+            -0.9999306473031715
+          ]
+        },
+        {
+          "center": [
+            -0.10299313349807994,
+            -0.014686157019708603,
+            0.028575883931496134
+          ],
+          "forward": [
+            -0.03057293660043925,
+            -0.021618931396186536,
+            -0.9992983867321663
+          ]
+        },
+        {
+          "center": [
+            -0.07924166120314335,
+            -0.014833785712957718,
+            0.0026742602240824934
+          ],
+          "forward": [
+            -0.03685232167345287,
+            -0.03071440839353068,
+            -0.998848611233089
+          ]
+        },
+        {
+          "center": [
+            -0.08936952879828071,
+            -0.014594785778995693,
+            -0.0320807558096265
+          ],
+          "forward": [
+            -0.049273579156210445,
+            -0.02677931315134563,
+            -0.9984261920362498
+          ]
+        },
+        {
+          "center": [
+            -0.12180696791715022,
+            -0.015167036931773745,
+            -0.04655706837927788
+          ],
+          "forward": [
+            -0.06449492611453778,
+            -0.01009154149752467,
+            -0.9978666942148906
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:58:05+08:00"
+    },
+    {
+      "id": "stone-shrines",
+      "title": "Woodland Shrines",
+      "category": "Woodland architecture",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "Shrines1"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0735.png",
+          "skyFraction": 0.02914
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0832.png",
+          "skyFraction": 0.06243
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0894.png",
+          "skyFraction": 0.061597
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0996.png",
+          "skyFraction": 0.062667
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-1071.png",
+          "skyFraction": 0.066559
+        }
+      ],
+      "points": 320125,
+      "skyPoints": 65275,
+      "cameras": [
+        {
+          "center": [
+            -0.07617347048283558,
+            -0.2740514838690728,
+            0.19583907411213441
+          ],
+          "forward": [
+            1.8539965296326955e-07,
+            -5.872700992171076e-08,
+            -0.9999998720489103
+          ]
+        },
+        {
+          "center": [
+            -0.05621558417525481,
+            -0.27392337077831397,
+            0.15231266450971473
+          ],
+          "forward": [
+            -0.009799478602104728,
+            -0.008367876787053419,
+            -0.9999173832647195
+          ]
+        },
+        {
+          "center": [
+            -0.07734184326556345,
+            -0.2740048631359835,
+            0.11965996316497303
+          ],
+          "forward": [
+            -0.005899436026489013,
+            -0.006660615892047694,
+            -0.9999604834085183
+          ]
+        },
+        {
+          "center": [
+            -0.12730664443604847,
+            -0.27459700134601633,
+            0.10823086062674382
+          ],
+          "forward": [
+            -0.0051489301492111395,
+            0.01864746883783308,
+            -0.9998130805729204
+          ]
+        },
+        {
+          "center": [
+            -0.16241896683444915,
+            -0.2741324344642344,
+            0.1418834176302128
+          ],
+          "forward": [
+            0.00012241586826000628,
+            0.038731416668573715,
+            -0.9992493370161064
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:58:05+08:00"
+    },
+    {
+      "id": "wide-street-01",
+      "title": "Wide Street 01",
+      "category": "City street",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Sergej Majboroda",
+        "url": "https://polyhaven.com/a/wide_street_01",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "wide_street_01"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.406022
+        }
+      ],
+      "points": 85917,
+      "skyPoints": 39618,
+      "cameras": [
+        {
+          "center": [
+            -0.08409264258037259,
+            -0.18612147926561656,
+            -0.12960302080382244
+          ],
+          "forward": [
+            -1.6394632140759313e-07,
+            -4.223807748005015e-08,
+            -1.0000001006837325
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:58:05+08:00"
+    },
+    {
+      "id": "wide-street-02",
+      "title": "Wide Street 02",
+      "category": "City street",
+      "source": {
+        "name": "Poly Haven",
+        "authors": "Sergej Majboroda",
+        "url": "https://polyhaven.com/a/wide_street_02",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "photo",
+        "asset": "wide_street_02"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panorama.png",
+          "skyFraction": 0.431381
+        }
+      ],
+      "points": 89004,
+      "skyPoints": 45587,
+      "cameras": [
+        {
+          "center": [
+            0.004311682040100589,
+            -0.05302081912126914,
+            -0.19149562296875966
+          ],
+          "forward": [
+            8.79835404532514e-09,
+            6.240160770332182e-07,
+            -0.9999981301377032
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T22:58:05+08:00"
+    },
+    {
+      "id": "panocity-beijing-11-29",
+      "title": "PanoCity · Beijing 11",
+      "category": "Synthetic urban sequence · test split",
+      "source": {
+        "name": "PanoCity",
+        "authors": "Yijing Guo et al.",
+        "url": "https://huggingface.co/datasets/YijingGuo/PanoCity/tree/4aab42c4b5b4b525e8548c8b89af6422580c662b/beijing/beijing_block11",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "dataset"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "pano_0000701.png",
+          "skyFraction": 0.382579
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "pano_0000704.png",
+          "skyFraction": 0.383918
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "pano_0000707.png",
+          "skyFraction": 0.3797
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "pano_0000710.png",
+          "skyFraction": 0.373448
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "pano_0000713.png",
+          "skyFraction": 0.365713
+        }
+      ],
+      "points": 320125,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            -0.11164731503276452,
+            -0.18970206174616386,
+            0.160004231486767
+          ],
+          "forward": [
+            1.1397180310623867e-07,
+            1.952168315888514e-08,
+            -0.9999998228855649
+          ]
+        },
+        {
+          "center": [
+            -0.10596718778274053,
+            -0.18967851625659538,
+            0.09082135614716717
+          ],
+          "forward": [
+            0.13846392775211402,
+            0.0005765473686971667,
+            -0.9903670270225408
+          ]
+        },
+        {
+          "center": [
+            -0.09433826401717098,
+            -0.18951324730109903,
+            0.021841133623217518
+          ],
+          "forward": [
+            0.18075427680548062,
+            0.0009599665599990814,
+            -0.9835278514567884
+          ]
+        },
+        {
+          "center": [
+            -0.0827786877072574,
+            -0.18949693640717563,
+            -0.04563259247652945
+          ],
+          "forward": [
+            0.1482061569723947,
+            0.000505872390258677,
+            -0.9889561961373029
+          ]
+        },
+        {
+          "center": [
+            -0.07391708281616864,
+            -0.18934987544245857,
+            -0.11612657398909992
+          ],
+          "forward": [
+            0.10226647252152343,
+            0.0016839265792940594,
+            -0.9947559817030085
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T23:00:49+08:00"
+    },
+    {
+      "id": "panocity-jinan-72-15",
+      "title": "PanoCity · Jinan 72",
+      "category": "Synthetic urban sequence · test split",
+      "source": {
+        "name": "PanoCity",
+        "authors": "Yijing Guo et al.",
+        "url": "https://huggingface.co/datasets/YijingGuo/PanoCity/tree/4aab42c4b5b4b525e8548c8b89af6422580c662b/jinan/jinan_block72",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "dataset"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "pano_0000365.png",
+          "skyFraction": 0.439595
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "pano_0000368.png",
+          "skyFraction": 0.435751
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "pano_0000371.png",
+          "skyFraction": 0.433208
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "pano_0000374.png",
+          "skyFraction": 0.430629
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "pano_0000377.png",
+          "skyFraction": 0.429928
+        }
+      ],
+      "points": 320371,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            -0.023923377754404427,
+            -0.1464186312140614,
+            0.240479486848533
+          ],
+          "forward": [
+            -2.681950097560559e-07,
+            3.3262646681464503e-07,
+            -0.9999986891385455
+          ]
+        },
+        {
+          "center": [
+            -0.02373313333286784,
+            -0.14647964586457943,
+            0.16220448386883632
+          ],
+          "forward": [
+            0.0014352084694619904,
+            0.0002459695532635031,
+            -0.9999987785171705
+          ]
+        },
+        {
+          "center": [
+            -0.02350761525244837,
+            -0.14642238010584083,
+            0.08880032242634764
+          ],
+          "forward": [
+            0.0026199324374678312,
+            -0.00016255300677414652,
+            -0.9999958960532176
+          ]
+        },
+        {
+          "center": [
+            -0.023221719180673766,
+            -0.14651762765246978,
+            0.011449348244868702
+          ],
+          "forward": [
+            0.004206615287507542,
+            -0.00035647232173685595,
+            -0.999991087433727
+          ]
+        },
+        {
+          "center": [
+            -0.022890706773489727,
+            -0.1464743301116458,
+            -0.06640780178307742
+          ],
+          "forward": [
+            0.005573677908958352,
+            -0.00021406438869764344,
+            -0.9999839424707386
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T23:01:01+08:00"
+    },
+    {
+      "id": "panocity-ningbo-19-16",
+      "title": "PanoCity · Ningbo 19",
+      "category": "Synthetic urban sequence · test split",
+      "source": {
+        "name": "PanoCity",
+        "authors": "Yijing Guo et al.",
+        "url": "https://huggingface.co/datasets/YijingGuo/PanoCity/tree/4aab42c4b5b4b525e8548c8b89af6422580c662b/ningbo/ningbo_block19",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "dataset"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "pano_0000389.png",
+          "skyFraction": 0.307673
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "pano_0000392.png",
+          "skyFraction": 0.29
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "pano_0000395.png",
+          "skyFraction": 0.302545
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "pano_0000398.png",
+          "skyFraction": 0.32515
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "pano_0000401.png",
+          "skyFraction": 0.331113
+        }
+      ],
+      "points": 320125,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            0.10083326316300345,
+            -0.28747000489924596,
+            0.4763680807876257
+          ],
+          "forward": [
+            -1.2152564154988e-07,
+            -5.08091148709866e-07,
+            -1.000002034570538
+          ]
+        },
+        {
+          "center": [
+            0.0998359407814099,
+            -0.287361392327234,
+            0.2820688004535069
+          ],
+          "forward": [
+            -0.011501372676648192,
+            0.0004378991881557326,
+            -0.999934478175357
+          ]
+        },
+        {
+          "center": [
+            0.09648779058999511,
+            -0.287068886738609,
+            0.08609350537429042
+          ],
+          "forward": [
+            -0.016054360095183462,
+            0.0001165129687077382,
+            -0.9998719578483377
+          ]
+        },
+        {
+          "center": [
+            0.09338116947344967,
+            -0.286879420964775,
+            -0.10865961091144367
+          ],
+          "forward": [
+            -0.014688940150969554,
+            0.0001763099840461635,
+            -0.9998934099120331
+          ]
+        },
+        {
+          "center": [
+            0.09071526007518478,
+            -0.2865693524613797,
+            -0.3063166770530881
+          ],
+          "forward": [
+            -0.010431167893405924,
+            0.00040239701402899897,
+            -0.9999474179974335
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T23:01:01+08:00"
+    },
+    {
+      "id": "field",
+      "title": "Field (OmniPhotos)",
+      "category": "Open landscape",
+      "source": {
+        "name": "OmniPhotos",
+        "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+        "url": "https://doi.org/10.15125/BATH-00948",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "kind": "video",
+        "archiveScene": "Field"
+      },
+      "frames": [
+        {
+          "key": "view-01",
+          "sourceFrame": "panoramic-0202.png",
+          "skyFraction": 0.462458
+        },
+        {
+          "key": "view-02",
+          "sourceFrame": "panoramic-0220.png",
+          "skyFraction": 0.462521
+        },
+        {
+          "key": "view-03",
+          "sourceFrame": "panoramic-0231.png",
+          "skyFraction": 0.462402
+        },
+        {
+          "key": "view-04",
+          "sourceFrame": "panoramic-0240.png",
+          "skyFraction": 0.462942
+        },
+        {
+          "key": "view-05",
+          "sourceFrame": "panoramic-0251.png",
+          "skyFraction": 0.463421
+        },
+        {
+          "key": "view-06",
+          "sourceFrame": "panoramic-0271.png",
+          "skyFraction": 0.462141
+        }
+      ],
+      "points": 321327,
+      "skyPoints": 87000,
+      "cameras": [
+        {
+          "center": [
+            -0.1557321077865631,
+            -0.01756157540790913,
+            -0.05708467564216586
+          ],
+          "forward": [
+            2.381362840253587e-08,
+            -2.60973131105402e-07,
+            -1.0000010123460958
+          ]
+        },
+        {
+          "center": [
+            -0.16448812703521687,
+            -0.017995139812467236,
+            -0.039121817307040584
+          ],
+          "forward": [
+            -0.012215372445724348,
+            0.007574096759701554,
+            -0.9998971075400345
+          ]
+        },
+        {
+          "center": [
+            -0.156168429399402,
+            -0.01851628441215055,
+            -0.029022742100869355
+          ],
+          "forward": [
+            -0.016917635169579448,
+            0.026814616814120562,
+            -0.9994981343224434
+          ]
+        },
+        {
+          "center": [
+            -0.1453128886905937,
+            -0.01888833451034039,
+            -0.026442266857977643
+          ],
+          "forward": [
+            -0.020573414002921453,
+            0.03939885715320024,
+            -0.9990121405127763
+          ]
+        },
+        {
+          "center": [
+            -0.13474057377483212,
+            -0.018710926779658917,
+            -0.03526275647898794
+          ],
+          "forward": [
+            -0.026342488912420414,
+            0.04235204668071457,
+            -0.9987559569393831
+          ]
+        },
+        {
+          "center": [
+            -0.14080333728340289,
+            -0.017878183705959616,
+            -0.05741084276138706
+          ],
+          "forward": [
+            -0.03702657071886506,
+            0.016327398830217277,
+            -0.9991811414612177
+          ]
+        }
+      ],
+      "view": {
+        "yaw": 0.38,
+        "pitch": 0.41,
+        "distance": 2.46,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      },
+      "addedAt": "2026-12-03T23:03:47+08:00"
+    }
+  ]
+}

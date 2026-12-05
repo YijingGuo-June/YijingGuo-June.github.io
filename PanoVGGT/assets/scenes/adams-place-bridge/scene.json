@@ -1,0 +1,48 @@
+{
+  "id": "adams-place-bridge",
+  "title": "Adams Place Bridge",
+  "category": "Pedestrian bridge",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Andreas Mischok",
+    "url": "https://polyhaven.com/a/adams_place_bridge",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "adams_place_bridge"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.040183
+    }
+  ],
+  "points": 298962,
+  "skyPoints": 907,
+  "cameras": [
+    {
+      "center": [
+        0.030412527336013566,
+        -0.005821198344762199,
+        -0.017868666019866458
+      ],
+      "forward": [
+        1.6003597053115826e-07,
+        -5.738480085559772e-08,
+        -0.9999997257712563
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:58:05+08:00"
+}

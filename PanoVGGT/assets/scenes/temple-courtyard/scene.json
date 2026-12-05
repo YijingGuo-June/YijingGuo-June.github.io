@@ -1,0 +1,150 @@
+{
+  "id": "temple-courtyard",
+  "title": "Temple Courtyard",
+  "source": {
+    "name": "OmniPhotos",
+    "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+    "url": "https://doi.org/10.15125/BATH-00948",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "video",
+    "archiveScene": "Temple3"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panoramic-0357.png",
+      "skyFraction": 0.0
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "panoramic-0367.png",
+      "skyFraction": 0.0
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "panoramic-0377.png",
+      "skyFraction": 0.0
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "panoramic-0387.png",
+      "skyFraction": 0.0
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "panoramic-0396.png",
+      "skyFraction": 0.0
+    },
+    {
+      "key": "view-06",
+      "sourceFrame": "panoramic-0406.png",
+      "skyFraction": 0.0
+    },
+    {
+      "key": "view-07",
+      "sourceFrame": "panoramic-0414.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 354601,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        0.16139949978686535,
+        -0.013166491457654559,
+        0.1301311455421726
+      ],
+      "forward": [
+        -3.68299982511644e-07,
+        -1.7099776083995266e-07,
+        -1.0000008178954864
+      ]
+    },
+    {
+      "center": [
+        0.13846980955288277,
+        -0.011114972406531828,
+        0.15608686924078324
+      ],
+      "forward": [
+        -0.004129394060023994,
+        0.01874305659296205,
+        -0.9998163051763527
+      ]
+    },
+    {
+      "center": [
+        0.14614383276142714,
+        -0.0074114210195277315,
+        0.18530436325024946
+      ],
+      "forward": [
+        0.0006917697310080406,
+        0.0265728473433251,
+        -0.9996472228448106
+      ]
+    },
+    {
+      "center": [
+        0.1675036620850735,
+        -0.005832239206366641,
+        0.19647467110119782
+      ],
+      "forward": [
+        -0.00087396949680274,
+        0.024371528028042988,
+        -0.9997029313350083
+      ]
+    },
+    {
+      "center": [
+        0.1866629468709269,
+        -0.005689703697480722,
+        0.19458702199944963
+      ],
+      "forward": [
+        -0.007477110624098504,
+        0.01295496246090444,
+        -0.9998884354943627
+      ]
+    },
+    {
+      "center": [
+        0.20429211542532097,
+        -0.006267487745280771,
+        0.18002939993156017
+      ],
+      "forward": [
+        -0.01513079865021405,
+        -0.004234662307647241,
+        -0.9998768005778373
+      ]
+    },
+    {
+      "center": [
+        0.20852054831320224,
+        -0.008046138616545963,
+        0.1586582248700685
+      ],
+      "forward": [
+        -0.02449940845562315,
+        -0.011158346893734183,
+        -0.9996382850031402
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "category": "Temple courtyard",
+  "addedAt": "2026-12-03T22:55:27+08:00"
+}

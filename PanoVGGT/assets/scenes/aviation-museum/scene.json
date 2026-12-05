@@ -1,0 +1,48 @@
+{
+  "id": "aviation-museum",
+  "title": "Aviation Museum",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Sergej Majboroda",
+    "url": "https://polyhaven.com/a/aviation_museum",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "aviation_museum"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.430932
+    }
+  ],
+  "points": 100698,
+  "skyPoints": 30162,
+  "cameras": [
+    {
+      "center": [
+        0.12367824468093624,
+        -0.10108043051703204,
+        -0.040320318659063006
+      ],
+      "forward": [
+        -2.557349354503913e-07,
+        -8.245055416189473e-08,
+        -0.9999990463770898
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "category": "Aviation museum",
+  "addedAt": "2026-12-03T22:55:26+08:00"
+}

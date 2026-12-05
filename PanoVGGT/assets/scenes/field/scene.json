@@ -1,0 +1,133 @@
+{
+  "id": "field",
+  "title": "Field (OmniPhotos)",
+  "category": "Open landscape",
+  "source": {
+    "name": "OmniPhotos",
+    "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+    "url": "https://doi.org/10.15125/BATH-00948",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "video",
+    "archiveScene": "Field"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panoramic-0202.png",
+      "skyFraction": 0.462458
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "panoramic-0220.png",
+      "skyFraction": 0.462521
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "panoramic-0231.png",
+      "skyFraction": 0.462402
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "panoramic-0240.png",
+      "skyFraction": 0.462942
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "panoramic-0251.png",
+      "skyFraction": 0.463421
+    },
+    {
+      "key": "view-06",
+      "sourceFrame": "panoramic-0271.png",
+      "skyFraction": 0.462141
+    }
+  ],
+  "points": 321327,
+  "skyPoints": 87000,
+  "cameras": [
+    {
+      "center": [
+        -0.1557321077865631,
+        -0.01756157540790913,
+        -0.05708467564216586
+      ],
+      "forward": [
+        2.381362840253587e-08,
+        -2.60973131105402e-07,
+        -1.0000010123460958
+      ]
+    },
+    {
+      "center": [
+        -0.16448812703521687,
+        -0.017995139812467236,
+        -0.039121817307040584
+      ],
+      "forward": [
+        -0.012215372445724348,
+        0.007574096759701554,
+        -0.9998971075400345
+      ]
+    },
+    {
+      "center": [
+        -0.156168429399402,
+        -0.01851628441215055,
+        -0.029022742100869355
+      ],
+      "forward": [
+        -0.016917635169579448,
+        0.026814616814120562,
+        -0.9994981343224434
+      ]
+    },
+    {
+      "center": [
+        -0.1453128886905937,
+        -0.01888833451034039,
+        -0.026442266857977643
+      ],
+      "forward": [
+        -0.020573414002921453,
+        0.03939885715320024,
+        -0.9990121405127763
+      ]
+    },
+    {
+      "center": [
+        -0.13474057377483212,
+        -0.018710926779658917,
+        -0.03526275647898794
+      ],
+      "forward": [
+        -0.026342488912420414,
+        0.04235204668071457,
+        -0.9987559569393831
+      ]
+    },
+    {
+      "center": [
+        -0.14080333728340289,
+        -0.017878183705959616,
+        -0.05741084276138706
+      ],
+      "forward": [
+        -0.03702657071886506,
+        0.016327398830217277,
+        -0.9991811414612177
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T23:03:47+08:00"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "ballintoy-harbour",
+  "title": "Ballintoy Harbour",
+  "source": {
+    "name": "OmniPhotos",
+    "authors": "Tobias Bertel, Mingze Yuan, Reuben Lindroos, and Christian Richardt",
+    "url": "https://doi.org/10.15125/BATH-00948",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "video",
+    "archiveScene": "Ballintoy"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panoramic-0241.png",
+      "skyFraction": 0.443494
+    },
+    {
+      "key": "view-02",
+      "sourceFrame": "panoramic-0254.png",
+      "skyFraction": 0.443469
+    },
+    {
+      "key": "view-03",
+      "sourceFrame": "panoramic-0266.png",
+      "skyFraction": 0.444966
+    },
+    {
+      "key": "view-04",
+      "sourceFrame": "panoramic-0278.png",
+      "skyFraction": 0.445393
+    },
+    {
+      "key": "view-05",
+      "sourceFrame": "panoramic-0292.png",
+      "skyFraction": 0.446852
+    },
+    {
+      "key": "view-06",
+      "sourceFrame": "panoramic-0304.png",
+      "skyFraction": 0.446857
+    },
+    {
+      "key": "view-07",
+      "sourceFrame": "panoramic-0315.png",
+      "skyFraction": 0.445676
+    }
+  ],
+  "points": 357251,
+  "skyPoints": 87000,
+  "cameras": [
+    {
+      "center": [
+        -0.07419432445065911,
+        -0.12197694953381331,
+        0.1362977732175765
+      ],
+      "forward": [
+        -1.122648853879582e-07,
+        -1.2833652363042347e-07,
+        -0.9999994794730185
+      ]
+    },
+    {
+      "center": [
+        -0.08956632817281836,
+        -0.12305636476464038,
+        0.12513537402864564
+      ],
+      "forward": [
+        -0.010526980925025242,
+        -0.010332798866563131,
+        -0.9998909357617514
+      ]
+    },
+    {
+      "center": [
+        -0.10429747069945694,
+        -0.1225331376082734,
+        0.13335282004326965
+      ],
+      "forward": [
+        -0.01962694369029805,
+        -0.005451472822279868,
+        -0.9997928682132766
+      ]
+    },
+    {
+      "center": [
+        -0.1064359201533319,
+        -0.1221947434742859,
+        0.14516742645172936
+      ],
+      "forward": [
+        -0.024550432045344905,
+        0.0004350508913510964,
+        -0.999699238049125
+      ]
+    },
+    {
+      "center": [
+        -0.10002748225217739,
+        -0.12212880900329445,
+        0.15403394608141466
+      ],
+      "forward": [
+        -0.029828954186410073,
+        0.004516538384666369,
+        -0.9995441912526246
+      ]
+    },
+    {
+      "center": [
+        -0.09173325525598187,
+        -0.12188560061309983,
+        0.15706639422239838
+      ],
+      "forward": [
+        -0.03401844886777994,
+        0.0059397965985370504,
+        -0.9994033148393058
+      ]
+    },
+    {
+      "center": [
+        -0.08258253090658066,
+        -0.12165777359560853,
+        0.15534907806854628
+      ],
+      "forward": [
+        -0.03593841091105432,
+        0.005135531536723192,
+        -0.9993404799013845
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "category": "Coastline",
+  "addedAt": "2026-12-03T22:55:27+08:00"
+}

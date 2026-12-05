@@ -1,0 +1,48 @@
+{
+  "id": "museum-of-ethnography",
+  "title": "Museum of Ethnography",
+  "category": "Museum",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Oliksiy Yakovlyev",
+    "url": "https://polyhaven.com/a/museum_of_ethnography",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "museum_of_ethnography"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 322374,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        -0.29404367221847644,
+        -0.023311415637791967,
+        0.1009613397476023
+      ],
+      "forward": [
+        4.5714519281148114e-08,
+        -1.8862077544312683e-07,
+        -1.0000004850571402
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

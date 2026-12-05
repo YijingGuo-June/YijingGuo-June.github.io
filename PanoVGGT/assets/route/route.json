@@ -1,0 +1,3865 @@
+{
+  "title": "York University campus drive",
+  "routeLabel": "YUTO MMS · 2.39 km source drive",
+  "followDistance": 0.33,
+  "source": {
+    "name": "YUTO MMS",
+    "url": "https://ausmlab.github.io/yutomms/download.html",
+    "paper": "https://doi.org/10.1177/02783649241261079",
+    "data": "https://zenodo.org/records/10576909",
+    "authors": "Yujia Zhang, SeyedMostafa Ahmadi, Jungwon Kang, Zahra Arjmandi, Gunho Sohn (AUSM Lab)",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "sourceSummary": {
+    "first_frame": "IMG49044.jpg",
+    "last_frame": "IMG65838.jpg",
+    "recorded_views": 2800,
+    "surveyed_horizontal_path_m": 2393.0,
+    "source_seconds": 351.49,
+    "sampled_view_count": 201,
+    "median_sample_spacing_m": 12.03,
+    "maximum_sample_spacing_m": 21.19,
+    "reference_record": "https://zenodo.org/records/13235145",
+    "reference_archive_member": "GroundTruth_LBP_YU_campus_UTM_Zone_17N_r.txt"
+  },
+  "id": "yuto-mms",
+  "points": 620000,
+  "skyPoints": 0,
+  "view": {
+    "yaw": 1.092672078679134,
+    "pitch": 1.08,
+    "distance": 2.1013520503815024,
+    "target": [
+      -0.0348224089833445,
+      0.010290999837116238,
+      0.025343058749125368
+    ]
+  },
+  "frames": [
+    {
+      "image": "frames/0000.webp",
+      "source": "IMG49044.jpg",
+      "skyFraction": 0.449816,
+      "originalIndex": 0
+    },
+    {
+      "image": "frames/0001.webp",
+      "source": "IMG49128.jpg",
+      "skyFraction": 0.451275,
+      "originalIndex": 14
+    },
+    {
+      "image": "frames/0002.webp",
+      "source": "IMG49212.jpg",
+      "skyFraction": 0.454469,
+      "originalIndex": 28
+    },
+    {
+      "image": "frames/0003.webp",
+      "source": "IMG49296.jpg",
+      "skyFraction": 0.456905,
+      "originalIndex": 42
+    },
+    {
+      "image": "frames/0004.webp",
+      "source": "IMG49380.jpg",
+      "skyFraction": 0.453029,
+      "originalIndex": 56
+    },
+    {
+      "image": "frames/0005.webp",
+      "source": "IMG49464.jpg",
+      "skyFraction": 0.430336,
+      "originalIndex": 70
+    },
+    {
+      "image": "frames/0006.webp",
+      "source": "IMG49548.jpg",
+      "skyFraction": 0.411325,
+      "originalIndex": 84
+    },
+    {
+      "image": "frames/0007.webp",
+      "source": "IMG49632.jpg",
+      "skyFraction": 0.378516,
+      "originalIndex": 98
+    },
+    {
+      "image": "frames/0008.webp",
+      "source": "IMG49716.jpg",
+      "skyFraction": 0.354687,
+      "originalIndex": 112
+    },
+    {
+      "image": "frames/0009.webp",
+      "source": "IMG49800.jpg",
+      "skyFraction": 0.378069,
+      "originalIndex": 126
+    },
+    {
+      "image": "frames/0010.webp",
+      "source": "IMG49884.jpg",
+      "skyFraction": 0.431885,
+      "originalIndex": 140
+    },
+    {
+      "image": "frames/0011.webp",
+      "source": "IMG49968.jpg",
+      "skyFraction": 0.41175,
+      "originalIndex": 154
+    },
+    {
+      "image": "frames/0012.webp",
+      "source": "IMG50052.jpg",
+      "skyFraction": 0.382757,
+      "originalIndex": 168
+    },
+    {
+      "image": "frames/0013.webp",
+      "source": "IMG50136.jpg",
+      "skyFraction": 0.370964,
+      "originalIndex": 182
+    },
+    {
+      "image": "frames/0014.webp",
+      "source": "IMG50220.jpg",
+      "skyFraction": 0.385409,
+      "originalIndex": 196
+    },
+    {
+      "image": "frames/0015.webp",
+      "source": "IMG50304.jpg",
+      "skyFraction": 0.367017,
+      "originalIndex": 210
+    },
+    {
+      "image": "frames/0016.webp",
+      "source": "IMG50388.jpg",
+      "skyFraction": 0.373394,
+      "originalIndex": 224
+    },
+    {
+      "image": "frames/0017.webp",
+      "source": "IMG50472.jpg",
+      "skyFraction": 0.363834,
+      "originalIndex": 238
+    },
+    {
+      "image": "frames/0018.webp",
+      "source": "IMG50556.jpg",
+      "skyFraction": 0.357683,
+      "originalIndex": 252
+    },
+    {
+      "image": "frames/0019.webp",
+      "source": "IMG50640.jpg",
+      "skyFraction": 0.346134,
+      "originalIndex": 266
+    },
+    {
+      "image": "frames/0020.webp",
+      "source": "IMG50724.jpg",
+      "skyFraction": 0.353684,
+      "originalIndex": 280
+    },
+    {
+      "image": "frames/0021.webp",
+      "source": "IMG50808.jpg",
+      "skyFraction": 0.416524,
+      "originalIndex": 294
+    },
+    {
+      "image": "frames/0022.webp",
+      "source": "IMG50892.jpg",
+      "skyFraction": 0.438401,
+      "originalIndex": 308
+    },
+    {
+      "image": "frames/0023.webp",
+      "source": "IMG50976.jpg",
+      "skyFraction": 0.444472,
+      "originalIndex": 322
+    },
+    {
+      "image": "frames/0024.webp",
+      "source": "IMG51060.jpg",
+      "skyFraction": 0.444055,
+      "originalIndex": 336
+    },
+    {
+      "image": "frames/0025.webp",
+      "source": "IMG51144.jpg",
+      "skyFraction": 0.445383,
+      "originalIndex": 350
+    },
+    {
+      "image": "frames/0026.webp",
+      "source": "IMG51228.jpg",
+      "skyFraction": 0.445243,
+      "originalIndex": 364
+    },
+    {
+      "image": "frames/0027.webp",
+      "source": "IMG51312.jpg",
+      "skyFraction": 0.448508,
+      "originalIndex": 378
+    },
+    {
+      "image": "frames/0028.webp",
+      "source": "IMG51396.jpg",
+      "skyFraction": 0.447761,
+      "originalIndex": 392
+    },
+    {
+      "image": "frames/0029.webp",
+      "source": "IMG51480.jpg",
+      "skyFraction": 0.446516,
+      "originalIndex": 406
+    },
+    {
+      "image": "frames/0030.webp",
+      "source": "IMG51564.jpg",
+      "skyFraction": 0.446218,
+      "originalIndex": 420
+    },
+    {
+      "image": "frames/0031.webp",
+      "source": "IMG51648.jpg",
+      "skyFraction": 0.444923,
+      "originalIndex": 434
+    },
+    {
+      "image": "frames/0032.webp",
+      "source": "IMG51732.jpg",
+      "skyFraction": 0.44499,
+      "originalIndex": 448
+    },
+    {
+      "image": "frames/0033.webp",
+      "source": "IMG51816.jpg",
+      "skyFraction": 0.445556,
+      "originalIndex": 462
+    },
+    {
+      "image": "frames/0034.webp",
+      "source": "IMG51900.jpg",
+      "skyFraction": 0.440876,
+      "originalIndex": 476
+    },
+    {
+      "image": "frames/0035.webp",
+      "source": "IMG51984.jpg",
+      "skyFraction": 0.436715,
+      "originalIndex": 490
+    },
+    {
+      "image": "frames/0036.webp",
+      "source": "IMG52068.jpg",
+      "skyFraction": 0.427975,
+      "originalIndex": 504
+    },
+    {
+      "image": "frames/0037.webp",
+      "source": "IMG52152.jpg",
+      "skyFraction": 0.437097,
+      "originalIndex": 518
+    },
+    {
+      "image": "frames/0038.webp",
+      "source": "IMG52236.jpg",
+      "skyFraction": 0.438293,
+      "originalIndex": 532
+    },
+    {
+      "image": "frames/0039.webp",
+      "source": "IMG52320.jpg",
+      "skyFraction": 0.43828,
+      "originalIndex": 546
+    },
+    {
+      "image": "frames/0040.webp",
+      "source": "IMG52404.jpg",
+      "skyFraction": 0.437098,
+      "originalIndex": 560
+    },
+    {
+      "image": "frames/0041.webp",
+      "source": "IMG52488.jpg",
+      "skyFraction": 0.434734,
+      "originalIndex": 574
+    },
+    {
+      "image": "frames/0042.webp",
+      "source": "IMG52572.jpg",
+      "skyFraction": 0.43239,
+      "originalIndex": 588
+    },
+    {
+      "image": "frames/0043.webp",
+      "source": "IMG52656.jpg",
+      "skyFraction": 0.430222,
+      "originalIndex": 602
+    },
+    {
+      "image": "frames/0044.webp",
+      "source": "IMG52740.jpg",
+      "skyFraction": 0.412332,
+      "originalIndex": 616
+    },
+    {
+      "image": "frames/0045.webp",
+      "source": "IMG52824.jpg",
+      "skyFraction": 0.391161,
+      "originalIndex": 630
+    },
+    {
+      "image": "frames/0046.webp",
+      "source": "IMG52908.jpg",
+      "skyFraction": 0.394417,
+      "originalIndex": 644
+    },
+    {
+      "image": "frames/0047.webp",
+      "source": "IMG52992.jpg",
+      "skyFraction": 0.3985,
+      "originalIndex": 658
+    },
+    {
+      "image": "frames/0048.webp",
+      "source": "IMG53076.jpg",
+      "skyFraction": 0.401393,
+      "originalIndex": 672
+    },
+    {
+      "image": "frames/0049.webp",
+      "source": "IMG53160.jpg",
+      "skyFraction": 0.410677,
+      "originalIndex": 686
+    },
+    {
+      "image": "frames/0050.webp",
+      "source": "IMG53244.jpg",
+      "skyFraction": 0.422918,
+      "originalIndex": 700
+    },
+    {
+      "image": "frames/0051.webp",
+      "source": "IMG53328.jpg",
+      "skyFraction": 0.427356,
+      "originalIndex": 714
+    },
+    {
+      "image": "frames/0052.webp",
+      "source": "IMG53412.jpg",
+      "skyFraction": 0.431722,
+      "originalIndex": 728
+    },
+    {
+      "image": "frames/0053.webp",
+      "source": "IMG53496.jpg",
+      "skyFraction": 0.43339,
+      "originalIndex": 742
+    },
+    {
+      "image": "frames/0054.webp",
+      "source": "IMG53580.jpg",
+      "skyFraction": 0.435583,
+      "originalIndex": 756
+    },
+    {
+      "image": "frames/0055.webp",
+      "source": "IMG53664.jpg",
+      "skyFraction": 0.436694,
+      "originalIndex": 770
+    },
+    {
+      "image": "frames/0056.webp",
+      "source": "IMG53748.jpg",
+      "skyFraction": 0.43623,
+      "originalIndex": 784
+    },
+    {
+      "image": "frames/0057.webp",
+      "source": "IMG53832.jpg",
+      "skyFraction": 0.433249,
+      "originalIndex": 798
+    },
+    {
+      "image": "frames/0058.webp",
+      "source": "IMG53916.jpg",
+      "skyFraction": 0.430832,
+      "originalIndex": 812
+    },
+    {
+      "image": "frames/0059.webp",
+      "source": "IMG54000.jpg",
+      "skyFraction": 0.430066,
+      "originalIndex": 826
+    },
+    {
+      "image": "frames/0060.webp",
+      "source": "IMG54084.jpg",
+      "skyFraction": 0.429002,
+      "originalIndex": 840
+    },
+    {
+      "image": "frames/0061.webp",
+      "source": "IMG54168.jpg",
+      "skyFraction": 0.423222,
+      "originalIndex": 854
+    },
+    {
+      "image": "frames/0062.webp",
+      "source": "IMG54252.jpg",
+      "skyFraction": 0.412138,
+      "originalIndex": 868
+    },
+    {
+      "image": "frames/0063.webp",
+      "source": "IMG54336.jpg",
+      "skyFraction": 0.392939,
+      "originalIndex": 882
+    },
+    {
+      "image": "frames/0064.webp",
+      "source": "IMG54420.jpg",
+      "skyFraction": 0.390774,
+      "originalIndex": 896
+    },
+    {
+      "image": "frames/0065.webp",
+      "source": "IMG54504.jpg",
+      "skyFraction": 0.386108,
+      "originalIndex": 910
+    },
+    {
+      "image": "frames/0066.webp",
+      "source": "IMG54588.jpg",
+      "skyFraction": 0.407362,
+      "originalIndex": 924
+    },
+    {
+      "image": "frames/0067.webp",
+      "source": "IMG54672.jpg",
+      "skyFraction": 0.434898,
+      "originalIndex": 938
+    },
+    {
+      "image": "frames/0068.webp",
+      "source": "IMG54756.jpg",
+      "skyFraction": 0.438984,
+      "originalIndex": 952
+    },
+    {
+      "image": "frames/0069.webp",
+      "source": "IMG54840.jpg",
+      "skyFraction": 0.444025,
+      "originalIndex": 966
+    },
+    {
+      "image": "frames/0070.webp",
+      "source": "IMG54924.jpg",
+      "skyFraction": 0.443106,
+      "originalIndex": 980
+    },
+    {
+      "image": "frames/0071.webp",
+      "source": "IMG55008.jpg",
+      "skyFraction": 0.438364,
+      "originalIndex": 994
+    },
+    {
+      "image": "frames/0072.webp",
+      "source": "IMG55092.jpg",
+      "skyFraction": 0.428344,
+      "originalIndex": 1008
+    },
+    {
+      "image": "frames/0073.webp",
+      "source": "IMG55176.jpg",
+      "skyFraction": 0.423566,
+      "originalIndex": 1022
+    },
+    {
+      "image": "frames/0074.webp",
+      "source": "IMG55260.jpg",
+      "skyFraction": 0.421097,
+      "originalIndex": 1036
+    },
+    {
+      "image": "frames/0075.webp",
+      "source": "IMG55344.jpg",
+      "skyFraction": 0.418975,
+      "originalIndex": 1050
+    },
+    {
+      "image": "frames/0076.webp",
+      "source": "IMG55428.jpg",
+      "skyFraction": 0.399644,
+      "originalIndex": 1064
+    },
+    {
+      "image": "frames/0077.webp",
+      "source": "IMG55512.jpg",
+      "skyFraction": 0.398971,
+      "originalIndex": 1078
+    },
+    {
+      "image": "frames/0078.webp",
+      "source": "IMG55596.jpg",
+      "skyFraction": 0.425469,
+      "originalIndex": 1092
+    },
+    {
+      "image": "frames/0079.webp",
+      "source": "IMG55680.jpg",
+      "skyFraction": 0.407103,
+      "originalIndex": 1106
+    },
+    {
+      "image": "frames/0080.webp",
+      "source": "IMG55764.jpg",
+      "skyFraction": 0.418334,
+      "originalIndex": 1120
+    },
+    {
+      "image": "frames/0081.webp",
+      "source": "IMG55848.jpg",
+      "skyFraction": 0.436055,
+      "originalIndex": 1134
+    },
+    {
+      "image": "frames/0082.webp",
+      "source": "IMG55932.jpg",
+      "skyFraction": 0.441586,
+      "originalIndex": 1148
+    },
+    {
+      "image": "frames/0083.webp",
+      "source": "IMG56016.jpg",
+      "skyFraction": 0.433813,
+      "originalIndex": 1162
+    },
+    {
+      "image": "frames/0084.webp",
+      "source": "IMG56100.jpg",
+      "skyFraction": 0.433752,
+      "originalIndex": 1176
+    },
+    {
+      "image": "frames/0085.webp",
+      "source": "IMG56184.jpg",
+      "skyFraction": 0.431553,
+      "originalIndex": 1190
+    },
+    {
+      "image": "frames/0086.webp",
+      "source": "IMG56268.jpg",
+      "skyFraction": 0.419396,
+      "originalIndex": 1204
+    },
+    {
+      "image": "frames/0087.webp",
+      "source": "IMG56352.jpg",
+      "skyFraction": 0.415321,
+      "originalIndex": 1218
+    },
+    {
+      "image": "frames/0088.webp",
+      "source": "IMG56436.jpg",
+      "skyFraction": 0.41691,
+      "originalIndex": 1232
+    },
+    {
+      "image": "frames/0089.webp",
+      "source": "IMG56520.jpg",
+      "skyFraction": 0.401229,
+      "originalIndex": 1246
+    },
+    {
+      "image": "frames/0090.webp",
+      "source": "IMG56604.jpg",
+      "skyFraction": 0.395928,
+      "originalIndex": 1260
+    },
+    {
+      "image": "frames/0091.webp",
+      "source": "IMG56688.jpg",
+      "skyFraction": 0.356591,
+      "originalIndex": 1274
+    },
+    {
+      "image": "frames/0092.webp",
+      "source": "IMG56772.jpg",
+      "skyFraction": 0.350189,
+      "originalIndex": 1288
+    },
+    {
+      "image": "frames/0093.webp",
+      "source": "IMG56856.jpg",
+      "skyFraction": 0.378291,
+      "originalIndex": 1302
+    },
+    {
+      "image": "frames/0094.webp",
+      "source": "IMG56940.jpg",
+      "skyFraction": 0.371793,
+      "originalIndex": 1316
+    },
+    {
+      "image": "frames/0095.webp",
+      "source": "IMG57024.jpg",
+      "skyFraction": 0.357799,
+      "originalIndex": 1330
+    },
+    {
+      "image": "frames/0096.webp",
+      "source": "IMG57108.jpg",
+      "skyFraction": 0.336386,
+      "originalIndex": 1344
+    },
+    {
+      "image": "frames/0097.webp",
+      "source": "IMG57192.jpg",
+      "skyFraction": 0.347716,
+      "originalIndex": 1358
+    },
+    {
+      "image": "frames/0098.webp",
+      "source": "IMG57276.jpg",
+      "skyFraction": 0.35988,
+      "originalIndex": 1372
+    },
+    {
+      "image": "frames/0099.webp",
+      "source": "IMG57360.jpg",
+      "skyFraction": 0.394413,
+      "originalIndex": 1386
+    },
+    {
+      "image": "frames/0100.webp",
+      "source": "IMG57444.jpg",
+      "skyFraction": 0.386078,
+      "originalIndex": 1400
+    },
+    {
+      "image": "frames/0101.webp",
+      "source": "IMG57528.jpg",
+      "skyFraction": 0.360665,
+      "originalIndex": 1414
+    },
+    {
+      "image": "frames/0102.webp",
+      "source": "IMG57612.jpg",
+      "skyFraction": 0.285599,
+      "originalIndex": 1428
+    },
+    {
+      "image": "frames/0103.webp",
+      "source": "IMG57696.jpg",
+      "skyFraction": 0.2586,
+      "originalIndex": 1442
+    },
+    {
+      "image": "frames/0104.webp",
+      "source": "IMG57780.jpg",
+      "skyFraction": 0.23873,
+      "originalIndex": 1456
+    },
+    {
+      "image": "frames/0105.webp",
+      "source": "IMG57864.jpg",
+      "skyFraction": 0.274964,
+      "originalIndex": 1470
+    },
+    {
+      "image": "frames/0106.webp",
+      "source": "IMG57948.jpg",
+      "skyFraction": 0.284626,
+      "originalIndex": 1484
+    },
+    {
+      "image": "frames/0107.webp",
+      "source": "IMG58032.jpg",
+      "skyFraction": 0.268522,
+      "originalIndex": 1498
+    },
+    {
+      "image": "frames/0108.webp",
+      "source": "IMG58116.jpg",
+      "skyFraction": 0.287822,
+      "originalIndex": 1512
+    },
+    {
+      "image": "frames/0109.webp",
+      "source": "IMG58200.jpg",
+      "skyFraction": 0.281022,
+      "originalIndex": 1526
+    },
+    {
+      "image": "frames/0110.webp",
+      "source": "IMG58284.jpg",
+      "skyFraction": 0.256788,
+      "originalIndex": 1540
+    },
+    {
+      "image": "frames/0111.webp",
+      "source": "IMG58368.jpg",
+      "skyFraction": 0.225882,
+      "originalIndex": 1554
+    },
+    {
+      "image": "frames/0112.webp",
+      "source": "IMG58452.jpg",
+      "skyFraction": 0.162421,
+      "originalIndex": 1568
+    },
+    {
+      "image": "frames/0113.webp",
+      "source": "IMG58536.jpg",
+      "skyFraction": 0.291552,
+      "originalIndex": 1582
+    },
+    {
+      "image": "frames/0114.webp",
+      "source": "IMG58620.jpg",
+      "skyFraction": 0.314869,
+      "originalIndex": 1596
+    },
+    {
+      "image": "frames/0115.webp",
+      "source": "IMG58704.jpg",
+      "skyFraction": 0.312734,
+      "originalIndex": 1610
+    },
+    {
+      "image": "frames/0116.webp",
+      "source": "IMG58788.jpg",
+      "skyFraction": 0.31825,
+      "originalIndex": 1624
+    },
+    {
+      "image": "frames/0117.webp",
+      "source": "IMG58872.jpg",
+      "skyFraction": 0.325536,
+      "originalIndex": 1638
+    },
+    {
+      "image": "frames/0118.webp",
+      "source": "IMG58956.jpg",
+      "skyFraction": 0.329887,
+      "originalIndex": 1652
+    },
+    {
+      "image": "frames/0119.webp",
+      "source": "IMG59040.jpg",
+      "skyFraction": 0.302962,
+      "originalIndex": 1666
+    },
+    {
+      "image": "frames/0120.webp",
+      "source": "IMG59124.jpg",
+      "skyFraction": 0.306954,
+      "originalIndex": 1680
+    },
+    {
+      "image": "frames/0121.webp",
+      "source": "IMG59208.jpg",
+      "skyFraction": 0.352322,
+      "originalIndex": 1694
+    },
+    {
+      "image": "frames/0122.webp",
+      "source": "IMG59292.jpg",
+      "skyFraction": 0.367701,
+      "originalIndex": 1708
+    },
+    {
+      "image": "frames/0123.webp",
+      "source": "IMG59376.jpg",
+      "skyFraction": 0.268923,
+      "originalIndex": 1722
+    },
+    {
+      "image": "frames/0124.webp",
+      "source": "IMG59460.jpg",
+      "skyFraction": 0.357562,
+      "originalIndex": 1736
+    },
+    {
+      "image": "frames/0125.webp",
+      "source": "IMG59544.jpg",
+      "skyFraction": 0.36951,
+      "originalIndex": 1750
+    },
+    {
+      "image": "frames/0126.webp",
+      "source": "IMG59628.jpg",
+      "skyFraction": 0.317774,
+      "originalIndex": 1764
+    },
+    {
+      "image": "frames/0127.webp",
+      "source": "IMG59712.jpg",
+      "skyFraction": 0.319513,
+      "originalIndex": 1778
+    },
+    {
+      "image": "frames/0128.webp",
+      "source": "IMG59796.jpg",
+      "skyFraction": 0.282671,
+      "originalIndex": 1792
+    },
+    {
+      "image": "frames/0129.webp",
+      "source": "IMG59880.jpg",
+      "skyFraction": 0.354206,
+      "originalIndex": 1806
+    },
+    {
+      "image": "frames/0130.webp",
+      "source": "IMG59964.jpg",
+      "skyFraction": 0.341727,
+      "originalIndex": 1820
+    },
+    {
+      "image": "frames/0131.webp",
+      "source": "IMG60048.jpg",
+      "skyFraction": 0.383138,
+      "originalIndex": 1834
+    },
+    {
+      "image": "frames/0132.webp",
+      "source": "IMG60132.jpg",
+      "skyFraction": 0.411322,
+      "originalIndex": 1848
+    },
+    {
+      "image": "frames/0133.webp",
+      "source": "IMG60216.jpg",
+      "skyFraction": 0.418753,
+      "originalIndex": 1862
+    },
+    {
+      "image": "frames/0134.webp",
+      "source": "IMG60300.jpg",
+      "skyFraction": 0.420562,
+      "originalIndex": 1876
+    },
+    {
+      "image": "frames/0135.webp",
+      "source": "IMG60384.jpg",
+      "skyFraction": 0.419185,
+      "originalIndex": 1890
+    },
+    {
+      "image": "frames/0136.webp",
+      "source": "IMG60468.jpg",
+      "skyFraction": 0.415224,
+      "originalIndex": 1904
+    },
+    {
+      "image": "frames/0137.webp",
+      "source": "IMG60552.jpg",
+      "skyFraction": 0.409775,
+      "originalIndex": 1918
+    },
+    {
+      "image": "frames/0138.webp",
+      "source": "IMG60636.jpg",
+      "skyFraction": 0.403447,
+      "originalIndex": 1932
+    },
+    {
+      "image": "frames/0139.webp",
+      "source": "IMG60720.jpg",
+      "skyFraction": 0.380885,
+      "originalIndex": 1946
+    },
+    {
+      "image": "frames/0140.webp",
+      "source": "IMG60804.jpg",
+      "skyFraction": 0.350189,
+      "originalIndex": 1960
+    },
+    {
+      "image": "frames/0141.webp",
+      "source": "IMG60888.jpg",
+      "skyFraction": 0.318337,
+      "originalIndex": 1974
+    },
+    {
+      "image": "frames/0142.webp",
+      "source": "IMG60972.jpg",
+      "skyFraction": 0.284719,
+      "originalIndex": 1988
+    },
+    {
+      "image": "frames/0143.webp",
+      "source": "IMG61056.jpg",
+      "skyFraction": 0.319856,
+      "originalIndex": 2002
+    },
+    {
+      "image": "frames/0144.webp",
+      "source": "IMG61140.jpg",
+      "skyFraction": 0.337864,
+      "originalIndex": 2016
+    },
+    {
+      "image": "frames/0145.webp",
+      "source": "IMG61224.jpg",
+      "skyFraction": 0.329439,
+      "originalIndex": 2030
+    },
+    {
+      "image": "frames/0146.webp",
+      "source": "IMG61308.jpg",
+      "skyFraction": 0.321771,
+      "originalIndex": 2044
+    },
+    {
+      "image": "frames/0147.webp",
+      "source": "IMG61392.jpg",
+      "skyFraction": 0.320478,
+      "originalIndex": 2058
+    },
+    {
+      "image": "frames/0148.webp",
+      "source": "IMG61476.jpg",
+      "skyFraction": 0.314484,
+      "originalIndex": 2072
+    },
+    {
+      "image": "frames/0149.webp",
+      "source": "IMG61560.jpg",
+      "skyFraction": 0.293382,
+      "originalIndex": 2086
+    },
+    {
+      "image": "frames/0150.webp",
+      "source": "IMG61644.jpg",
+      "skyFraction": 0.283031,
+      "originalIndex": 2100
+    },
+    {
+      "image": "frames/0151.webp",
+      "source": "IMG61728.jpg",
+      "skyFraction": 0.279831,
+      "originalIndex": 2114
+    },
+    {
+      "image": "frames/0152.webp",
+      "source": "IMG61812.jpg",
+      "skyFraction": 0.271767,
+      "originalIndex": 2128
+    },
+    {
+      "image": "frames/0153.webp",
+      "source": "IMG61896.jpg",
+      "skyFraction": 0.296069,
+      "originalIndex": 2142
+    },
+    {
+      "image": "frames/0154.webp",
+      "source": "IMG61980.jpg",
+      "skyFraction": 0.308506,
+      "originalIndex": 2156
+    },
+    {
+      "image": "frames/0155.webp",
+      "source": "IMG62064.jpg",
+      "skyFraction": 0.339038,
+      "originalIndex": 2170
+    },
+    {
+      "image": "frames/0156.webp",
+      "source": "IMG62148.jpg",
+      "skyFraction": 0.369829,
+      "originalIndex": 2184
+    },
+    {
+      "image": "frames/0157.webp",
+      "source": "IMG62232.jpg",
+      "skyFraction": 0.388184,
+      "originalIndex": 2198
+    },
+    {
+      "image": "frames/0158.webp",
+      "source": "IMG62316.jpg",
+      "skyFraction": 0.315231,
+      "originalIndex": 2212
+    },
+    {
+      "image": "frames/0159.webp",
+      "source": "IMG62400.jpg",
+      "skyFraction": 0.333587,
+      "originalIndex": 2226
+    },
+    {
+      "image": "frames/0160.webp",
+      "source": "IMG62484.jpg",
+      "skyFraction": 0.316751,
+      "originalIndex": 2240
+    },
+    {
+      "image": "frames/0161.webp",
+      "source": "IMG62568.jpg",
+      "skyFraction": 0.37015,
+      "originalIndex": 2254
+    },
+    {
+      "image": "frames/0162.webp",
+      "source": "IMG62652.jpg",
+      "skyFraction": 0.372583,
+      "originalIndex": 2268
+    },
+    {
+      "image": "frames/0163.webp",
+      "source": "IMG62736.jpg",
+      "skyFraction": 0.362433,
+      "originalIndex": 2282
+    },
+    {
+      "image": "frames/0164.webp",
+      "source": "IMG62820.jpg",
+      "skyFraction": 0.359826,
+      "originalIndex": 2296
+    },
+    {
+      "image": "frames/0165.webp",
+      "source": "IMG62904.jpg",
+      "skyFraction": 0.359168,
+      "originalIndex": 2310
+    },
+    {
+      "image": "frames/0166.webp",
+      "source": "IMG62988.jpg",
+      "skyFraction": 0.342047,
+      "originalIndex": 2324
+    },
+    {
+      "image": "frames/0167.webp",
+      "source": "IMG63072.jpg",
+      "skyFraction": 0.366402,
+      "originalIndex": 2338
+    },
+    {
+      "image": "frames/0168.webp",
+      "source": "IMG63156.jpg",
+      "skyFraction": 0.387597,
+      "originalIndex": 2352
+    },
+    {
+      "image": "frames/0169.webp",
+      "source": "IMG63240.jpg",
+      "skyFraction": 0.401474,
+      "originalIndex": 2366
+    },
+    {
+      "image": "frames/0170.webp",
+      "source": "IMG63324.jpg",
+      "skyFraction": 0.388914,
+      "originalIndex": 2380
+    },
+    {
+      "image": "frames/0171.webp",
+      "source": "IMG63408.jpg",
+      "skyFraction": 0.384708,
+      "originalIndex": 2394
+    },
+    {
+      "image": "frames/0172.webp",
+      "source": "IMG63492.jpg",
+      "skyFraction": 0.385346,
+      "originalIndex": 2408
+    },
+    {
+      "image": "frames/0173.webp",
+      "source": "IMG63576.jpg",
+      "skyFraction": 0.424289,
+      "originalIndex": 2422
+    },
+    {
+      "image": "frames/0174.webp",
+      "source": "IMG63660.jpg",
+      "skyFraction": 0.382543,
+      "originalIndex": 2436
+    },
+    {
+      "image": "frames/0175.webp",
+      "source": "IMG63744.jpg",
+      "skyFraction": 0.428551,
+      "originalIndex": 2450
+    },
+    {
+      "image": "frames/0176.webp",
+      "source": "IMG63828.jpg",
+      "skyFraction": 0.432293,
+      "originalIndex": 2464
+    },
+    {
+      "image": "frames/0177.webp",
+      "source": "IMG63912.jpg",
+      "skyFraction": 0.442312,
+      "originalIndex": 2478
+    },
+    {
+      "image": "frames/0178.webp",
+      "source": "IMG63996.jpg",
+      "skyFraction": 0.439778,
+      "originalIndex": 2492
+    },
+    {
+      "image": "frames/0179.webp",
+      "source": "IMG64080.jpg",
+      "skyFraction": 0.417331,
+      "originalIndex": 2506
+    },
+    {
+      "image": "frames/0180.webp",
+      "source": "IMG64164.jpg",
+      "skyFraction": 0.349212,
+      "originalIndex": 2520
+    },
+    {
+      "image": "frames/0181.webp",
+      "source": "IMG64248.jpg",
+      "skyFraction": 0.38676,
+      "originalIndex": 2534
+    },
+    {
+      "image": "frames/0182.webp",
+      "source": "IMG64332.jpg",
+      "skyFraction": 0.404973,
+      "originalIndex": 2548
+    },
+    {
+      "image": "frames/0183.webp",
+      "source": "IMG64416.jpg",
+      "skyFraction": 0.393271,
+      "originalIndex": 2562
+    },
+    {
+      "image": "frames/0184.webp",
+      "source": "IMG64500.jpg",
+      "skyFraction": 0.391297,
+      "originalIndex": 2576
+    },
+    {
+      "image": "frames/0185.webp",
+      "source": "IMG64584.jpg",
+      "skyFraction": 0.341287,
+      "originalIndex": 2590
+    },
+    {
+      "image": "frames/0186.webp",
+      "source": "IMG64668.jpg",
+      "skyFraction": 0.34274,
+      "originalIndex": 2604
+    },
+    {
+      "image": "frames/0187.webp",
+      "source": "IMG64752.jpg",
+      "skyFraction": 0.344103,
+      "originalIndex": 2618
+    },
+    {
+      "image": "frames/0188.webp",
+      "source": "IMG64836.jpg",
+      "skyFraction": 0.332853,
+      "originalIndex": 2632
+    },
+    {
+      "image": "frames/0189.webp",
+      "source": "IMG64920.jpg",
+      "skyFraction": 0.371691,
+      "originalIndex": 2646
+    },
+    {
+      "image": "frames/0190.webp",
+      "source": "IMG65004.jpg",
+      "skyFraction": 0.373084,
+      "originalIndex": 2660
+    },
+    {
+      "image": "frames/0191.webp",
+      "source": "IMG65088.jpg",
+      "skyFraction": 0.35339,
+      "originalIndex": 2674
+    },
+    {
+      "image": "frames/0192.webp",
+      "source": "IMG65172.jpg",
+      "skyFraction": 0.357754,
+      "originalIndex": 2688
+    },
+    {
+      "image": "frames/0193.webp",
+      "source": "IMG65256.jpg",
+      "skyFraction": 0.388713,
+      "originalIndex": 2702
+    },
+    {
+      "image": "frames/0194.webp",
+      "source": "IMG65340.jpg",
+      "skyFraction": 0.414231,
+      "originalIndex": 2716
+    },
+    {
+      "image": "frames/0195.webp",
+      "source": "IMG65424.jpg",
+      "skyFraction": 0.435837,
+      "originalIndex": 2730
+    },
+    {
+      "image": "frames/0196.webp",
+      "source": "IMG65508.jpg",
+      "skyFraction": 0.443933,
+      "originalIndex": 2744
+    },
+    {
+      "image": "frames/0197.webp",
+      "source": "IMG65592.jpg",
+      "skyFraction": 0.44453,
+      "originalIndex": 2758
+    },
+    {
+      "image": "frames/0198.webp",
+      "source": "IMG65676.jpg",
+      "skyFraction": 0.440251,
+      "originalIndex": 2772
+    },
+    {
+      "image": "frames/0199.webp",
+      "source": "IMG65760.jpg",
+      "skyFraction": 0.442599,
+      "originalIndex": 2786
+    },
+    {
+      "image": "frames/0200.webp",
+      "source": "IMG65838.jpg",
+      "skyFraction": 0.446287,
+      "originalIndex": 2799
+    }
+  ],
+  "pointCounts": [
+    4408,
+    7770,
+    10865,
+    14137,
+    17736,
+    21628,
+    25725,
+    29922,
+    33903,
+    37800,
+    41842,
+    46108,
+    50540,
+    54489,
+    58509,
+    62067,
+    65565,
+    68734,
+    71857,
+    75080,
+    78401,
+    81968,
+    85321,
+    88614,
+    91877,
+    95272,
+    98513,
+    101714,
+    104784,
+    107744,
+    110392,
+    113040,
+    115943,
+    118812,
+    121733,
+    124958,
+    128493,
+    132133,
+    135732,
+    139494,
+    143288,
+    146930,
+    150560,
+    154041,
+    157540,
+    160898,
+    163860,
+    166324,
+    168514,
+    171388,
+    174375,
+    177441,
+    180786,
+    184157,
+    187568,
+    190964,
+    194185,
+    197393,
+    200503,
+    203128,
+    205736,
+    208736,
+    212089,
+    216115,
+    220527,
+    225186,
+    229230,
+    233339,
+    237109,
+    240884,
+    244659,
+    248470,
+    252363,
+    256659,
+    261616,
+    266588,
+    270827,
+    275211,
+    278878,
+    282558,
+    286261,
+    289613,
+    293291,
+    297159,
+    301234,
+    304842,
+    308176,
+    311328,
+    314605,
+    317892,
+    320899,
+    324203,
+    327660,
+    331257,
+    335356,
+    338548,
+    341733,
+    345726,
+    349893,
+    354118,
+    358437,
+    362673,
+    366501,
+    370191,
+    373203,
+    376070,
+    378719,
+    381936,
+    384991,
+    388193,
+    391311,
+    394275,
+    397280,
+    399832,
+    402008,
+    403882,
+    405617,
+    407511,
+    409606,
+    411667,
+    413846,
+    416961,
+    420086,
+    422921,
+    426103,
+    429419,
+    432556,
+    435652,
+    438856,
+    441864,
+    444676,
+    447312,
+    449719,
+    451858,
+    453962,
+    455921,
+    457761,
+    459431,
+    461033,
+    462661,
+    464221,
+    465775,
+    467449,
+    469450,
+    471637,
+    473695,
+    475945,
+    478289,
+    480907,
+    482742,
+    483853,
+    484738,
+    485567,
+    486806,
+    488443,
+    491300,
+    494222,
+    497517,
+    500988,
+    503971,
+    506496,
+    509130,
+    511745,
+    514120,
+    516377,
+    518678,
+    520853,
+    522878,
+    524842,
+    526743,
+    528376,
+    530650,
+    532831,
+    535319,
+    537494,
+    540176,
+    542689,
+    544964,
+    547302,
+    549653,
+    552427,
+    555545,
+    558465,
+    561838,
+    565913,
+    569880,
+    574019,
+    576683,
+    580148,
+    583599,
+    587135,
+    590387,
+    593487,
+    596431,
+    599734,
+    602959,
+    606101,
+    609311,
+    612959,
+    616355,
+    620000
+  ],
+  "cameras": [
+    {
+      "center": [
+        -0.4225923081187256,
+        -0.013356529667862466,
+        0.9221646509784255
+      ],
+      "forward": [
+        3.412836234274436e-17,
+        0.06020440346374675,
+        -0.9981860697302755
+      ]
+    },
+    {
+      "center": [
+        -0.4225619088521038,
+        -0.01313321352620735,
+        0.9112546453805606
+      ],
+      "forward": [
+        0.035901134592116815,
+        0.06638706687936205,
+        -0.9971478656077812
+      ]
+    },
+    {
+      "center": [
+        -0.42103118653530675,
+        -0.012718130505044709,
+        0.8958889782125238
+      ],
+      "forward": [
+        0.07027616865296983,
+        0.09385581497319788,
+        -0.9931023845078495
+      ]
+    },
+    {
+      "center": [
+        -0.4193230607384836,
+        -0.012093275716673619,
+        0.8756509866806574
+      ],
+      "forward": [
+        0.057094033281188596,
+        0.07122978961884856,
+        -0.9958245771392374
+      ]
+    },
+    {
+      "center": [
+        -0.4180843267854998,
+        -0.01144072188478679,
+        0.8470641501829789
+      ],
+      "forward": [
+        0.03364208613982822,
+        0.03747089709691514,
+        -0.998731266112618
+      ]
+    },
+    {
+      "center": [
+        -0.41692833721426187,
+        -0.010916244025773344,
+        0.8144651915209769
+      ],
+      "forward": [
+        -0.01100239300078241,
+        0.046306110250120734,
+        -0.9988667035704816
+      ]
+    },
+    {
+      "center": [
+        -0.4171292114766871,
+        -0.010196780648437057,
+        0.7788208079481455
+      ],
+      "forward": [
+        -0.04179958439262532,
+        0.041776060400969026,
+        -0.9982522504467387
+      ]
+    },
+    {
+      "center": [
+        -0.41781541318652227,
+        -0.009483539081534296,
+        0.7440689060986805
+      ],
+      "forward": [
+        -0.04545104741370713,
+        0.04621319511122094,
+        -0.9978970602655413
+      ]
+    },
+    {
+      "center": [
+        -0.4193004685141197,
+        -0.008664493173791022,
+        0.7078372651275812
+      ],
+      "forward": [
+        -0.0432970075235728,
+        0.04965889845900917,
+        -0.9978273212050979
+      ]
+    },
+    {
+      "center": [
+        -0.4207609850983638,
+        -0.008170058115934412,
+        0.6812394946512451
+      ],
+      "forward": [
+        -0.04624447637182456,
+        0.05297341570139269,
+        -0.9975245689375392
+      ]
+    },
+    {
+      "center": [
+        -0.4219460934501052,
+        -0.007342655271818422,
+        0.6433489507493867
+      ],
+      "forward": [
+        -0.037906600066175966,
+        0.040232438012533456,
+        -0.9984710514596756
+      ]
+    },
+    {
+      "center": [
+        -0.422743132260812,
+        -0.006548094599304611,
+        0.6013952301011991
+      ],
+      "forward": [
+        -0.03742033854593739,
+        0.04311859164007367,
+        -0.9983689224520582
+      ]
+    },
+    {
+      "center": [
+        -0.423390428856066,
+        -0.005754299738907568,
+        0.5621613459297918
+      ],
+      "forward": [
+        -0.03695745685834077,
+        0.04686707734749681,
+        -0.9982172225740586
+      ]
+    },
+    {
+      "center": [
+        -0.42385842327335604,
+        -0.005095916682967973,
+        0.5311099147306898
+      ],
+      "forward": [
+        -0.04755871500145038,
+        0.046964021596359415,
+        -0.9977637742987603
+      ]
+    },
+    {
+      "center": [
+        -0.42486617786487013,
+        -0.004531416592734188,
+        0.4998436959475834
+      ],
+      "forward": [
+        -0.05164592195905118,
+        0.042936400674589405,
+        -0.9977420329133732
+      ]
+    },
+    {
+      "center": [
+        -0.42550982303436335,
+        -0.004030505460485779,
+        0.47349426707122466
+      ],
+      "forward": [
+        -0.045925162372055295,
+        0.036392776332122394,
+        -0.9982817464483363
+      ]
+    },
+    {
+      "center": [
+        -0.4261428308108316,
+        -0.003717170376059452,
+        0.45344161362601537
+      ],
+      "forward": [
+        -0.03511567612587032,
+        0.03187862832754166,
+        -0.9988746880095507
+      ]
+    },
+    {
+      "center": [
+        -0.4264293841035543,
+        -0.0034092371160487226,
+        0.4381970850992391
+      ],
+      "forward": [
+        -0.031235950285496316,
+        0.024995405921904832,
+        -0.9991994521078167
+      ]
+    },
+    {
+      "center": [
+        -0.42523502618288045,
+        -0.00323991993112412,
+        0.42591260915159074
+      ],
+      "forward": [
+        0.28388350962509445,
+        0.03732954338806872,
+        -0.9581318584377504
+      ]
+    },
+    {
+      "center": [
+        -0.4166911648522298,
+        -0.0028881534048542114,
+        0.4154648398432711
+      ],
+      "forward": [
+        0.8011188948764967,
+        0.047635421618632774,
+        -0.5966065561817738
+      ]
+    },
+    {
+      "center": [
+        -0.3997577663146674,
+        -0.0027194783888518296,
+        0.409472904805064
+      ],
+      "forward": [
+        0.9776100260700163,
+        0.037095421593543045,
+        -0.20712934756856533
+      ]
+    },
+    {
+      "center": [
+        -0.3772426137534378,
+        -0.0026264803180747055,
+        0.4074361398515885
+      ],
+      "forward": [
+        0.9986324383894071,
+        0.026751215091257732,
+        -0.044917986236789796
+      ]
+    },
+    {
+      "center": [
+        -0.3520523256819959,
+        -0.0024811455338223007,
+        0.4072024277267936
+      ],
+      "forward": [
+        0.9993068037660744,
+        0.02786432782144476,
+        -0.024687875200016432
+      ]
+    },
+    {
+      "center": [
+        -0.3260075597892732,
+        -0.0023037168311362145,
+        0.40687607920291247
+      ],
+      "forward": [
+        0.9993802187245209,
+        0.02505170065798253,
+        -0.02473036021314504
+      ]
+    },
+    {
+      "center": [
+        -0.3003358484768056,
+        -0.0022049728851499645,
+        0.406203392189103
+      ],
+      "forward": [
+        0.9989697385930006,
+        0.025002531510741385,
+        -0.037872612710065416
+      ]
+    },
+    {
+      "center": [
+        -0.2722466968617016,
+        -0.0019283993840733887,
+        0.4054448223685564
+      ],
+      "forward": [
+        0.9973080011094203,
+        0.03921970668096021,
+        -0.061956158136153586
+      ]
+    },
+    {
+      "center": [
+        -0.24612468216494543,
+        -0.0015839041200676224,
+        0.4038559406115909
+      ],
+      "forward": [
+        0.9936891007538441,
+        0.037539271209733036,
+        -0.1057013441733782
+      ]
+    },
+    {
+      "center": [
+        -0.2199205358169988,
+        -0.0012177136270688455,
+        0.40068297689195065
+      ],
+      "forward": [
+        0.9890843349760678,
+        0.030441917964712614,
+        -0.1441716613470877
+      ]
+    },
+    {
+      "center": [
+        -0.20203037176948868,
+        -0.0009715146573295304,
+        0.3987602872526547
+      ],
+      "forward": [
+        0.9940551078230684,
+        0.02753969962708138,
+        -0.10533758852051889
+      ]
+    },
+    {
+      "center": [
+        -0.1917374476129742,
+        -0.0008194364082660681,
+        0.398122897009087
+      ],
+      "forward": [
+        0.9954701143965285,
+        0.034178276683996395,
+        -0.08871920167739739
+      ]
+    },
+    {
+      "center": [
+        -0.18726118311771794,
+        -0.0007821688577426016,
+        0.3979387699589234
+      ],
+      "forward": [
+        0.9939794089171604,
+        0.03832071685636042,
+        -0.10264724695922005
+      ]
+    },
+    {
+      "center": [
+        -0.18078020142066012,
+        -0.0007676018935864256,
+        0.3965972804942496
+      ],
+      "forward": [
+        0.9466202057003485,
+        0.04528093109454449,
+        -0.31915485808466243
+      ]
+    },
+    {
+      "center": [
+        -0.17036869806545063,
+        -0.0007059212395831037,
+        0.38908772244598877
+      ],
+      "forward": [
+        0.634260999420071,
+        0.050147211612086386,
+        -0.7714909213867558
+      ]
+    },
+    {
+      "center": [
+        -0.16355815390029058,
+        -0.0004145941520400008,
+        0.37490904773043665
+      ],
+      "forward": [
+        0.19774714952408307,
+        0.04014285004015732,
+        -0.9794307614353112
+      ]
+    },
+    {
+      "center": [
+        -0.16174059407372177,
+        -0.00011213935535667088,
+        0.3537577701990031
+      ],
+      "forward": [
+        -0.01809818986699776,
+        0.038285342793379834,
+        -0.9991029416685407
+      ]
+    },
+    {
+      "center": [
+        -0.16204044480010815,
+        0.00014922735618806162,
+        0.33087009176171145
+      ],
+      "forward": [
+        -0.03618448697620312,
+        0.0387273656771969,
+        -0.9985944492385151
+      ]
+    },
+    {
+      "center": [
+        -0.16289274152364816,
+        0.000524116975546726,
+        0.30332060721199466
+      ],
+      "forward": [
+        -0.04933684493255106,
+        0.038224149927582135,
+        -0.9980504947618708
+      ]
+    },
+    {
+      "center": [
+        -0.16379744782320793,
+        0.0008803429227691348,
+        0.2755716732099109
+      ],
+      "forward": [
+        -0.049921403637557246,
+        0.036105168133549186,
+        -0.9981003307748697
+      ]
+    },
+    {
+      "center": [
+        -0.16515994130846037,
+        0.001236166236921469,
+        0.24363479648819938
+      ],
+      "forward": [
+        -0.05322040649070935,
+        0.0337208677622794,
+        -0.998013272161409
+      ]
+    },
+    {
+      "center": [
+        -0.16569429656255058,
+        0.0015616332076214328,
+        0.21092767505912746
+      ],
+      "forward": [
+        -0.03886526317406611,
+        0.029217453019807948,
+        -0.9988172163901892
+      ]
+    },
+    {
+      "center": [
+        -0.1654011846148514,
+        0.001990535088217447,
+        0.17952111239332608
+      ],
+      "forward": [
+        0.0023476008693013484,
+        0.04270583086849135,
+        -0.999084931715012
+      ]
+    },
+    {
+      "center": [
+        -0.1637355398679204,
+        0.0023438147289477893,
+        0.15168726937429783
+      ],
+      "forward": [
+        0.06543889026599083,
+        0.04655676536670053,
+        -0.9967698928234868
+      ]
+    },
+    {
+      "center": [
+        -0.16033160028844423,
+        0.002834995462763623,
+        0.1251088087052177
+      ],
+      "forward": [
+        0.11092272390940414,
+        0.0561518324417476,
+        -0.9922414630693237
+      ]
+    },
+    {
+      "center": [
+        -0.15730893934474768,
+        0.0032001977871581612,
+        0.10145729902779246
+      ],
+      "forward": [
+        0.08869734259201831,
+        0.04983626990119514,
+        -0.9948111014757773
+      ]
+    },
+    {
+      "center": [
+        -0.15568464275072524,
+        0.00361297603783311,
+        0.07899671731059058
+      ],
+      "forward": [
+        0.024304729354137307,
+        0.03951080509253519,
+        -0.9989235087893175
+      ]
+    },
+    {
+      "center": [
+        -0.15542748389290464,
+        0.003977180469005757,
+        0.05845490081142444
+      ],
+      "forward": [
+        -0.017332967894643645,
+        0.03944830258226208,
+        -0.9990712685526202
+      ]
+    },
+    {
+      "center": [
+        -0.1554204364263181,
+        0.004118295213601248,
+        0.04642310716415875
+      ],
+      "forward": [
+        -0.015012486441680462,
+        0.03698672627142562,
+        -0.9992029860496621
+      ]
+    },
+    {
+      "center": [
+        -0.15540954442635113,
+        0.004181605238170278,
+        0.04223088533620136
+      ],
+      "forward": [
+        -0.012642313948015984,
+        0.04225772568989999,
+        -0.9990267546555281
+      ]
+    },
+    {
+      "center": [
+        -0.15536487944067012,
+        0.004226662370176043,
+        0.0401158885124698
+      ],
+      "forward": [
+        -0.004557455808751898,
+        0.054627535501445515,
+        -0.9984964005751796
+      ]
+    },
+    {
+      "center": [
+        -0.15464290980626605,
+        0.0043958217096505825,
+        0.03222143853319419
+      ],
+      "forward": [
+        0.13594321711858565,
+        0.049894278539842137,
+        -0.9894594497443732
+      ]
+    },
+    {
+      "center": [
+        -0.15039321479047688,
+        0.0045219762183275666,
+        0.019716336688929734
+      ],
+      "forward": [
+        0.4862508563693642,
+        0.05192523361729829,
+        -0.87227511416631
+      ]
+    },
+    {
+      "center": [
+        -0.13914668038575348,
+        0.0046234268905125655,
+        0.009049315012878421
+      ],
+      "forward": [
+        0.8504161961731148,
+        0.03915790748093568,
+        -0.5246512666220914
+      ]
+    },
+    {
+      "center": [
+        -0.12032207721704317,
+        0.004668016141884482,
+        0.0027871626877749747
+      ],
+      "forward": [
+        0.978270609834183,
+        0.031140406474691306,
+        -0.20498021616547943
+      ]
+    },
+    {
+      "center": [
+        -0.09620566825064562,
+        0.004740475720406877,
+        0.00037712159689396634
+      ],
+      "forward": [
+        0.9952628892356835,
+        0.026671715675546485,
+        -0.09349011120520997
+      ]
+    },
+    {
+      "center": [
+        -0.068287777162593,
+        0.0048595082585619585,
+        -0.0012620673510096775
+      ],
+      "forward": [
+        0.9968071915867331,
+        0.025517979524767663,
+        -0.07565880994268522
+      ]
+    },
+    {
+      "center": [
+        -0.04083200973575543,
+        0.004935186746825675,
+        -0.003317658096655377
+      ],
+      "forward": [
+        0.9954657244801767,
+        0.02027902650349558,
+        -0.09293412973298619
+      ]
+    },
+    {
+      "center": [
+        -0.02004513396017492,
+        0.004948922658034197,
+        -0.005402217426941472
+      ],
+      "forward": [
+        0.9941608048796027,
+        0.01434111893265929,
+        -0.10695151400938753
+      ]
+    },
+    {
+      "center": [
+        -0.0008809416530219554,
+        0.0050268159281288815,
+        -0.006820743861352399
+      ],
+      "forward": [
+        0.9956317256165441,
+        0.015163737569042568,
+        -0.09212778087395915
+      ]
+    },
+    {
+      "center": [
+        0.008436109320471976,
+        0.005059295835939946,
+        -0.007333727987913076
+      ],
+      "forward": [
+        0.9958454711269825,
+        -0.003316420767511334,
+        -0.09099889553819418
+      ]
+    },
+    {
+      "center": [
+        0.012119393315604781,
+        0.005053314122935462,
+        -0.007411689659042987
+      ],
+      "forward": [
+        0.996002730831443,
+        0.005589629975100529,
+        -0.08914772130037765
+      ]
+    },
+    {
+      "center": [
+        0.017130323179287758,
+        0.005057644940871958,
+        -0.007933518499396365
+      ],
+      "forward": [
+        0.9969073357653458,
+        0.004761382329796709,
+        -0.0784416543397051
+      ]
+    },
+    {
+      "center": [
+        0.03071496991614167,
+        0.005040472431091016,
+        -0.00869923405742807
+      ],
+      "forward": [
+        0.9955523089216483,
+        0.0019242021094133242,
+        -0.09419075138790056
+      ]
+    },
+    {
+      "center": [
+        0.049802133799172726,
+        0.004938827147448245,
+        -0.010317857342034395
+      ],
+      "forward": [
+        0.9952249746860824,
+        0.00734032000761719,
+        -0.09733123580471201
+      ]
+    },
+    {
+      "center": [
+        0.07296404610212899,
+        0.004969574312390052,
+        -0.012264731907468815
+      ],
+      "forward": [
+        0.9922207050919871,
+        0.00846604504964933,
+        -0.12420305337622527
+      ]
+    },
+    {
+      "center": [
+        0.10009153576041394,
+        0.0049451494388834645,
+        -0.015729202719914764
+      ],
+      "forward": [
+        0.9853133982680613,
+        0.008856680580624563,
+        -0.1705258525929065
+      ]
+    },
+    {
+      "center": [
+        0.1308456843218693,
+        0.005035364244873455,
+        -0.02132535106997185
+      ],
+      "forward": [
+        0.9710361468848275,
+        0.011225173973846031,
+        -0.23866880171552543
+      ]
+    },
+    {
+      "center": [
+        0.16428304190665097,
+        0.00517214312471133,
+        -0.02972520517256236
+      ],
+      "forward": [
+        0.9577161601912153,
+        0.012234921879718816,
+        -0.2874544541230692
+      ]
+    },
+    {
+      "center": [
+        0.20202138746880682,
+        0.005300062987757224,
+        -0.04106611619882873
+      ],
+      "forward": [
+        0.9374960618377427,
+        0.018383877137060634,
+        -0.34750995251954014
+      ]
+    },
+    {
+      "center": [
+        0.2323361765302986,
+        0.005381406987852247,
+        -0.05259779488137125
+      ],
+      "forward": [
+        0.9082108835743802,
+        0.020055612698777904,
+        -0.41803201235828874
+      ]
+    },
+    {
+      "center": [
+        0.26312026249065595,
+        0.005392702208478489,
+        -0.06761302705372864
+      ],
+      "forward": [
+        0.8687014760999431,
+        0.02158496524132413,
+        -0.49486547131246816
+      ]
+    },
+    {
+      "center": [
+        0.2911484482876225,
+        0.005472999153313053,
+        -0.08600096803101565
+      ],
+      "forward": [
+        0.804994930056415,
+        0.020276458767641257,
+        -0.5929350957763522
+      ]
+    },
+    {
+      "center": [
+        0.31451382329634997,
+        0.005452960040273341,
+        -0.10423947041955299
+      ],
+      "forward": [
+        0.7432271865867984,
+        -0.00044572015929667127,
+        -0.669038975286053
+      ]
+    },
+    {
+      "center": [
+        0.3396560723835334,
+        0.005417405797820795,
+        -0.12811964533582362
+      ],
+      "forward": [
+        0.6928488045815687,
+        0.02290918605074654,
+        -0.7207188794421745
+      ]
+    },
+    {
+      "center": [
+        0.3633097634251916,
+        0.005315953953174929,
+        -0.15420856344121384
+      ],
+      "forward": [
+        0.6122227284349534,
+        0.02447979540949305,
+        -0.7903063142885617
+      ]
+    },
+    {
+      "center": [
+        0.381775633254528,
+        0.0051979120699867975,
+        -0.18021236144609842
+      ],
+      "forward": [
+        0.524298122404359,
+        0.01880497871238031,
+        -0.8513271119956715
+      ]
+    },
+    {
+      "center": [
+        0.39660407110265633,
+        0.0051797167286531335,
+        -0.2086631001742409
+      ],
+      "forward": [
+        0.42839213739202486,
+        0.02875489802703113,
+        -0.9031352791581932
+      ]
+    },
+    {
+      "center": [
+        0.40846731147175536,
+        0.005102506943285338,
+        -0.2291539515944947
+      ],
+      "forward": [
+        0.35185512672403774,
+        0.031977824952581356,
+        -0.9355080910977271
+      ]
+    },
+    {
+      "center": [
+        0.4180122562396394,
+        0.004798648613647347,
+        -0.2562798683437608
+      ],
+      "forward": [
+        0.28026583296907265,
+        0.029268367887579597,
+        -0.9594761203445082
+      ]
+    },
+    {
+      "center": [
+        0.42503637242152814,
+        0.004640350944593639,
+        -0.2808810773410292
+      ],
+      "forward": [
+        0.22501706636203514,
+        0.019136359632334198,
+        -0.974166884874376
+      ]
+    },
+    {
+      "center": [
+        0.4312801592291224,
+        0.004323711960911052,
+        -0.3069858529020118
+      ],
+      "forward": [
+        0.1631688121490524,
+        0.014756595289878839,
+        -0.9864878010585423
+      ]
+    },
+    {
+      "center": [
+        0.4356492370463892,
+        0.004119543740141728,
+        -0.3342955171736577
+      ],
+      "forward": [
+        0.08079448468331267,
+        0.02767925833428438,
+        -0.9963463804836258
+      ]
+    },
+    {
+      "center": [
+        0.4373672565074829,
+        0.003973893474354254,
+        -0.35757245496633927
+      ],
+      "forward": [
+        0.03854631640875441,
+        0.0025366550086839807,
+        -0.9992535948760369
+      ]
+    },
+    {
+      "center": [
+        0.43692845075325565,
+        0.0038412510170517957,
+        -0.38638595039170864
+      ],
+      "forward": [
+        -0.13206592427572983,
+        0.018814274142555956,
+        -0.9910623667225419
+      ]
+    },
+    {
+      "center": [
+        0.43127416022349996,
+        0.0036318822179221034,
+        -0.4113723386403057
+      ],
+      "forward": [
+        -0.39003716399394683,
+        0.016972444950731747,
+        -0.9206426814003104
+      ]
+    },
+    {
+      "center": [
+        0.4203415795786686,
+        0.003601318347657467,
+        -0.4296767774663213
+      ],
+      "forward": [
+        -0.686296704030904,
+        0.01199752238998786,
+        -0.7272227261938531
+      ]
+    },
+    {
+      "center": [
+        0.4031461535181594,
+        0.0034656203233714706,
+        -0.4402367364350374
+      ],
+      "forward": [
+        -0.9541443202358777,
+        0.017629544265809628,
+        -0.29882740056861395
+      ]
+    },
+    {
+      "center": [
+        0.3839759091244965,
+        0.003291069139186157,
+        -0.4404869239644667
+      ],
+      "forward": [
+        -0.9556556086912774,
+        0.03455368149724335,
+        0.292452390436275
+      ]
+    },
+    {
+      "center": [
+        0.36864390841628225,
+        0.003405393914214407,
+        -0.4295684364405624
+      ],
+      "forward": [
+        -0.5686721202463882,
+        0.026914550483964156,
+        0.8221238511481852
+      ]
+    },
+    {
+      "center": [
+        0.3601517392009562,
+        0.0034252840097138727,
+        -0.41065982092408093
+      ],
+      "forward": [
+        -0.2988603367034646,
+        0.018422519128758304,
+        0.954119022939194
+      ]
+    },
+    {
+      "center": [
+        0.35513565470351216,
+        0.003479836522926044,
+        -0.3934019727297191
+      ],
+      "forward": [
+        -0.3212148577111312,
+        0.017309105478075838,
+        0.9468481451918078
+      ]
+    },
+    {
+      "center": [
+        0.348397052546672,
+        0.0035263323485624563,
+        -0.38165121987165723
+      ],
+      "forward": [
+        -0.6515563299771399,
+        0.010475009867697959,
+        0.7585279316116132
+      ]
+    },
+    {
+      "center": [
+        0.33530817765102394,
+        0.003417793232870763,
+        -0.37494592400074894
+      ],
+      "forward": [
+        -0.9683819975894542,
+        0.03172396788626154,
+        0.24744675509331243
+      ]
+    },
+    {
+      "center": [
+        0.3191746826919996,
+        0.003471482112254985,
+        -0.3733629746805282
+      ],
+      "forward": [
+        -0.9992924725297653,
+        0.02208283893739484,
+        0.030445074639644982
+      ]
+    },
+    {
+      "center": [
+        0.3023600091349293,
+        0.0034023343675890615,
+        -0.37452579226278176
+      ],
+      "forward": [
+        -0.9904672922157876,
+        0.0069740116917024406,
+        -0.13757145856481318
+      ]
+    },
+    {
+      "center": [
+        0.2852046297180612,
+        0.0033865868747957875,
+        -0.37967013054984855
+      ],
+      "forward": [
+        -0.9031604493980573,
+        0.03256329883603645,
+        -0.4280663899583968
+      ]
+    },
+    {
+      "center": [
+        0.27431017029263366,
+        0.003240600031094926,
+        -0.3888298913961097
+      ],
+      "forward": [
+        -0.5788518586104835,
+        0.015949212360456787,
+        -0.815276731182897
+      ]
+    },
+    {
+      "center": [
+        0.2705866258283528,
+        0.003058564052112392,
+        -0.402603012080121
+      ],
+      "forward": [
+        -0.12550968899059098,
+        0.01801350564457041,
+        -0.9919288440124514
+      ]
+    },
+    {
+      "center": [
+        0.2703922542674535,
+        0.002697512549446013,
+        -0.42214529349053415
+      ],
+      "forward": [
+        0.00435822312193143,
+        0.020178391532650636,
+        -0.9997868964966358
+      ]
+    },
+    {
+      "center": [
+        0.2711279256824126,
+        0.0023882559652524987,
+        -0.44426726535435257
+      ],
+      "forward": [
+        -0.02219701160032323,
+        0.0005725147469801757,
+        -0.9997534520584961
+      ]
+    },
+    {
+      "center": [
+        0.27070890188494356,
+        0.002005230317577402,
+        -0.47061829773557035
+      ],
+      "forward": [
+        -0.034162804223133655,
+        0.015608200911435258,
+        -0.9992943944963968
+      ]
+    },
+    {
+      "center": [
+        0.2705850991908758,
+        0.0017084089259559003,
+        -0.4929947313167733
+      ],
+      "forward": [
+        -0.03448070331211937,
+        0.009210410687907502,
+        -0.9993629217827034
+      ]
+    },
+    {
+      "center": [
+        0.27028982665972623,
+        0.001417831396014441,
+        -0.5154284837122741
+      ],
+      "forward": [
+        -0.029822470667487378,
+        0.009210016198312982,
+        -0.9995127792304177
+      ]
+    },
+    {
+      "center": [
+        0.26987226811981907,
+        0.0012347498127014168,
+        -0.5370703797253992
+      ],
+      "forward": [
+        -0.0762812280913186,
+        0.011214137762438863,
+        -0.9970232782413485
+      ]
+    },
+    {
+      "center": [
+        0.2653454258065181,
+        0.0009238686843835654,
+        -0.5571435514750969
+      ],
+      "forward": [
+        -0.4331851353372403,
+        0.01263267197146554,
+        -0.9012164302328926
+      ]
+    },
+    {
+      "center": [
+        0.2540910953292665,
+        0.0007476363283569573,
+        -0.5694768954472187
+      ],
+      "forward": [
+        -0.8458239614931491,
+        0.021318689011248327,
+        -0.5330359646992663
+      ]
+    },
+    {
+      "center": [
+        0.2339601152461409,
+        0.0006485281937362082,
+        -0.5752118665185527
+      ],
+      "forward": [
+        -0.9964565784218673,
+        0.011148751724120361,
+        -0.08336661594894669
+      ]
+    },
+    {
+      "center": [
+        0.2131077144641438,
+        0.0005243864848900981,
+        -0.5746941784061351
+      ],
+      "forward": [
+        -0.9955406593784424,
+        0.02340952889529649,
+        0.09138265415951066
+      ]
+    },
+    {
+      "center": [
+        0.18724473400751443,
+        0.0004899938354039527,
+        -0.5729689352071871
+      ],
+      "forward": [
+        -0.9986583770864402,
+        0.02347093606185845,
+        0.04615800077405599
+      ]
+    },
+    {
+      "center": [
+        0.16458092913967928,
+        0.00041203469908850636,
+        -0.5722236215745824
+      ],
+      "forward": [
+        -0.9993023222281895,
+        0.020458284669902852,
+        0.031246237816944446
+      ]
+    },
+    {
+      "center": [
+        0.14493514515813344,
+        0.0003935750468348567,
+        -0.5716027050514227
+      ],
+      "forward": [
+        -0.9979205193391315,
+        0.03939988196870823,
+        0.05101261003683457
+      ]
+    },
+    {
+      "center": [
+        0.1261479268317077,
+        0.000325511649521413,
+        -0.5708394084809877
+      ],
+      "forward": [
+        -0.9983411776200674,
+        0.02867141892507999,
+        0.049928376751099755
+      ]
+    },
+    {
+      "center": [
+        0.10521002688364427,
+        0.00026239492897639206,
+        -0.5707201614091523
+      ],
+      "forward": [
+        -0.9996660907409652,
+        0.021081230824177358,
+        0.014942848778398748
+      ]
+    },
+    {
+      "center": [
+        0.08538957825488336,
+        0.00013740279869282543,
+        -0.571100689179512
+      ],
+      "forward": [
+        -0.9994431531409931,
+        0.02296487746252506,
+        0.024207396446556263
+      ]
+    },
+    {
+      "center": [
+        0.06952620290059264,
+        2.9772238689215608e-05,
+        -0.5705390323253855
+      ],
+      "forward": [
+        -0.9981882889692926,
+        0.01493257223405568,
+        0.05828514434254166
+      ]
+    },
+    {
+      "center": [
+        0.06040129822693427,
+        -4.6836471964330366e-05,
+        -0.5700817474724971
+      ],
+      "forward": [
+        -0.9980465849206103,
+        0.01198119585228858,
+        0.061314478504315977
+      ]
+    },
+    {
+      "center": [
+        0.05646427231561861,
+        -0.00019532767877950428,
+        -0.5699521957958046
+      ],
+      "forward": [
+        -0.9990074902720135,
+        0.020765738545313203,
+        0.03940581788366549
+      ]
+    },
+    {
+      "center": [
+        0.05344087355489197,
+        -0.00022523973336657405,
+        -0.5700642423346102
+      ],
+      "forward": [
+        -0.9992521687972485,
+        0.028205766029217375,
+        -0.026448779115495483
+      ]
+    },
+    {
+      "center": [
+        0.04885922498680286,
+        -0.00026539354554785114,
+        -0.5706903203361805
+      ],
+      "forward": [
+        -0.9813179861997378,
+        0.028882268126650967,
+        -0.1902125772622616
+      ]
+    },
+    {
+      "center": [
+        0.042547356304782125,
+        -0.0002876048851746389,
+        -0.5732015149996076
+      ],
+      "forward": [
+        -0.8706896197925489,
+        0.0143168833341387,
+        -0.49162446322076325
+      ]
+    },
+    {
+      "center": [
+        0.03741232352299794,
+        -0.0003855151716895383,
+        -0.5783471370602064
+      ],
+      "forward": [
+        -0.5780525627912291,
+        0.0030679231452161804,
+        -0.8159937637617505
+      ]
+    },
+    {
+      "center": [
+        0.032614902111044994,
+        -0.0005439309514266335,
+        -0.5859737982117628
+      ],
+      "forward": [
+        -0.5747167734301087,
+        0.00016743994212800194,
+        -0.8183523704993778
+      ]
+    },
+    {
+      "center": [
+        0.024180257875423123,
+        -0.0008141506383197879,
+        -0.59367639939249
+      ],
+      "forward": [
+        -0.8524801659166882,
+        0.005514618190693687,
+        -0.5227304809410552
+      ]
+    },
+    {
+      "center": [
+        0.009294462513225705,
+        -0.0010730623985244373,
+        -0.5979498224049127
+      ],
+      "forward": [
+        -0.999181946471502,
+        -0.009764131321638196,
+        -0.03924410254999556
+      ]
+    },
+    {
+      "center": [
+        -0.0064864871161975845,
+        -0.0013547056869724402,
+        -0.5975529372638226
+      ],
+      "forward": [
+        -0.9964833047137373,
+        0.02038981366263946,
+        0.08127286709346557
+      ]
+    },
+    {
+      "center": [
+        -0.020963438979024147,
+        -0.0014283620215306894,
+        -0.5975201938635034
+      ],
+      "forward": [
+        -0.999159894380452,
+        0.02404298166489405,
+        -0.03318795706737094
+      ]
+    },
+    {
+      "center": [
+        -0.03676403731975829,
+        -0.0014851629982674862,
+        -0.5974091350963419
+      ],
+      "forward": [
+        -0.9963589136807524,
+        0.021097211909622212,
+        0.08260643303370392
+      ]
+    },
+    {
+      "center": [
+        -0.04995864970576108,
+        -0.0014668580662195215,
+        -0.5962683099689807
+      ],
+      "forward": [
+        -0.993330680339665,
+        0.025696876608665174,
+        0.11240031151423713
+      ]
+    },
+    {
+      "center": [
+        -0.06392648855190318,
+        -0.0014665996627446492,
+        -0.5944974106805057
+      ],
+      "forward": [
+        -0.9740047650186133,
+        0.019635712826462707,
+        0.2256748911661029
+      ]
+    },
+    {
+      "center": [
+        -0.07387246681790523,
+        -0.0014186409627200192,
+        -0.5899362578935484
+      ],
+      "forward": [
+        -0.7754874254649106,
+        0.0485324747313189,
+        0.6294949180432347
+      ]
+    },
+    {
+      "center": [
+        -0.07953120315228415,
+        -0.001160343464620244,
+        -0.5806741004204186
+      ],
+      "forward": [
+        -0.22133578487074218,
+        0.04915889534501015,
+        0.9739578396132509
+      ]
+    },
+    {
+      "center": [
+        -0.07800768217238675,
+        -0.0009319841825285031,
+        -0.5712499878949839
+      ],
+      "forward": [
+        0.4635673765929513,
+        0.04313340408094499,
+        0.8850111845683754
+      ]
+    },
+    {
+      "center": [
+        -0.06798668197135298,
+        -0.0007794513436453409,
+        -0.5643202667714725
+      ],
+      "forward": [
+        0.9819750252371674,
+        0.03813098923992587,
+        0.18512449181577575
+      ]
+    },
+    {
+      "center": [
+        -0.05357713529106332,
+        -0.0007653264546643595,
+        -0.5643436342099137
+      ],
+      "forward": [
+        0.9976060180877618,
+        0.024676271303681937,
+        -0.0646011943359209
+      ]
+    },
+    {
+      "center": [
+        -0.03521767148444969,
+        -0.0007154461527686412,
+        -0.5653190954395784
+      ],
+      "forward": [
+        0.9975075521836686,
+        0.023702138656986654,
+        -0.06645970177205658
+      ]
+    },
+    {
+      "center": [
+        -0.01694329078560398,
+        -0.0006932812019378067,
+        -0.5664317613558484
+      ],
+      "forward": [
+        0.9976702174855122,
+        0.024286941718449293,
+        -0.06375171844253008
+      ]
+    },
+    {
+      "center": [
+        -0.0003106493755503151,
+        -0.0006122259429081141,
+        -0.5670627831597345
+      ],
+      "forward": [
+        0.998915710980801,
+        0.03720898580671806,
+        -0.027980238221937303
+      ]
+    },
+    {
+      "center": [
+        0.012590692725356442,
+        -0.0004900095544830084,
+        -0.5670261076036929
+      ],
+      "forward": [
+        0.9996393081950439,
+        0.023508890314272796,
+        -0.012984051275535867
+      ]
+    },
+    {
+      "center": [
+        0.019063866004741123,
+        -0.00041500998850763847,
+        -0.5670989868330203
+      ],
+      "forward": [
+        0.9985503922109408,
+        0.045788596085651154,
+        -0.028293438883982065
+      ]
+    },
+    {
+      "center": [
+        0.026754831343596998,
+        -0.00032482438806069624,
+        -0.5672516471547802
+      ],
+      "forward": [
+        0.998225090884043,
+        0.05217480302114491,
+        -0.028713374222633172
+      ]
+    },
+    {
+      "center": [
+        0.03997864860806351,
+        -0.00020601209319705992,
+        -0.5671684525582783
+      ],
+      "forward": [
+        0.9996707851115105,
+        0.021572907918243144,
+        -0.01388996178854933
+      ]
+    },
+    {
+      "center": [
+        0.05628108544751068,
+        -0.0001485264656871744,
+        -0.56735854934709
+      ],
+      "forward": [
+        0.9985839210363753,
+        0.026892782338308586,
+        -0.045901317036908106
+      ]
+    },
+    {
+      "center": [
+        0.07725606503951968,
+        -0.00013094566751280432,
+        -0.5681007370448398
+      ],
+      "forward": [
+        0.9980692192965538,
+        0.022033561021913808,
+        -0.05807198706313895
+      ]
+    },
+    {
+      "center": [
+        0.09881908011377477,
+        -5.952294708594523e-05,
+        -0.569048958082901
+      ],
+      "forward": [
+        0.9982035191426089,
+        0.01921065821847512,
+        -0.05675107912740087
+      ]
+    },
+    {
+      "center": [
+        0.12104414677450437,
+        2.426057964935143e-05,
+        -0.5697316661298064
+      ],
+      "forward": [
+        0.9961966924745874,
+        0.02070248858826033,
+        -0.08463779811021414
+      ]
+    },
+    {
+      "center": [
+        0.14282591150503945,
+        6.706027384879711e-05,
+        -0.5709545817701638
+      ],
+      "forward": [
+        0.9970643320867878,
+        0.015338438901757186,
+        -0.0750163313711411
+      ]
+    },
+    {
+      "center": [
+        0.15653159443050735,
+        0.00010483225996082705,
+        -0.5715437767424997
+      ],
+      "forward": [
+        0.9961276106493051,
+        0.027983921197034467,
+        -0.08334676632326304
+      ]
+    },
+    {
+      "center": [
+        0.17794202478224266,
+        0.00010614275174459008,
+        -0.573104048004825
+      ],
+      "forward": [
+        0.9954882795045057,
+        0.019845064496697574,
+        -0.0927860915454528
+      ]
+    },
+    {
+      "center": [
+        0.20108310526116036,
+        0.00018226097117414377,
+        -0.5748199710019624
+      ],
+      "forward": [
+        0.997969071187057,
+        0.030641946163489475,
+        -0.055846254031553015
+      ]
+    },
+    {
+      "center": [
+        0.2182233178394255,
+        0.00021963168722727823,
+        -0.5745604149392337
+      ],
+      "forward": [
+        0.998781878351054,
+        0.021083892416838054,
+        0.04461198222558262
+      ]
+    },
+    {
+      "center": [
+        0.22956582420205646,
+        0.00025338625947386495,
+        -0.5722155412302179
+      ],
+      "forward": [
+        0.9419146863819035,
+        0.01682585244336894,
+        0.33543049096293337
+      ]
+    },
+    {
+      "center": [
+        0.232620206856619,
+        0.0002477914715633845,
+        -0.5706438966234575
+      ],
+      "forward": [
+        0.8747598047426901,
+        0.024188124657773438,
+        0.4839527028874527
+      ]
+    },
+    {
+      "center": [
+        0.23356536832281238,
+        0.00017387721279619553,
+        -0.5697918748738288
+      ],
+      "forward": [
+        0.8311629134628961,
+        0.0303563951497455,
+        0.5551996943059162
+      ]
+    },
+    {
+      "center": [
+        0.23590137384376392,
+        0.00021768362688265536,
+        -0.5677913361249757
+      ],
+      "forward": [
+        0.724368132203309,
+        0.03770661091676359,
+        0.6883814498818671
+      ]
+    },
+    {
+      "center": [
+        0.24010254122206906,
+        0.0003705945869847512,
+        -0.5619858147484232
+      ],
+      "forward": [
+        0.5010159945638062,
+        0.042891664034068674,
+        0.8643745012132349
+      ]
+    },
+    {
+      "center": [
+        0.24387655750935217,
+        0.0006170659841870023,
+        -0.5503569108151788
+      ],
+      "forward": [
+        0.18184475428534597,
+        0.04265546480728943,
+        0.9824016473219984
+      ]
+    },
+    {
+      "center": [
+        0.24468108724923512,
+        0.0010278722745491603,
+        -0.5335679660032131
+      ],
+      "forward": [
+        0.028252296598319907,
+        0.040081090400913205,
+        0.9987969332798305
+      ]
+    },
+    {
+      "center": [
+        0.24497600149818125,
+        0.0014145073971169899,
+        -0.5167448703328511
+      ],
+      "forward": [
+        0.05450409912930746,
+        0.046100543803293065,
+        0.9974487671249804
+      ]
+    },
+    {
+      "center": [
+        0.24644282318671465,
+        0.0018964481219950402,
+        -0.49696665826110487
+      ],
+      "forward": [
+        0.09603241206524368,
+        0.03313481559783731,
+        0.9948265476092948
+      ]
+    },
+    {
+      "center": [
+        0.24781108332660048,
+        0.0023725212901538313,
+        -0.47592374174035934
+      ],
+      "forward": [
+        0.09258961345685433,
+        0.043505144346289736,
+        0.9947534699086598
+      ]
+    },
+    {
+      "center": [
+        0.24884617224825342,
+        0.002763516806311471,
+        -0.45791001106582707
+      ],
+      "forward": [
+        0.06971231054204537,
+        0.03700685488536825,
+        0.9968804775149239
+      ]
+    },
+    {
+      "center": [
+        0.24973724212991721,
+        0.003192473077670139,
+        -0.44103312750598234
+      ],
+      "forward": [
+        0.10052199662411783,
+        0.027757098061849176,
+        0.9945475713619162
+      ]
+    },
+    {
+      "center": [
+        0.25440491101495616,
+        0.0035454979784755956,
+        -0.42616971909530277
+      ],
+      "forward": [
+        0.5648959125242285,
+        0.029486797697211495,
+        0.8246351537346579
+      ]
+    },
+    {
+      "center": [
+        0.26234655882360786,
+        0.0036605946630878816,
+        -0.41886729035680215
+      ],
+      "forward": [
+        0.8601537314566386,
+        0.017327872140428316,
+        0.5097404271865298
+      ]
+    },
+    {
+      "center": [
+        0.2702795681285976,
+        0.003726708006466419,
+        -0.41550383931444956
+      ],
+      "forward": [
+        0.974443506661663,
+        0.03061143509115141,
+        0.22253717075262253
+      ]
+    },
+    {
+      "center": [
+        0.2779309409108293,
+        0.0037477708845116676,
+        -0.4146744860526771
+      ],
+      "forward": [
+        0.9989954812950224,
+        0.028823689507423148,
+        0.034310687479362764
+      ]
+    },
+    {
+      "center": [
+        0.2887475430410067,
+        0.0037242013197450255,
+        -0.41480368210779406
+      ],
+      "forward": [
+        0.9961897378899592,
+        0.012569582245072326,
+        -0.08630186397128851
+      ]
+    },
+    {
+      "center": [
+        0.29879817115318824,
+        0.003696880053524356,
+        -0.4156001558481424
+      ],
+      "forward": [
+        0.9905800219066493,
+        0.004745855042410634,
+        -0.13685282992813436
+      ]
+    },
+    {
+      "center": [
+        0.3074913040209287,
+        0.0036530688033317546,
+        -0.4165730999869198
+      ],
+      "forward": [
+        0.9992482739809002,
+        0.017790203829585186,
+        -0.034444093744701226
+      ]
+    },
+    {
+      "center": [
+        0.3137693316937437,
+        0.0036884828514809538,
+        -0.4156211306590618
+      ],
+      "forward": [
+        0.9644176180665244,
+        0.04521967948276265,
+        0.2604876936639575
+      ]
+    },
+    {
+      "center": [
+        0.3207270215985327,
+        0.003822442361538116,
+        -0.41115520046884585
+      ],
+      "forward": [
+        0.7168866328604238,
+        0.04456857834698015,
+        0.6957637511757659
+      ]
+    },
+    {
+      "center": [
+        0.32629279224656205,
+        0.004139141377799073,
+        -0.4017159452359612
+      ],
+      "forward": [
+        0.4120334532457597,
+        0.04945367906935152,
+        0.9098256794754036
+      ]
+    },
+    {
+      "center": [
+        0.33209557092514064,
+        0.0046905504996874944,
+        -0.3862127481562543
+      ],
+      "forward": [
+        0.3856947234771059,
+        0.040322403190566736,
+        0.9217449126970304
+      ]
+    },
+    {
+      "center": [
+        0.34025863438354625,
+        0.005119627722363029,
+        -0.373247119806696
+      ],
+      "forward": [
+        0.7015896323740265,
+        0.025525174521260352,
+        0.7121239029908615
+      ]
+    },
+    {
+      "center": [
+        0.3532686775983629,
+        0.005302619595773678,
+        -0.3654486645638174
+      ],
+      "forward": [
+        0.9673903552091984,
+        0.012183993273872264,
+        0.2529969386299437
+      ]
+    },
+    {
+      "center": [
+        0.3686861354412228,
+        0.005274809035894135,
+        -0.365269870347923
+      ],
+      "forward": [
+        0.9615017708557901,
+        0.001250620239404697,
+        -0.2747958889616011
+      ]
+    },
+    {
+      "center": [
+        0.3840328063914807,
+        0.0048888969609470955,
+        -0.37542297920491907
+      ],
+      "forward": [
+        0.6078443264741306,
+        0.0012464950729906131,
+        -0.7940552380176353
+      ]
+    },
+    {
+      "center": [
+        0.39194295849610167,
+        0.0043985985412764985,
+        -0.392811393209238
+      ],
+      "forward": [
+        0.2189647639875958,
+        -0.011441334088601082,
+        -0.9756656845488263
+      ]
+    },
+    {
+      "center": [
+        0.39435335711770525,
+        0.0037485407839868826,
+        -0.4129425367117452
+      ],
+      "forward": [
+        0.02353835325617413,
+        -0.011353944072269476,
+        -0.9996584586147369
+      ]
+    },
+    {
+      "center": [
+        0.3944015541036647,
+        0.0029899321228749466,
+        -0.4373786722931666
+      ],
+      "forward": [
+        -0.06381613024172202,
+        -0.018522086272333156,
+        -0.9977897743718824
+      ]
+    },
+    {
+      "center": [
+        0.392991870394313,
+        0.0022130796836125075,
+        -0.4611132973595773
+      ],
+      "forward": [
+        -0.11886192425400569,
+        -0.014632243507877835,
+        -0.9928029715973666
+      ]
+    },
+    {
+      "center": [
+        0.38922055528351457,
+        0.0015066723891482413,
+        -0.4859165351062545
+      ],
+      "forward": [
+        -0.20759292734956536,
+        -0.017664016718246436,
+        -0.9780558056817698
+      ]
+    },
+    {
+      "center": [
+        0.38404962042861057,
+        0.0008413752034250407,
+        -0.5081808064757394
+      ],
+      "forward": [
+        -0.24633200732387842,
+        -0.018073243249887214,
+        -0.9690169761393342
+      ]
+    },
+    {
+      "center": [
+        0.3793154811643837,
+        0.0003411476026354924,
+        -0.5282363036383357
+      ],
+      "forward": [
+        -0.26036025168277466,
+        -0.012863169053436556,
+        -0.9654258533028754
+      ]
+    },
+    {
+      "center": [
+        0.37336772666753454,
+        -0.00024227361313554664,
+        -0.5507013219026631
+      ],
+      "forward": [
+        -0.2780923695412092,
+        -0.0022551310976228435,
+        -0.9605516895964985
+      ]
+    },
+    {
+      "center": [
+        0.36810487405163683,
+        -0.0006816107826903253,
+        -0.5693189238056414
+      ],
+      "forward": [
+        -0.33089435804857054,
+        -0.017235729291050158,
+        -0.9435103886271893
+      ]
+    },
+    {
+      "center": [
+        0.3597591374477702,
+        -0.0013710849246744232,
+        -0.5913602784137955
+      ],
+      "forward": [
+        -0.40258100887359705,
+        -0.006537364524951925,
+        -0.9153610184836279
+      ]
+    },
+    {
+      "center": [
+        0.34985952317804114,
+        -0.00202743204167466,
+        -0.6120864874841159
+      ],
+      "forward": [
+        -0.4631533541658831,
+        8.25692907176933e-05,
+        -0.8862781525611495
+      ]
+    },
+    {
+      "center": [
+        0.3471371186049914,
+        -0.0021558787588763888,
+        -0.6160129778019109
+      ],
+      "forward": [
+        -0.5037362839370118,
+        -0.00787943462743556,
+        -0.8638215502957092
+      ]
+    },
+    {
+      "center": [
+        0.3327848808579859,
+        -0.0029119230137115257,
+        -0.6403871815423787
+      ],
+      "forward": [
+        -0.5518958280225428,
+        -0.001877373675499142,
+        -0.8339109487705474
+      ]
+    },
+    {
+      "center": [
+        0.31602679245333176,
+        -0.0037876091469980317,
+        -0.6658931855815342
+      ],
+      "forward": [
+        -0.5775350187214111,
+        0.004959710854292161,
+        -0.81635084578795
+      ]
+    },
+    {
+      "center": [
+        0.2991128609459658,
+        -0.00446943634622579,
+        -0.6898819980300023
+      ],
+      "forward": [
+        -0.6219298754378472,
+        0.0007711858578013368,
+        -0.7830725606929646
+      ]
+    },
+    {
+      "center": [
+        0.2827458244093851,
+        -0.005116302999931268,
+        -0.7106422589295462
+      ],
+      "forward": [
+        -0.6465258565202734,
+        0.0022546390325549255,
+        -0.7628887425133233
+      ]
+    },
+    {
+      "center": [
+        0.26661138639008647,
+        -0.005701336950483106,
+        -0.7302303234061079
+      ],
+      "forward": [
+        -0.6185998045092497,
+        -0.0004252170302192423,
+        -0.7857061162111413
+      ]
+    },
+    {
+      "center": [
+        0.2519502538719666,
+        -0.006319554895615753,
+        -0.7522827665411105
+      ],
+      "forward": [
+        -0.5044849881608869,
+        0.005952436383176381,
+        -0.8633999451131635
+      ]
+    },
+    {
+      "center": [
+        0.2416816720010499,
+        -0.007048878606193433,
+        -0.7761245482700501
+      ],
+      "forward": [
+        -0.31035774325762644,
+        0.0026181294902157867,
+        -0.9506162299256234
+      ]
+    },
+    {
+      "center": [
+        0.23664220220928286,
+        -0.007844299339779275,
+        -0.8030823605160338
+      ],
+      "forward": [
+        -0.09852424402027124,
+        0.003417786487712213,
+        -0.9951287816537912
+      ]
+    },
+    {
+      "center": [
+        0.23549305186764327,
+        -0.008845206159340053,
+        -0.834904091040359
+      ],
+      "forward": [
+        -0.03694554041067365,
+        -0.0062613948233797324,
+        -0.9992976643516331
+      ]
+    },
+    {
+      "center": [
+        0.2345450972013644,
+        -0.009748365715030828,
+        -0.8614850178152337
+      ],
+      "forward": [
+        -0.04623334286298253,
+        -0.01063815607989126,
+        -0.9988740199058808
+      ]
+    },
+    {
+      "center": [
+        0.23450429588580743,
+        -0.010898592189624325,
+        -0.8941644955401038
+      ],
+      "forward": [
+        -0.05300059539977654,
+        -0.010672763725892223,
+        -0.9985374449672483
+      ]
+    },
+    {
+      "center": [
+        0.2335996154062195,
+        -0.01171814473481941,
+        -0.9232820633058275
+      ],
+      "forward": [
+        -0.058698811903818225,
+        -0.002006319951490007,
+        -0.9982737220629082
+      ]
+    },
+    {
+      "center": [
+        0.23130948020775596,
+        -0.012622828578059872,
+        -0.9556439864206064
+      ],
+      "forward": [
+        -0.0657828528394257,
+        0.0025623032957389612,
+        -0.9978306724460454
+      ]
+    }
+  ],
+  "movie": true
+}

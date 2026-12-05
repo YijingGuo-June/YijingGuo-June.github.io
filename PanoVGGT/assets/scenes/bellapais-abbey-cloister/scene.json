@@ -1,0 +1,48 @@
+{
+  "id": "bellapais-abbey-cloister",
+  "title": "Bellapais Abbey Cloister",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Jarod Guest, Dimitrios Savva",
+    "url": "https://polyhaven.com/a/bellapais_abbey_cloister",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "bellapais_abbey_cloister"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.0
+    }
+  ],
+  "points": 285650,
+  "skyPoints": 0,
+  "cameras": [
+    {
+      "center": [
+        -0.3849440685658357,
+        -0.18553990385056504,
+        0.30039881995384415
+      ],
+      "forward": [
+        -3.5433947864760285e-07,
+        2.1844823905325939e-07,
+        -0.9999999379012525
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "category": "Historic architecture",
+  "addedAt": "2026-12-03T22:55:26+08:00"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "palermo-square",
+  "title": "Palermo Square",
+  "category": "City square",
+  "source": {
+    "name": "Poly Haven",
+    "authors": "Andreas Mischok",
+    "url": "https://polyhaven.com/a/palermo_square",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photo",
+    "asset": "palermo_square"
+  },
+  "frames": [
+    {
+      "key": "view-01",
+      "sourceFrame": "panorama.png",
+      "skyFraction": 0.348288
+    }
+  ],
+  "points": 123349,
+  "skyPoints": 36112,
+  "cameras": [
+    {
+      "center": [
+        0.1395148347554696,
+        -0.14836478650898366,
+        -0.2647421121505426
+      ],
+      "forward": [
+        3.121029559238764e-07,
+        1.1411416283024778e-06,
+        -0.9999988012887737
+      ]
+    }
+  ],
+  "view": {
+    "yaw": 0.38,
+    "pitch": 0.41,
+    "distance": 2.46,
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "addedAt": "2026-12-03T22:56:21+08:00"
+}

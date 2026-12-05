@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="PanoVGGT predicts 3D point clouds, camera poses, and radial depth from 360° panorama images.">
+  <link rel="canonical" href="https://yijingguo-june.github.io/PanoVGGT/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yijingguo-june.github.io/PanoVGGT/">
+  <meta property="og:title" content="PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery">
+  <meta property="og:description" content="Feed-forward 3D reconstruction from one or more 360° panoramas.">
+  <meta property="og:image" content="https://yijingguo-june.github.io/PanoVGGT/assets/demo/teaser.webp">
+  <meta property="og:image:alt" content="Neon Photostudio reconstructed point cloud, input panorama, and predicted radial depth.">
+  <title>PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css?v=mac3">
+  <script type="module" src="site.js?v=mac4"></script>
+  <script type="module" src="long-route.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-toolbar">
+    <div class="wrap toolbar-inner">
+      <a href="#top" class="toolbar-brand">PanoVGGT</a>
+      <nav class="page-nav" aria-label="On this page">
+        <a href="#video">Video</a>
+        <a href="#demos">Demos</a>
+        <a href="#long-route" class="wide-nav" id="route-nav" hidden>Long route</a>
+        <a href="#method">Method</a>
+        <a href="#results" class="wide-nav">Results</a>
+        <a href="#panocity">PanoCity</a>
+        <a href="#citation" class="wide-nav">BibTeX</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="overview">
+      <header class="wrap project-header" id="top">
+        <h1>
+          <span class="project-name">PanoVGGT</span><span class="sr-only">: </span>
+          <span class="project-subtitle">Feed-Forward 3D Reconstruction<br class="desktop-break"> from Panoramic Imagery</span>
+        </h1>
+        <p class="authors">
+          Yijing Guo<sup>1</sup>, Mengjun Chao<sup>1</sup>, Luo Wang<sup>1</sup>, Tianyang Zhao<sup>1</sup>,
+          Haizhao Dai<sup>1</sup>, Yingliang Zhang<sup>2</sup>, Jingyi Yu<sup>1</sup>, Yujiao Shi<sup>1†</sup>
+        </p>
+        <p class="affiliation"><span><sup>1</sup> ShanghaiTech University</span><span><sup>2</sup> Sudo</span><span><sup>†</sup> Corresponding author</span></p>
+        <nav class="publication-links" aria-label="Project resources">
+          <a class="button primary" href="https://arxiv.org/abs/2603.17571">Paper</a>
+          <a class="button" href="https://github.com/YijingGuo-June/PanoVGGT">Code</a>
+          <a class="button" href="https://huggingface.co/YijingGuo/PanoVGGT">Weights</a>
+          <a class="button" href="https://huggingface.co/datasets/YijingGuo/PanoCity">Dataset</a>
+        </nav>
+      </header>
+
+      <section class="wrap demo-film" id="video" aria-labelledby="video-title">
+        <figure>
+          <div class="media-window">
+            <div class="media-toolbar">
+              <h2 id="video-title">Demo video</h2>
+              <a href="assets/demo/panovggt-demo.mp4" download="PanoVGGT_Demo.mp4">Download <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="film-stage">
+              <video id="demo-video" width="1920" height="1080" controls playsinline preload="none"
+                     poster="assets/demo/teaser.webp?v=mac3" aria-labelledby="video-title">
+                <source src="assets/demo/panovggt-demo.mp4" type="video/mp4">
+              </video>
+              <button class="play-film" type="button" id="play-film" aria-controls="demo-video" aria-label="Play demo video" hidden>
+                <span aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+          <figcaption class="teaser-caption">
+            Neon Photostudio reconstructed from one 360° panorama.
+          </figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <section class="wrap abstract paper-section" id="abstract" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>Panoramic images capture an entire scene in a single view, but their spherical projection challenges models designed for perspective cameras. PanoVGGT takes one or more unordered equirectangular panoramas and predicts dense radial depth, camera poses, and a shared 3D point cloud in one forward pass. A spherical-aware positional embedding and three-axis rotation augmentation help the model reason across the sphere, while stochastic anchoring resolves the choice of a global reference frame during training. We also introduce PanoCity, a large-scale outdoor panoramic dataset with dense depth and 6-DoF pose annotations.</p>
+    </section>
+
+    <section class="wrap demo" id="demos" aria-labelledby="demos-title">
+      <div class="section-intro">
+        <h2 id="demos-title">Interactive demos</h2>
+        <p>Choose a scene to inspect the 3D reconstruction, input panoramas, and predicted depth.</p>
+      </div>
+      <div class="gallery-window">
+        <aside class="scene-sidebar" aria-label="Scenes">
+          <div class="gallery-toolbar">
+            <label class="sr-only" for="case-filter">Filter cases</label>
+            <select id="case-filter" aria-controls="case-nav">
+              <option value="all">All scenes</option>
+              <option value="multi">Multi-view</option>
+              <option value="single">Single-view</option>
+              <option value="new">Recently added</option>
+            </select>
+            <output id="case-count" aria-live="polite"></output>
+          </div>
+          <div class="scene-list">
+            <div class="case-nav" id="case-nav" role="group" aria-label="Choose a scene"></div>
+          </div>
+          <div class="gallery-navigation">
+            <button id="latest-case" type="button" hidden>Latest cases</button>
+            <button class="case-scroll" id="case-prev" type="button" aria-label="Scroll to previous scenes" disabled></button>
+            <button class="case-scroll" id="case-next" type="button" aria-label="Scroll to next scenes" disabled></button>
+          </div>
+        </aside>
+        <div class="demo-panel" id="demo-panel">
+          <div class="demo-header">
+            <div>
+              <h3 id="scene-title">Real-world 360° scenes</h3>
+              <p class="scene-meta" id="scene-meta"></p>
+            </div>
+            <div id="view-controls" class="view-controls" role="group" aria-label="Point-cloud controls">
+              <button type="button" id="room" hidden disabled>Inside 360°</button>
+              <button type="button" id="orbit" aria-pressed="false">Orbit</button>
+              <button type="button" id="cameras" aria-pressed="true">Cameras</button>
+              <button type="button" id="sky" aria-pressed="false">Sky points</button>
+              <button type="button" id="reset">Reset view</button>
+              <button type="button" id="fullscreen" aria-label="Expand point-cloud view" title="Expand point-cloud view">⛶</button>
+            </div>
+          </div>
+          <div class="demo-grid">
+            <div class="viewport" id="viewport">
+              <img id="cloud-poster" class="cloud-poster" loading="lazy" src="assets/hero/cover.webp" alt="Static preview of the reconstructed 3D point cloud">
+              <canvas id="cloud" tabindex="0" aria-label="Interactive 3D point cloud. Use arrow keys to rotate and plus or minus to zoom." hidden></canvas>
+              <output id="viewer-status" class="viewer-status" role="status">Loading point cloud…</output>
+              <span id="cloud-stats" class="cloud-stats"></span>
+              <span id="viewer-hint" class="viewer-hint" aria-hidden="true">Drag to rotate · Scroll to zoom</span>
+            </div>
+            <div class="source-panel">
+              <div class="mode-control" role="group" aria-label="Image layer">
+                <button class="mode" type="button" data-mode="rgb" aria-pressed="true">RGB</button>
+                <button class="mode" type="button" data-mode="depth" aria-pressed="false">Depth</button>
+                <button class="mode" type="button" data-mode="mask" aria-pressed="false">Sky mask</button>
+              </div>
+              <figure class="source-image">
+                <img id="source-image" loading="lazy" src="assets/hero/input-1.webp" width="1036" height="518" alt="Equirectangular input">
+                <figcaption id="layer-caption">Equirectangular RGB</figcaption>
+              </figure>
+              <div class="depth-legend" id="depth-legend" hidden><span>Near</span><span class="depth-ramp"></span><span>Far</span></div>
+              <div class="frame-header">
+                <span id="frame-label">Input frames</span>
+                <span class="frame-buttons">
+                  <button type="button" id="previous-frame" aria-label="Previous frame">←</button>
+                  <button type="button" id="next-frame" aria-label="Next frame">→</button>
+                </span>
+              </div>
+              <div id="frames" class="frames" role="group" aria-label="Input frames"></div>
+              <p id="scene-credit" class="scene-credit"></p>
+              <a id="download-cloud" class="text-link" href="#" download hidden>Download PLY</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <noscript><p>Enable JavaScript to explore the point clouds.</p></noscript>
+      <p class="gallery-note">Rendered with the released high-resolution checkpoint. <a href="#credits">Processing and data credits</a></p>
+    </section>
+
+    <section class="wrap route" id="long-route" aria-labelledby="route-section-title" hidden>
+      <div class="section-intro">
+        <h2 id="route-section-title">Long-route reconstruction</h2>
+        <p>A reconstruction from 201 panoramas along a 2.39 km campus drive. Use the slider to follow the estimated camera path.</p>
+      </div>
+      <div class="route-panel">
+        <header class="demo-header">
+          <div><h3 id="route-title"></h3><p class="scene-meta" id="route-meta"></p></div>
+          <div class="view-controls" role="group" aria-label="Route view controls">
+            <button id="route-follow" type="button" aria-pressed="false" disabled>Follow camera</button>
+            <button id="route-overview" type="button">Full map</button>
+          </div>
+        </header>
+        <div class="route-grid">
+          <div class="viewport route-viewport">
+            <img id="route-poster" class="cloud-poster" alt="Overview of the reconstructed YUTO MMS point cloud">
+            <canvas id="route-cloud" tabindex="0" aria-label="3D map of the route. Use arrow keys to rotate and plus or minus to zoom." hidden></canvas>
+            <output id="route-status" class="viewer-status" role="status">Loading map…</output>
+            <span id="route-point-count" class="cloud-stats"></span>
+            <span class="viewer-hint" aria-hidden="true">Drag to rotate · Scroll to zoom</span>
+          </div>
+          <div class="route-side">
+            <figure class="source-image">
+              <img id="route-rgb" width="768" height="384" alt="Input panorama from the route">
+              <figcaption><span>360° RGB input</span><span id="route-source-frame"></span></figcaption>
+            </figure>
+            <figure class="source-image route-chart">
+              <canvas id="route-chart" width="400" height="176" role="img" aria-label="Overhead plot of the predicted camera path"></canvas>
+              <figcaption>Predicted camera path</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="route-timeline">
+          <button class="button primary" id="route-play" type="button" aria-pressed="false">Play route</button>
+          <label class="sr-only" for="route-frame">Route frame</label>
+          <input id="route-frame" type="range" min="0" step="1" value="0">
+          <output id="route-counter" for="route-frame"></output>
+        </div>
+      </div>
+      <div class="route-caption">
+        <p>Overlapping windows are aligned using their shared panoramic rays.</p>
+        <div class="route-links">
+          <a class="text-link" id="route-movie" target="_blank" rel="noopener" hidden>Watch drive</a>
+          <a class="text-link" id="route-download" download="panovggt-yuto-mms.ply">Download route PLY <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <p class="route-credit" id="route-credit"></p>
+    </section>
+
+    <section class="wrap paper-section" id="method" aria-labelledby="method-title">
+      <div class="section-intro">
+        <h2 id="method-title">Method</h2>
+        <p>PanoVGGT processes the equirectangular views directly and reasons jointly about image geometry and camera poses.</p>
+      </div>
+      <figure class="paper-figure method-figure">
+        <img src="assets/paper/method.webp" width="1882" height="877" loading="lazy" alt="PanoVGGT architecture with a spherical position encoder, interleaved view attention, and separate point and camera branches.">
+        <figcaption>Architecture from Figure 2 of the paper.</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap paper-section results" id="results" aria-labelledby="results-title">
+      <div class="section-intro">
+        <h2 id="results-title">Quantitative results</h2>
+        <p>Results reported with the released checkpoint at 518 × 1036 pixels and three input views per sequence.</p>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="results-title">
+        <table>
+          <thead><tr><th scope="col">Dataset</th><th scope="col">Sequences</th><th scope="col">AUC@30 ↑</th><th scope="col">AUC@5 ↑</th><th scope="col">Abs Rel ↓</th><th scope="col">δ &lt; 1.25 ↑</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">AerialGo</th><td>253</td><td>0.998</td><td>0.987</td><td>0.026</td><td>0.977</td></tr>
+            <tr><th scope="row">Matterport3D</th><td>129</td><td>0.902</td><td>0.701</td><td>0.052</td><td>0.971</td></tr>
+            <tr><th scope="row">Stanford2D3DS</th><td>37</td><td>0.917</td><td>0.809</td><td>0.046</td><td>0.968</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="figure-note">The arXiv paper reports its main results with the first-stage checkpoint. <a href="https://github.com/YijingGuo-June/PanoVGGT#high-resolution-results">Full high-resolution results and checkpoint notes ↗</a></p>
+    </section>
+
+    <section class="wrap paper-section dataset" id="panocity" aria-labelledby="dataset-title">
+      <div class="dataset-copy">
+        <h2 id="dataset-title">PanoCity</h2>
+        <p>A large-scale aerial panorama dataset with paired radial depth, 6-DoF poses, and reference point clouds.</p>
+        <p><strong>119,537</strong> panoramas from three cities at 4096 × 2048 pixels.</p>
+        <a class="button" href="https://huggingface.co/datasets/YijingGuo/PanoCity">View the dataset</a>
+      </div>
+      <figure class="paper-figure dataset-figure">
+        <img src="assets/paper/panocity.webp" width="1787" height="1703" loading="lazy" alt="Three PanoCity examples with urban scenes, panoramic color images, 3D point clouds, depth maps, and camera trajectories.">
+        <figcaption>Dataset modalities from Figure 6 of the paper.</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap paper-section" id="citation" aria-labelledby="citation-title">
+      <div class="citation-heading"><h2 id="citation-title">BibTeX</h2><button type="button" id="copy-citation" class="button">Copy BibTeX</button></div>
+      <pre><code id="citation-code">@article{guo2026panovggt,
+title   = {PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery},
+author  = {Guo, Yijing and Chao, Mengjun and Wang, Luo and Zhao, Tianyang
+           and Dai, Haizhao and Zhang, Yingliang and Yu, Jingyi and Shi, Yujiao},
+journal = {arXiv preprint arXiv:2603.17571},
+year    = {2026}
+}</code></pre>
+      <span id="copy-status" class="sr-only" role="status"></span>
+    </section>
+
+    <section class="wrap paper-section credits" id="credits" aria-labelledby="credits-title">
+      <h2 id="credits-title">Processing and credits</h2>
+      <p>PanoVGGT receives complete RGB panoramas. After reconstruction, <a href="https://huggingface.co/facebook/sam3.1">Meta SAM 3.1</a> segments visible sky from the corresponding input pixels. The web viewer samples the clouds, trims distant and isolated outliers, and uses normalized scene coordinates. Depth coloring uses the non-sky depth range of each scene.</p>
+      <p>The demo video includes YUTO MMS, OmniPhotos, and Poly Haven imagery and is shared under
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
+      <details>
+        <summary>Scene sources and licenses</summary>
+        <ul id="credits-list"></ul>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap site-footer">
+    <span>PanoVGGT</span>
+    <a href="https://arxiv.org/abs/2603.17571">arXiv:2603.17571</a>
+  </footer>
+</body>
+</html>
