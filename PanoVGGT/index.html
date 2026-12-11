@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f5f7">
+  <meta name="theme-color" content="#eef1fa">
   <meta name="description" content="PanoVGGT predicts 3D point clouds, camera poses, and radial depth from 360° panorama images.">
   <link rel="canonical" href="https://yijingguo-june.github.io/PanoVGGT/">
   <meta property="og:type" content="website">
@@ -14,9 +14,10 @@
   <meta property="og:image:alt" content="Neon Photostudio reconstructed point cloud, input panorama, and predicted radial depth.">
   <title>PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
-  <link rel="stylesheet" href="site.css?v=mac3">
+  <link rel="stylesheet" href="site.css?v=glass1">
   <script type="module" src="site.js?v=mac4"></script>
   <script type="module" src="long-route.js"></script>
+  <script type="module" src="glass.js?v=2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,6 +38,7 @@
   <main id="main">
     <div class="overview">
       <header class="wrap project-header" id="top">
+        <p class="hero-badge"><span class="dot" aria-hidden="true"></span>arXiv 2026 · Code, weights &amp; dataset released</p>
         <h1>
           <span class="project-name">PanoVGGT</span><span class="sr-only">: </span>
           <span class="project-subtitle">Feed-Forward 3D Reconstruction<br class="desktop-break"> from Panoramic Imagery</span>
@@ -47,10 +49,10 @@
         </p>
         <p class="affiliation"><span><sup>1</sup> ShanghaiTech University</span><span><sup>2</sup> Sudo</span><span><sup>†</sup> Corresponding author</span></p>
         <nav class="publication-links" aria-label="Project resources">
-          <a class="button primary" href="https://arxiv.org/abs/2603.17571">Paper</a>
-          <a class="button" href="https://github.com/YijingGuo-June/PanoVGGT">Code</a>
-          <a class="button" href="https://huggingface.co/YijingGuo/PanoVGGT">Weights</a>
-          <a class="button" href="https://huggingface.co/datasets/YijingGuo/PanoCity">Dataset</a>
+          <a class="button primary" href="https://arxiv.org/abs/2603.17571"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v5h5M10 13h6M10 17h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Paper</a>
+          <a class="button" href="https://github.com/YijingGuo-June/PanoVGGT"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>Code</a>
+          <a class="button" href="https://huggingface.co/YijingGuo/PanoVGGT"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9z M4 7.5 12 12l8-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Weights</a>
+          <a class="button" href="https://huggingface.co/datasets/YijingGuo/PanoCity"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Dataset</a>
         </nav>
       </header>
 
@@ -78,13 +80,29 @@
       </section>
     </div>
 
+    <section class="wrap highlights" aria-label="Highlights">
+      <dl class="stats">
+        <div><dt>Input</dt><dd>1 → N</dd><p>unordered 360° panoramas</p></div>
+        <div><dt>Inference</dt><dd>1 pass</dd><p>poses, radial depth &amp; points</p></div>
+        <div><dt>PanoCity</dt><dd>119,537</dd><p>aerial panoramas with depth &amp; pose</p></div>
+        <div><dt>Long route</dt><dd>2.39 km</dd><p>campus drive from 201 panoramas</p></div>
+      </dl>
+    </section>
+
     <section class="wrap abstract paper-section" id="abstract" aria-labelledby="abstract-title">
+      <p class="eyebrow">Overview</p>
       <h2 id="abstract-title">Abstract</h2>
-      <p>Panoramic images capture an entire scene in a single view, but their spherical projection challenges models designed for perspective cameras. PanoVGGT takes one or more unordered equirectangular panoramas and predicts dense radial depth, camera poses, and a shared 3D point cloud in one forward pass. A spherical-aware positional embedding and three-axis rotation augmentation help the model reason across the sphere, while stochastic anchoring resolves the choice of a global reference frame during training. We also introduce PanoCity, a large-scale outdoor panoramic dataset with dense depth and 6-DoF pose annotations.</p>
+      <p class="lead glass">Panoramic images capture an entire scene in a single view, but their spherical projection challenges models designed for perspective cameras. PanoVGGT takes one or more unordered equirectangular panoramas and predicts dense radial depth, camera poses, and a shared 3D point cloud in one forward pass. A spherical-aware positional embedding and three-axis rotation augmentation help the model reason across the sphere, while stochastic anchoring resolves the choice of a global reference frame during training. We also introduce PanoCity, a large-scale outdoor panoramic dataset with dense depth and 6-DoF pose annotations.</p>
+      <ul class="feature-cards">
+        <li><span class="app-icon i-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="#fff" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="3.6" ry="8" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M4 12h16" stroke="#fff" stroke-width="1.6"/></svg></span><h3>Spherical geometry</h3><p>Spherical-aware positional embeddings and three-axis SO(3) rotation augmentation respect the geometry of 360° images.</p></li>
+        <li><span class="app-icon i-purple" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="7" height="5" rx="1.4" fill="#fff"/><rect x="13.5" y="5" width="7" height="5" rx="1.4" fill="#fff" opacity=".75"/><rect x="8.5" y="14" width="7" height="5" rx="1.4" fill="#fff" opacity=".9"/><path d="M7 10.5 10.5 14M17 10.5 13.5 14" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg></span><h3>Unordered inputs</h3><p>Permutation-equivariant cross-view attention, with stochastic anchoring to pick the global reference frame.</p></li>
+        <li><span class="app-icon i-teal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V10l4-2v11M10 19V5l5 2.5V19M17 19v-7l3 1.5V19M3 19h18" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg></span><h3>PanoCity dataset</h3><p>A public aerial panorama dataset across Beijing, Jinan and Ningbo with paired depth and pose.</p></li>
+      </ul>
     </section>
 
     <section class="wrap demo" id="demos" aria-labelledby="demos-title">
       <div class="section-intro">
+        <p class="eyebrow">Explore</p>
         <h2 id="demos-title">Interactive demos</h2>
         <p>Choose a scene to inspect the 3D reconstruction, input panoramas, and predicted depth.</p>
       </div>
@@ -163,6 +181,7 @@
 
     <section class="wrap route" id="long-route" aria-labelledby="route-section-title" hidden>
       <div class="section-intro">
+        <p class="eyebrow">Scale</p>
         <h2 id="route-section-title">Long-route reconstruction</h2>
         <p>A reconstruction from 201 panoramas along a 2.39 km campus drive. Use the slider to follow the estimated camera path.</p>
       </div>
@@ -212,6 +231,7 @@
 
     <section class="wrap paper-section" id="method" aria-labelledby="method-title">
       <div class="section-intro">
+        <p class="eyebrow">Architecture</p>
         <h2 id="method-title">Method</h2>
         <p>PanoVGGT processes the equirectangular views directly and reasons jointly about image geometry and camera poses.</p>
       </div>
@@ -223,6 +243,7 @@
 
     <section class="wrap paper-section results" id="results" aria-labelledby="results-title">
       <div class="section-intro">
+        <p class="eyebrow">Evaluation</p>
         <h2 id="results-title">Quantitative results</h2>
         <p>Results reported with the released checkpoint at 518 × 1036 pixels and three input views per sequence.</p>
       </div>
@@ -240,7 +261,8 @@
     </section>
 
     <section class="wrap paper-section dataset" id="panocity" aria-labelledby="dataset-title">
-      <div class="dataset-copy">
+      <div class="dataset-copy glass">
+        <p class="eyebrow">Dataset</p>
         <h2 id="dataset-title">PanoCity</h2>
         <p>A large-scale aerial panorama dataset with paired radial depth, 6-DoF poses, and reference point clouds.</p>
         <p><strong>119,537</strong> panoramas from three cities at 4096 × 2048 pixels.</p>
@@ -253,6 +275,7 @@
     </section>
 
     <section class="wrap paper-section" id="citation" aria-labelledby="citation-title">
+      <p class="eyebrow">Cite</p>
       <div class="citation-heading"><h2 id="citation-title">BibTeX</h2><button type="button" id="copy-citation" class="button">Copy BibTeX</button></div>
       <pre><code id="citation-code">@article{guo2026panovggt,
 title   = {PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery},
@@ -265,6 +288,7 @@ year    = {2026}
     </section>
 
     <section class="wrap paper-section credits" id="credits" aria-labelledby="credits-title">
+      <div class="glass credits-card">
       <h2 id="credits-title">Processing and credits</h2>
       <p>PanoVGGT receives complete RGB panoramas. After reconstruction, <a href="https://huggingface.co/facebook/sam3.1">Meta SAM 3.1</a> segments visible sky from the corresponding input pixels. The web viewer samples the clouds, trims distant and isolated outliers, and uses normalized scene coordinates. Depth coloring uses the non-sky depth range of each scene.</p>
       <p>The demo video includes YUTO MMS, OmniPhotos, and Poly Haven imagery and is shared under
@@ -273,11 +297,14 @@ year    = {2026}
         <summary>Scene sources and licenses</summary>
         <ul id="credits-list"></ul>
       </details>
+      </div>
     </section>
   </main>
-  <footer class="wrap site-footer">
-    <span>PanoVGGT</span>
-    <a href="https://arxiv.org/abs/2603.17571">arXiv:2603.17571</a>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span><strong>PanoVGGT</strong> · ShanghaiTech University</span>
+      <span class="footer-links"><a href="https://arxiv.org/abs/2603.17571">arXiv:2603.17571</a><a href="https://github.com/YijingGuo-June/PanoVGGT">GitHub</a><a href="#top">Back to top ↑</a></span>
+    </div>
   </footer>
 </body>
 </html>
