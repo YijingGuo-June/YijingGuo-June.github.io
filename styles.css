@@ -126,3 +126,53 @@ h1 { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 15px; co
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Decorative pointer feedback, independent of the native cursor and page layout. */
+.pointer-halo, .pointer-wave { display: none; }
+@media screen and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .pointer-halo, .pointer-wave {
+    display: block;
+    position: fixed;
+    z-index: 5;
+    top: 0;
+    left: 0;
+    width: 28px;
+    height: 28px;
+    margin: -14px;
+    border-radius: 50%;
+    pointer-events: none;
+    user-select: none;
+  }
+  .pointer-halo { opacity: 0; transition: opacity .22s; }
+  .pointer-halo.visible { opacity: 1; transition-duration: .1s; }
+  .pointer-halo::before, .pointer-halo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    transition: transform .24s cubic-bezier(.2,.8,.3,1.2), border-color .2s, background-color .2s;
+  }
+  .pointer-halo::before {
+    border: 1px solid #418ce59e;
+    box-shadow: 0 0 10px #478bf12b, inset 0 0 8px #65b8ff1f;
+  }
+  .pointer-halo::after {
+    background: radial-gradient(circle at 50% 2px, #3988df 2px, transparent 2.6px);
+    transform: rotate(42deg) scale(1.16);
+  }
+  .pointer-halo.over-link::before {
+    transform: scale(1.42);
+    border-color: #307cd9d6;
+    background-color: #4697ff0c;
+  }
+  .pointer-halo.over-link::after { transform: rotate(146deg) scale(1.65); }
+  .pointer-wave {
+    border: 1px solid #317fdc;
+    box-shadow: inset 0 0 6px #529fff52;
+    animation: pointer-wave .43s ease-out forwards;
+  }
+}
+@keyframes pointer-wave {
+  from { transform: scale(.35); opacity: .9; }
+  to { transform: scale(2.55); opacity: 0; }
+}

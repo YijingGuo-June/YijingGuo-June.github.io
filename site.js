@@ -83,3 +83,80 @@ for (const link of document.querySelectorAll('.paper-links .stars')) {
     link.title = 'GitHub Stars';
   });
 }
+
+// A short, damped trail that stops rendering when the pointer settles.
+function enablePointerFeedback() {
+  const allowed = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+  const halo = document.createElement('div');
+  halo.className = 'pointer-halo';
+  halo.setAttribute('aria-hidden', 'true');
+  const wave = halo.cloneNode();
+  wave.className = 'pointer-wave';
+  wave.addEventListener('animationend', () => wave.remove());
+
+  let x, y, targetX, targetY, previousTime, frame, idle;
+  function follow(time) {
+    const elapsed = previousTime ? time - previousTime : 16;
+    const amount = 1 - Math.exp(-elapsed / 42);
+    previousTime = time;
+    x += (targetX - x) * amount;
+    y += (targetY - y) * amount;
+    const settled = Math.hypot(targetX - x, targetY - y) < .3;
+    halo.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+    frame = settled ? 0 : requestAnimationFrame(follow);
+  }
+
+  function hide() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    clearTimeout(idle);
+    halo.classList.remove('visible', 'over-link');
+  }
+
+  function move(event) {
+    if (event.pointerType !== 'mouse' || event.buttons) return hide();
+    targetX = event.clientX;
+    targetY = event.clientY;
+    if (!halo.classList.contains('visible')) {
+      x = targetX;
+      y = targetY;
+    }
+    halo.classList.add('visible');
+    halo.classList.toggle('over-link', !!event.target.closest('a[href], button'));
+    if (!frame) {
+      previousTime = 0;
+      frame = requestAnimationFrame(follow);
+    }
+    clearTimeout(idle);
+    idle = setTimeout(hide, 1500);
+  }
+
+  function press(event) {
+    if (event.pointerType !== 'mouse' || event.button !== 0) return hide();
+    wave.remove();
+    wave.style.left = event.clientX + 'px';
+    wave.style.top = event.clientY + 'px';
+    document.body.append(wave);
+  }
+
+  function sync() {
+    const action = allowed.matches ? 'addEventListener' : 'removeEventListener';
+    document[action]('pointermove', move);
+    document[action]('pointerdown', press);
+    document.documentElement[action]('pointerleave', hide);
+    document[action]('visibilitychange', hide);
+    document[action]('scroll', hide);
+    document[action]('keydown', hide);
+    window[action]('blur', hide);
+    if (allowed.matches) document.body.append(halo);
+    else {
+      hide();
+      halo.remove();
+      wave.remove();
+    }
+  }
+  allowed.addEventListener('change', sync);
+  sync();
+}
+
+enablePointerFeedback();
