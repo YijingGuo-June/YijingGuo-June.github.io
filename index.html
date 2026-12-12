@@ -3,51 +3,233 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yijing Guo (郭怡静), master's student at ShanghaiTech University. Research on 3D and 4D reconstruction, video generation, and world models.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Yijing Guo (郭怡静), master’s student at ShanghaiTech University. Research on 3D and 4D reconstruction, controllable video generation and world models.">
+  <meta name="theme-color" content="#07112b">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Yijing Guo · 郭怡静">
-  <meta property="og:description" content="Research on 3D and 4D reconstruction, video generation, and world models.">
+  <meta property="og:description" content="Research on 3D and 4D reconstruction, video generation and world models at ShanghaiTech University.">
+  <meta property="og:image" content="https://yijingguo-june.github.io/assets/dusk.webp">
+  <link rel="canonical" href="https://yijingguo-june.github.io/">
   <title>Yijing Guo | 郭怡静</title>
   <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <script>
+    try {
+      if (localStorage.getItem('sky') === 'dawn') document.documentElement.dataset.sky = 'dawn';
+    } catch {}
+  </script>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-serif-display.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=sky1">
+  <script src="site.js?v=sky1" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main" data-zh="跳到正文">Skip to content</a>
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="scholar" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1 0 9.4l4.6 3.4A8 8 0 0 1 12 8a8 8 0 0 1 7.4 4.8L24 9.4Z"/><circle fill="currentColor" stroke="none" cx="12" cy="16" r="6.7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9A11.4 11.4 0 0 0 8.4 23.1c.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.2.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.4 3.2 1a11 11 0 0 1 5.8 0c2.2-1.4 3.2-1 3.2-1 .6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.1v3.1c0 .3.2.6.8.5A11.4 11.4 0 0 0 12 .9Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5m0-15.6-1.5 1.5M5.7 18.3l-1.5 1.5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21.6 13.5A9.7 9.7 0 0 1 10.5 2.4a9.7 9.7 0 1 0 11.1 11.1Z"/><path d="M17 3v5m-2.5-2.5h5"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8m-8 4h6"/></symbol>
+    <symbol id="dataset" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3.5"/><path d="M4 5.5v13a8 3.5 0 0 0 16 0v-13M4 12a8 3.5 0 0 0 16 0"/></symbol>
+    <symbol id="model" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12l9-5m-9 5L3 7"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M3 5h8v7c0 4.2-3 7-7.1 7.7l-.8-2.5c3.1-.9 4.2-2.5 4.3-4.2H3zm11 0h8v7c0 4.2-3 7-7.1 7.7l-.8-2.5c3.1-.9 4.2-2.5 4.3-4.2H14z"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.4 7.1 1-5.1 5 1.2 7-6.3-3.3-6.3 3.3 1.2-7-5.1-5 7.1-1z"/></symbol>
+    <symbol id="spark" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M13 3C14.7 13.8 15 15 25 17 15 19 14.7 20.2 13 31 11.3 20.2 11 19 1 17 11 15 11.3 13.8 13 3Zm13-3c.7 5 1 5.5 6 6.5-5 1-5.3 1.5-6 6.5-.8-5-1-5.5-6-6.5 5-1 5.2-1.5 6-6.5Z"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m6 4 13 8-13 8z"/></symbol>
+  </svg>
   <header class="site-header">
     <div class="frame header-inner">
-      <a class="site-name" href="#top" data-zh="郭怡静">Yijing Guo</a>
-      <nav aria-label="Main navigation" data-zh-label="页面导航">
-        <a href="#about" data-zh="简介">About</a>
-        <a href="#experience" data-zh="实习">Internship</a>
+      <a class="wordmark" href="#top">
+        <img src="assets/avatar.webp" width="42" height="42" alt="">
+        <span data-zh="郭怡静">Yijing Guo</span>
+      </a>
+      <nav id="navigation" aria-label="Main navigation" data-zh-label="页面导航">
+        <a href="#about" data-zh="简介" aria-current="location">About</a>
         <a href="#publications" data-zh="论文">Publications</a>
-        <button class="language" type="button" hidden aria-label="Switch to Chinese" data-zh="EN" data-zh-label="切换到英文">中文</button>
+        <a href="#experience" data-zh="实习经历">Experience</a>
+        <a href="#education" data-zh="教育背景">Education</a>
       </nav>
+      <div class="tools" hidden>
+        <button class="language" type="button" aria-label="Switch to Chinese" data-zh-label="切换到英文"><svg class="icon globe" aria-hidden="true"><use href="#globe"/></svg><span data-zh="EN">中文</span></button>
+        <button class="theme" type="button" aria-label="Switch to daylight"><svg class="icon sun" aria-hidden="true"><use href="#sun"/></svg><svg class="icon moon" aria-hidden="true"><use href="#moon"/></svg></button>
+        <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Navigation" data-zh-label="导航"><svg class="icon bars" aria-hidden="true"><use href="#bars"/></svg><svg class="icon close" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
     </div>
   </header>
-  <main class="frame" id="main">
+
+  <main id="main">
     <section class="profile" id="about" aria-labelledby="profile-title">
-      <img class="portrait" src="assets/avatar.webp" width="144" height="144" alt="">
-      <div class="profile-copy">
-        <div class="identity">
+      <div class="landscape" aria-hidden="true"><div class="sky"></div></div>
+      <div class="frame">
+        <div class="intro">
+          <a class="availability" href="mailto:guoyj2024@shanghaitech.edu.cn" data-zh="正在求职，欢迎联系">Open to opportunities</a>
           <h1 id="profile-title"><span lang="en">Yijing Guo</span> <span class="cn-name" lang="zh-Hans">郭怡静</span></h1>
-          <p class="affiliation" data-zh="上海科技大学 · 硕士研究生">Master’s student, ShanghaiTech University</p>
+          <p class="bio">I’m a master’s student at <strong>ShanghaiTech University</strong>, advised by <strong>Yujiao Shi</strong>. My research focuses on 3D and 4D reconstruction, controllable video generation, and world models.</p>
+          <p class="bio" lang="zh-Hans" hidden>我在<strong>上海科技大学</strong>攻读硕士学位，导师是<strong>师玉娇</strong>。我的研究方向包括三维与四维重建、可控视频生成和世界模型。</p>
+          <div class="profile-links">
+            <a class="primary" href="mailto:guoyj2024@shanghaitech.edu.cn"><svg class="icon mail" aria-hidden="true"><use href="#mail"/></svg><span data-zh="邮件联系">Email me</span></a>
+            <a href="https://scholar.google.com/citations?user=EuOmru0AAAAJ"><svg class="icon scholar" aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a>
+            <a href="https://github.com/YijingGuo-June"><svg class="icon github" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          </div>
+          <div class="totals" hidden>
+            <a href="#publications"><strong id="paper-count"></strong> <span data-zh="论文">Publications</span></a>
+            <a id="total-citations" href="https://scholar.google.com/citations?user=EuOmru0AAAAJ" hidden><strong></strong> <span data-zh="总引用">Citations</span></a>
+            <span id="total-stars" hidden><strong></strong> <span data-zh="项目 Stars">GitHub Stars</span></span>
+          </div>
         </div>
-        <p class="bio" data-zh="我在上海科技大学攻读硕士学位，导师是师玉娇。我的研究方向包括三维与四维重建、可控视频生成和世界模型。">I’m a master’s student at <strong>ShanghaiTech University</strong>, advised by <strong>Yujiao Shi</strong>. My research focuses on <strong>3D and 4D reconstruction</strong>, controllable video generation, and world models.</p>
-        <p class="job-search">
-          <span data-zh="我目前正在求职，欢迎有招聘需求的团队负责人联系我。">I’m currently looking for job opportunities. If your team is hiring, I’d be glad to hear from you.</span>
-          <a href="mailto:guoyj2024@shanghaitech.edu.cn" data-zh="邮件联系 ↗">Email me ↗</a>
-        </p>
-        <div class="profile-links">
-          <a href="https://scholar.google.com/citations?user=EuOmru0AAAAJ">Google Scholar</a>
-          <a href="https://github.com/YijingGuo-June">GitHub</a>
-        </div>
+        <button type="button" class="motion" aria-label="Pause sky animation" hidden><svg class="icon pause" aria-hidden="true"><use href="#pause"/></svg><svg class="icon play" aria-hidden="true"><use href="#play"/></svg></button>
       </div>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading"><h2 id="experience-title" data-zh="实习经历">Internship</h2></div>
+    <section class="section frame" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading">
+        <h2 id="publications-title"><svg class="icon spark" aria-hidden="true"><use href="#spark"/></svg><span data-zh="学术论文">Publications</span></h2>
+        <div class="filters" role="group" aria-label="Filter by research area" data-zh-label="筛选研究方向" hidden>
+          <button type="button" data-filter="all" data-zh="全部" aria-pressed="true">All</button>
+          <button type="button" data-filter="3d" data-zh="三维与四维重建" aria-pressed="false">3D &amp; 4D</button>
+          <button type="button" data-filter="video" data-zh="视频生成" aria-pressed="false">Video Generation</button>
+        </div>
+      </div>
+      <div class="publication-list">
+        <article class="publication" id="panovggt" data-topic="3d">
+          <a class="thumbnail" href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_PanoVGGT_Feed-Forward_3D_Reconstruction_from_Panoramic_Imagery_CVPR_2026_paper.html" aria-label="Read the PanoVGGT paper" data-zh-label="阅读 PanoVGGT 论文">
+            <img src="assets/panovggt-teaser.webp" width="1200" height="654" alt="">
+          </a>
+          <div class="publication-body">
+            <div class="paper-meta">
+              <p class="venue"><strong>CVPR 2026</strong></p>
+              <div class="metrics">
+                <a class="cites" href="https://scholar.google.com/citations?user=EuOmru0AAAAJ" hidden><svg class="icon quote" aria-hidden="true"><use href="#quote"/></svg><span data-zh="引用">Cited by</span> <b></b></a>
+                <a class="stars" href="https://github.com/YijingGuo-June/PanoVGGT/stargazers" hidden><svg class="icon star" aria-hidden="true"><use href="#star"/></svg><b></b></a>
+              </div>
+            </div>
+            <h3 lang="en"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_PanoVGGT_Feed-Forward_3D_Reconstruction_from_Panoramic_Imagery_CVPR_2026_paper.html">PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery</a></h3>
+            <p class="authors" lang="en"><strong>Yijing Guo</strong>, Mengjun Chao, Luo Wang, Tianyang Zhao, Haizhao Dai, Yingliang Zhang, Jingyi Yu, Yujiao Shi</p>
+            <div class="paper-links">
+              <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_PanoVGGT_Feed-Forward_3D_Reconstruction_from_Panoramic_Imagery_CVPR_2026_paper.html"><svg class="icon file" aria-hidden="true"><use href="#file"/></svg><span data-zh="论文">Paper</span></a>
+              <a href="PanoVGGT/"><svg class="icon globe" aria-hidden="true"><use href="#globe"/></svg><span data-zh="项目页">Project</span></a>
+              <a class="repo" href="https://github.com/YijingGuo-June/PanoVGGT"><svg class="icon github" aria-hidden="true"><use href="#github"/></svg><span data-zh="代码">Code</span></a>
+              <a href="https://huggingface.co/datasets/YijingGuo/PanoCity"><svg class="icon dataset" aria-hidden="true"><use href="#dataset"/></svg><span data-zh="数据集">Dataset</span></a>
+              <a href="https://huggingface.co/YijingGuo/PanoVGGT"><svg class="icon model" aria-hidden="true"><use href="#model"/></svg><span data-zh="权重">Models</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="publication" id="pvgt" data-topic="3d">
+          <a class="thumbnail" href="https://yijingguo-june.github.io/PVGT/" aria-label="Open the PVGT project page" data-zh-label="打开 PVGT 项目页">
+            <img src="assets/pvgt-teaser.webp" width="1200" height="410" alt="">
+          </a>
+          <div class="publication-body">
+            <div class="paper-meta">
+              <p class="venue" data-zh="arXiv · 2026">arXiv · 2026</p>
+              <div class="metrics">
+                <a class="cites" href="https://scholar.google.com/citations?user=EuOmru0AAAAJ" hidden><svg class="icon quote" aria-hidden="true"><use href="#quote"/></svg><span data-zh="引用">Cited by</span> <b></b></a>
+                <a class="stars" href="https://github.com/YijingGuo-June/PVGT/stargazers" hidden><svg class="icon star" aria-hidden="true"><use href="#star"/></svg><b></b></a>
+              </div>
+            </div>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2612.03790">PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction</a></h3>
+            <p class="authors" lang="en"><strong>Yijing Guo</strong>, Yujiao Shi, Xuying Zhang, Modi Jin, Haoran Li, Yanwen Ma, Ming-Ming Cheng, Haoyang Huang, Nan Duan</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2612.03790"><svg class="icon file" aria-hidden="true"><use href="#file"/></svg><span data-zh="论文">Paper</span></a>
+              <a href="https://yijingguo-june.github.io/PVGT/"><svg class="icon globe" aria-hidden="true"><use href="#globe"/></svg><span data-zh="项目页">Project</span></a>
+              <a class="repo" href="https://github.com/YijingGuo-June/PVGT"><svg class="icon github" aria-hidden="true"><use href="#github"/></svg><span data-zh="GitHub">GitHub</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="publication" id="aerialgo" data-topic="video">
+          <a class="thumbnail" href="https://zhaofuq.github.io/AerialGo/" aria-label="Open the AerialGo project page" data-zh-label="打开 AerialGo 项目页">
+            <img src="assets/aerialgo-teaser.webp" width="1200" height="519" alt="">
+          </a>
+          <div class="publication-body">
+            <div class="paper-meta">
+              <p class="venue" data-zh="arXiv · 2024">arXiv · 2024</p>
+              <div class="metrics">
+                <a class="cites" href="https://scholar.google.com/citations?user=EuOmru0AAAAJ" hidden><svg class="icon quote" aria-hidden="true"><use href="#quote"/></svg><span data-zh="引用">Cited by</span> <b></b></a>
+              </div>
+            </div>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2412.00157">AerialGo: Walking-through City View Generation from Aerial Perspectives</a></h3>
+            <p class="authors" lang="en">Fuqiang Zhao*, <strong>Yijing Guo*</strong>, Siyuan Yang*, Xi Chen, Luo Wang, Lan Xu, Yingliang Zhang, Yujiao Shi, Jingyi Yu</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2412.00157"><svg class="icon file" aria-hidden="true"><use href="#file"/></svg><span data-zh="论文">Paper</span></a>
+              <a href="https://zhaofuq.github.io/AerialGo/"><svg class="icon globe" aria-hidden="true"><use href="#globe"/></svg><span data-zh="项目页">Project</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="publication" id="stateweaver" data-topic="video">
+          <a class="thumbnail" href="https://ghost233lism.github.io/StateWeaver-page/" aria-label="Open the StateWeaver project page" data-zh-label="打开 StateWeaver 项目页">
+            <img src="assets/stateweaver-teaser.webp" width="1200" height="541" alt="" loading="lazy">
+          </a>
+          <div class="publication-body">
+            <div class="paper-meta">
+              <p class="venue" data-zh="arXiv · 2026">arXiv · 2026</p>
+              <div class="metrics">
+                <a class="cites" href="https://scholar.google.com/citations?user=EuOmru0AAAAJ" hidden><svg class="icon quote" aria-hidden="true"><use href="#quote"/></svg><span data-zh="引用">Cited by</span> <b></b></a>
+                <a class="stars" href="https://github.com/ghost233lism/StateWeaver/stargazers" hidden><svg class="icon star" aria-hidden="true"><use href="#star"/></svg><b></b></a>
+              </div>
+            </div>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2611.34290">StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation</a></h3>
+            <p class="authors" lang="en">Modi Jin, Xuying Zhang, <strong>Yijing Guo</strong>, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2611.34290"><svg class="icon file" aria-hidden="true"><use href="#file"/></svg><span data-zh="论文">Paper</span></a>
+              <a href="https://ghost233lism.github.io/StateWeaver-page/"><svg class="icon globe" aria-hidden="true"><use href="#globe"/></svg><span data-zh="项目页">Project</span></a>
+              <a class="repo" href="https://github.com/ghost233lism/StateWeaver"><svg class="icon github" aria-hidden="true"><use href="#github"/></svg><span data-zh="代码">Code</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="publication" id="causal-4d" data-topic="3d">
+          <a class="thumbnail" href="https://arxiv.org/abs/2610.27594" aria-label="Read the Causal Spatiotemporal State Evolution paper" data-zh-label="阅读四维时空状态演化论文">
+            <img src="assets/causal-4d-teaser.webp" width="1112" height="424" alt="" loading="lazy">
+          </a>
+          <div class="publication-body">
+            <div class="paper-meta">
+              <p class="venue" data-zh="arXiv · 2026">arXiv · 2026</p>
+              <div class="metrics">
+                <a class="cites" href="https://scholar.google.com/citations?user=EuOmru0AAAAJ" hidden><svg class="icon quote" aria-hidden="true"><use href="#quote"/></svg><span data-zh="引用">Cited by</span> <b></b></a>
+              </div>
+            </div>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2610.27594">Causal Spatiotemporal State Evolution for Monocular 4D Reconstruction</a></h3>
+            <p class="authors" lang="en">Qiaowei Miao*, <strong>Yijing Guo*</strong>, Lipei Zhang*, Qifeng Cheng, Yuru Xiao, Ziqian Ni, Sheng Yang</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2610.27594"><svg class="icon file" aria-hidden="true"><use href="#file"/></svg><span data-zh="论文">Paper</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="publication" id="hiqgs" data-topic="3d">
+          <a class="thumbnail" href="assets/hiqgs-pipeline.webp" aria-label="View the HiQGS pipeline diagram" data-zh-label="查看 HiQGS 流程图">
+            <img src="assets/hiqgs-pipeline.webp" width="1200" height="371" alt="" loading="lazy">
+          </a>
+          <div class="publication-body">
+            <div class="paper-meta">
+              <p class="venue">arXiv · 2026</p>
+              <div class="metrics">
+                <a class="cites" href="https://scholar.google.com/citations?user=EuOmru0AAAAJ" hidden><svg class="icon quote" aria-hidden="true"><use href="#quote"/></svg><span data-zh="引用">Cited by</span> <b></b></a>
+              </div>
+            </div>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2610.27604v1">HiQGS: Hierarchical Spatiotemporal Querying for Feed-Forward Gaussian Reconstruction</a></h3>
+            <p class="authors" lang="en">Qiaowei Miao*, Qifeng Cheng*, <strong>Yijing Guo*</strong>, Yuru Xiao, Ziqian Ni, Sheng Yang</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2610.27604v1"><svg class="icon file" aria-hidden="true"><use href="#file"/></svg><span data-zh="论文">Paper</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="notes">
+        <p data-zh="* 表示共同第一作者">* Equal contribution</p>
+        <a id="last-update" href="https://scholar.google.com/citations?user=EuOmru0AAAAJ" hidden><span data-zh="Google Scholar 引用更新于">Google Scholar citations as of</span> <time></time></a>
+      </div>
+    </section>
+
+    <section class="section frame" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title"><svg class="icon spark" aria-hidden="true"><use href="#spark"/></svg><span data-zh="实习经历">Experience</span></h2></div>
       <ul class="internship-list">
         <li class="internship-entry">
           <div class="internship-brand">
@@ -78,103 +260,8 @@
       </ul>
     </section>
 
-    <section class="section" id="publications" aria-labelledby="publications-title">
-      <div class="section-heading">
-        <h2 id="publications-title" data-zh="学术论文">Publications</h2>
-        <p data-zh="* 表示共同第一作者">* Equal contribution</p>
-      </div>
-      <div class="publication-list">
-        <article class="publication" id="pvgt">
-          <a class="thumbnail" href="https://yijingguo-june.github.io/PVGT/" aria-label="Open the PVGT project page" data-zh-label="打开 PVGT 项目页">
-            <img src="assets/pvgt-teaser.webp" width="1200" height="410" alt="">
-          </a>
-          <div class="publication-body">
-            <h3 lang="en"><a href="https://arxiv.org/abs/2612.03790">PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction</a></h3>
-            <p class="authors" lang="en"><strong>Yijing Guo</strong>, Yujiao Shi, Xuying Zhang, Modi Jin, Haoran Li, Yanwen Ma, Ming-Ming Cheng, Haoyang Huang, Nan Duan</p>
-            <p class="venue" data-zh="arXiv 预印本 · 2026">arXiv preprint · 2026</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/abs/2612.03790" data-zh="论文">Paper</a>
-              <a href="https://yijingguo-june.github.io/PVGT/" data-zh="项目页">Project</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="publication">
-          <a class="thumbnail" href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_PanoVGGT_Feed-Forward_3D_Reconstruction_from_Panoramic_Imagery_CVPR_2026_paper.html" aria-label="Read the PanoVGGT paper" data-zh-label="阅读 PanoVGGT 论文">
-            <img src="assets/panovggt-teaser.webp" width="1200" height="654" alt="">
-          </a>
-          <div class="publication-body">
-            <h3 lang="en"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_PanoVGGT_Feed-Forward_3D_Reconstruction_from_Panoramic_Imagery_CVPR_2026_paper.html">PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery</a></h3>
-            <p class="authors" lang="en"><strong>Yijing Guo</strong>, Mengjun Chao, Luo Wang, Tianyang Zhao, Haizhao Dai, Yingliang Zhang, Jingyi Yu, Yujiao Shi</p>
-            <p class="venue"><strong>CVPR 2026</strong></p>
-            <div class="paper-links">
-              <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Guo_PanoVGGT_Feed-Forward_3D_Reconstruction_from_Panoramic_Imagery_CVPR_2026_paper.html" data-zh="论文">Paper</a>
-              <a href="PanoVGGT/" data-zh="项目页">Project</a>
-              <a href="https://github.com/YijingGuo-June/PanoVGGT" data-zh="代码">Code</a>
-              <a href="https://huggingface.co/datasets/YijingGuo/PanoCity" data-zh="数据集">Dataset</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="publication">
-          <a class="thumbnail" href="https://zhaofuq.github.io/AerialGo/" aria-label="Open the AerialGo project page" data-zh-label="打开 AerialGo 项目页">
-            <img src="assets/aerialgo-teaser.webp" width="1200" height="519" alt="">
-          </a>
-          <div class="publication-body">
-            <h3 lang="en"><a href="https://arxiv.org/abs/2412.00157">AerialGo: Walking-through City View Generation from Aerial Perspectives</a></h3>
-            <p class="authors" lang="en">Fuqiang Zhao*, <strong>Yijing Guo*</strong>, Siyuan Yang*, Xi Chen, Luo Wang, Lan Xu, Yingliang Zhang, Yujiao Shi, Jingyi Yu</p>
-            <p class="venue" data-zh="arXiv 预印本 · 2024">arXiv preprint · 2024</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/abs/2412.00157" data-zh="论文">Paper</a>
-              <a href="https://zhaofuq.github.io/AerialGo/" data-zh="项目页">Project</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="publication">
-          <a class="thumbnail" href="https://ghost233lism.github.io/StateWeaver-page/" aria-label="Open the StateWeaver project page" data-zh-label="打开 StateWeaver 项目页">
-            <img src="assets/stateweaver-teaser.webp" width="1200" height="541" alt="" loading="lazy">
-          </a>
-          <div class="publication-body">
-            <h3 lang="en"><a href="https://arxiv.org/abs/2611.34290">StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation</a></h3>
-            <p class="authors" lang="en">Modi Jin, Xuying Zhang, <strong>Yijing Guo</strong>, Haoran Li, Yanwen Ma, Jing Wang, Chenyu Ge, Ming-Ming Cheng, Haoyang Huang</p>
-            <p class="venue" data-zh="arXiv 预印本 · 2026">arXiv preprint · 2026</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/abs/2611.34290" data-zh="论文">Paper</a>
-              <a href="https://ghost233lism.github.io/StateWeaver-page/" data-zh="项目页">Project</a>
-              <a href="https://github.com/ghost233lism/StateWeaver" data-zh="代码">Code</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="publication">
-          <a class="thumbnail" href="https://arxiv.org/abs/2610.27594" aria-label="Read the Causal Spatiotemporal State Evolution paper" data-zh-label="阅读四维时空状态演化论文">
-            <img src="assets/causal-4d-teaser.webp" width="1112" height="424" alt="" loading="lazy">
-          </a>
-          <div class="publication-body">
-            <h3 lang="en"><a href="https://arxiv.org/abs/2610.27594">Causal Spatiotemporal State Evolution for Monocular 4D Reconstruction</a></h3>
-            <p class="authors" lang="en">Qiaowei Miao*, <strong>Yijing Guo*</strong>, Lipei Zhang*, Qifeng Cheng, Yuru Xiao, Ziqian Ni, Sheng Yang</p>
-            <p class="venue" data-zh="arXiv 预印本 · 2026">arXiv preprint · 2026</p>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2610.27594" data-zh="论文">Paper</a></div>
-          </div>
-        </article>
-
-        <article class="publication" id="hiqgs">
-          <a class="thumbnail" href="assets/hiqgs-pipeline.webp" aria-label="View the HiQGS pipeline diagram" data-zh-label="查看 HiQGS 流程图">
-            <img src="assets/hiqgs-pipeline.webp" width="1200" height="371" alt="" loading="lazy">
-          </a>
-          <div class="publication-body">
-            <h3 lang="en"><a href="https://scholar.google.com/citations?user=EuOmru0AAAAJ&amp;hl=en#gsc_a_b">HiQGS: Hierarchical Spatiotemporal Querying for Feed-Forward Gaussian Reconstruction</a></h3>
-            <p class="authors" lang="en">Q. Miao*, Q. Cheng*, <strong>Yijing Guo*</strong>, Y. Xiao, Z. Ni, S. Yang</p>
-            <p class="venue" data-zh="预印本 · 2026">Preprint · 2026</p>
-            <div class="paper-links"><a href="https://scholar.google.com/citations?user=EuOmru0AAAAJ&amp;hl=en#gsc_a_b">Google Scholar</a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section education" id="education" aria-labelledby="education-title">
-      <div class="section-heading"><h2 id="education-title" data-zh="教育背景">Education</h2></div>
+    <section class="section frame education" id="education" aria-labelledby="education-title">
+      <div class="section-heading"><h2 id="education-title"><svg class="icon spark" aria-hidden="true"><use href="#spark"/></svg><span data-zh="教育背景">Education</span></h2></div>
       <ul class="timeline">
         <li>
           <div><h3 data-zh="上海科技大学">ShanghaiTech University</h3><p data-zh="硕士 · 电子信息">Master’s in Electronic Information</p></div>
@@ -189,7 +276,7 @@
   </main>
   <footer class="frame footer">
     <a href="mailto:guoyj2024@shanghaitech.edu.cn">guoyj2024@shanghaitech.edu.cn</a>
-    <a href="#top" data-zh="回到顶部 ↑">Back to top ↑</a>
+    <a href="#top"><span data-zh="回到顶部">Back to top</span><svg class="icon up" aria-hidden="true"><use href="#up"/></svg></a>
   </footer>
 </body>
 </html>

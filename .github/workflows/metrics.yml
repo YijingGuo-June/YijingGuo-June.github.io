@@ -1,0 +1,67 @@
+name: Refresh publication metrics
+
+on:
+  schedule:
+    - cron: '37 2 * * *' # 10:37 in Singapore and Shanghai
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/metrics.yml'
+      - 'scripts/update_metrics.py'
+      - 'assets/metrics.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication-metrics
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/
+            /assets/metrics.json
+
+      - name: Test the metrics parser and fallback behavior
+        run: python3 -B -m unittest discover -s scripts
+
+      - name: Load the last successful snapshot if published
+        run: |
+          branch=$(git ls-remote --heads origin refs/heads/metrics)
+          if [[ -n "$branch" ]]; then
+            git fetch --no-tags --depth=1 origin refs/heads/metrics:refs/heads/metrics
+            git show metrics:assets/metrics.json > assets/metrics.json
+          fi
+
+      - name: Update Google Scholar citations and GitHub stars
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/update_metrics.py
+
+      # Serve a tiny data-only branch through raw.githubusercontent.com. This
+      # keeps daily commits off main and does not require Pages to redeploy.
+      - name: Publish the refreshed snapshot
+        run: |
+          cp assets/metrics.json "$RUNNER_TEMP/metrics.json"
+          git restore assets/metrics.json
+          if git show-ref --verify --quiet refs/heads/metrics; then
+            git switch metrics
+          else
+            git switch --orphan metrics
+          fi
+          mkdir -p assets
+          cp "$RUNNER_TEMP/metrics.json" assets/metrics.json
+          git add assets/metrics.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh publication metrics"
+          git push origin HEAD:refs/heads/metrics

@@ -1,0 +1,51 @@
+{
+  "scholar": {
+    "citations": 33,
+    "updated": "2026-12-13"
+  },
+  "papers": {
+    "pvgt": {
+      "citations": 0,
+      "scholarId": "EuOmru0AAAAJ:3fE2CSJIrl8C",
+      "scholarUpdated": "2026-12-13",
+      "repo": "YijingGuo-June/PVGT",
+      "stars": 39,
+      "starsUpdated": "2026-12-13"
+    },
+    "panovggt": {
+      "citations": 27,
+      "scholarId": "EuOmru0AAAAJ:0EnyYjriUFMC",
+      "citedBy": "14684056377258524039",
+      "scholarUpdated": "2026-12-13",
+      "repo": "YijingGuo-June/PanoVGGT",
+      "stars": 138,
+      "starsUpdated": "2026-12-13"
+    },
+    "aerialgo": {
+      "citations": 4,
+      "scholarId": "EuOmru0AAAAJ:hqOjcs7Dif8C",
+      "citedBy": "11070842143101362287",
+      "scholarUpdated": "2026-12-13"
+    },
+    "stateweaver": {
+      "citations": 0,
+      "scholarId": "EuOmru0AAAAJ:MXK_kJrjxJIC",
+      "scholarUpdated": "2026-12-13",
+      "repo": "ghost233lism/StateWeaver",
+      "stars": 163,
+      "starsUpdated": "2026-12-13"
+    },
+    "causal-4d": {
+      "citations": 1,
+      "scholarId": "EuOmru0AAAAJ:8k81kl-MbHgC",
+      "citedBy": "16832733269723796076",
+      "scholarUpdated": "2026-12-13"
+    },
+    "hiqgs": {
+      "citations": 1,
+      "scholarId": "EuOmru0AAAAJ:5nxA0vEk-isC",
+      "citedBy": "2322042882364195804",
+      "scholarUpdated": "2026-12-13"
+    }
+  }
+}
