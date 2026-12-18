@@ -44,7 +44,7 @@ nav a { color: #414b59; font-size: .85rem; font-weight: 500; }
   bottom: -5%;
   width: max(32px, 39%);
   aspect-ratio: 120 / 112;
-  background: url("assets/lucky-pin.svg") center / contain no-repeat;
+  background: url("assets/nikki-pin.svg") center / contain no-repeat;
   filter: drop-shadow(0 1px 1.5px #4c304335);
   pointer-events: none;
 }
