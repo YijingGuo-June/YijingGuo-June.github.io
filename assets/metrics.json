@@ -1,51 +1,51 @@
 {
   "scholar": {
-    "citations": 36,
-    "updated": "2026-12-19"
+    "citations": 37,
+    "updated": "2026-12-24"
   },
   "papers": {
     "pvgt": {
       "citations": 0,
       "scholarId": "EuOmru0AAAAJ:3fE2CSJIrl8C",
-      "scholarUpdated": "2026-12-19",
+      "scholarUpdated": "2026-12-24",
       "repo": "YijingGuo-June/PVGT",
       "stars": 44,
-      "starsUpdated": "2026-12-23"
+      "starsUpdated": "2026-12-24"
     },
     "panovggt": {
-      "citations": 30,
+      "citations": 31,
       "scholarId": "EuOmru0AAAAJ:0EnyYjriUFMC",
       "citedBy": "14684056377258524039",
-      "scholarUpdated": "2026-12-19",
+      "scholarUpdated": "2026-12-24",
       "repo": "YijingGuo-June/PanoVGGT",
       "stars": 141,
-      "starsUpdated": "2026-12-23"
+      "starsUpdated": "2026-12-24"
     },
     "aerialgo": {
       "citations": 4,
       "scholarId": "EuOmru0AAAAJ:hqOjcs7Dif8C",
       "citedBy": "11070842143101362287",
-      "scholarUpdated": "2026-12-19"
+      "scholarUpdated": "2026-12-24"
     },
     "stateweaver": {
       "citations": 0,
       "scholarId": "EuOmru0AAAAJ:MXK_kJrjxJIC",
-      "scholarUpdated": "2026-12-19",
+      "scholarUpdated": "2026-12-24",
       "repo": "ghost233lism/StateWeaver",
       "stars": 168,
-      "starsUpdated": "2026-12-23"
+      "starsUpdated": "2026-12-24"
     },
     "causal-4d": {
       "citations": 1,
       "scholarId": "EuOmru0AAAAJ:8k81kl-MbHgC",
       "citedBy": "16832733269723796076",
-      "scholarUpdated": "2026-12-19"
+      "scholarUpdated": "2026-12-24"
     },
     "hiqgs": {
       "citations": 1,
       "scholarId": "EuOmru0AAAAJ:5nxA0vEk-isC",
       "citedBy": "2322042882364195804",
-      "scholarUpdated": "2026-12-19"
+      "scholarUpdated": "2026-12-24"
     }
   }
 }
